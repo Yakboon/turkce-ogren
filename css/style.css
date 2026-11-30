@@ -913,6 +913,74 @@ body {
 .quiz-n { color: var(--muted); font-weight: 700; margin-right: 2px; }
 .quiz-mcq .quiz-opts { flex-wrap: wrap; }
 
+/* ================= 16–20. dersler ================= */
+
+.country-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+.country-card {
+  display: grid;
+  gap: 4px;
+  padding: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+.flag-svg { display: block; width: 100%; height: auto; border-radius: 8px; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08); margin-bottom: 6px; }
+.country-name { font-size: 1.15rem; font-weight: 800; }
+.country-name .en { margin: 0; font-size: 0.8rem; font-weight: 500; }
+.country-row { display: flex; justify-content: space-between; gap: 8px; font-size: 0.95rem; }
+.country-row span { color: var(--muted); }
+.country-row b { color: var(--base); }
+
+.form-card {
+  max-width: 620px;
+  padding: 20px 22px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-top: 6px solid var(--base);
+  border-radius: 10px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.05);
+}
+.form-head { margin: 0 0 12px; font-weight: 800; letter-spacing: 0.06em; color: var(--muted); font-size: 0.9rem; }
+.form-row {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px dashed var(--border);
+}
+.form-row:last-child { border-bottom: 0; }
+.form-label { font-weight: 700; color: var(--muted); }
+.form-label .en { margin: 0; font-size: 0.78rem; font-weight: 500; }
+.form-value { font-family: "Bradley Hand", "Segoe Print", "Comic Sans MS", cursive; font-size: 1.1rem; color: #1d4ed8; }
+.form-input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 1rem;
+  background: #fafaf9;
+}
+.form-input:focus { outline: 2px solid var(--base); outline-offset: 1px; background: #fff; }
+
+.diary { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.diary-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+.diary-pic { flex: none; width: 84px; }
+.diary-pic svg { border-radius: 12px; }
+.diary-text { display: grid; gap: 2px; }
+.diary-when { font-size: 0.8rem; font-weight: 800; color: var(--base); text-transform: uppercase; letter-spacing: 0.04em; }
+.diary-text .tr { font-size: 1.05rem; font-weight: 700; line-height: 1.35; }
+.diary-text .en { margin: 0; }
+
 /* Önceki / sonraki ders */
 .lesson-nav {
   display: flex;
@@ -966,6 +1034,9 @@ body {
   .menu-board { padding: 16px 10px 4px; }
   .menu-board .product-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
   .forecast-days { grid-template-columns: repeat(4, 1fr); }
+  .country-grid { grid-template-columns: repeat(2, 1fr); }
+  .form-row { grid-template-columns: 1fr; gap: 4px; }
+  .diary { grid-template-columns: 1fr; }
   .word-list { grid-template-columns: 1fr 1fr; }
   .alphabet { grid-template-columns: repeat(auto-fill, minmax(68px, 1fr)); gap: 8px; }
   .letter-upper { font-size: 1.6rem; }

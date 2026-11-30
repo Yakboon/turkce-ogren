@@ -123,7 +123,8 @@
         b.type === "pluralCards" || b.type === "objects" || b.type === "colors" ||
         b.type === "clocks" || b.type === "seasons" || b.type === "routine" ||
         b.type === "cases" || b.type === "directions" || b.type === "transport" || b.type === "menu" ||
-        b.type === "weather" || b.type === "clothes";
+        b.type === "weather" || b.type === "clothes" || b.type === "countries" || b.type === "whose" ||
+        b.type === "form" || b.type === "diary" || b.type === "hobbies";
     });
 
     var prevLink = number > 1
@@ -174,6 +175,21 @@
   var CAFE_ART = window.CAFE_ART;
   var WEATHER_ART = window.WEATHER_ART;
   var HEALTH_ART = window.HEALTH_ART;
+  var EXTRA_ART = window.EXTRA_ART;
+
+  /* "küme:anahtar" biçimindeki resim adını çizime çevirir: "city:vapur", "hobby:kamp" */
+  function iconFor(ref, bg) {
+    var parts = ref.split(":"), set = parts[0], key = parts[1];
+    if (set === "city") return CITY_ART.vehicle(key, bg);
+    if (set === "cafe") return CAFE_ART.icon(key, bg);
+    if (set === "food") return FOOD_ART.icon(key, bg);
+    if (set === "clothes") return WEATHER_ART.clothes(key, bg);
+    if (set === "weather") return WEATHER_ART.weather(key, bg);
+    if (set === "home") return HOME_ART.icon(key, bg);
+    if (set === "hobby") return EXTRA_ART.hobby(key, bg);
+    if (set === "job") return JOB_ART.picture(key);
+    return "";
+  }
 
   /* Alıştırmaları çalıştır: seçeneğe tıklayınca doğru/yanlış göster */
   function setupQuizzes() {
@@ -984,6 +1000,123 @@
             '<span class="lesson-num">' + (i + 1) + "</span>" +
             '<span class="lesson-text"><strong>' + l.title + "</strong><span>" + l.summary + "</span></span>" +
             "</a>"
+          );
+        }).join("") +
+        "</div></section>"
+      );
+    }
+
+    /* Ülke kartları: bayrak, ülke, kişi, dil */
+    if (block.type === "countries") {
+      return (
+        '<section class="block">' +
+        '<h2 class="block-title">' + block.title + "</h2>" +
+        (block.intro ? '<p class="block-intro">' + block.intro + "</p>" : "") +
+        '<div class="country-grid">' +
+        block.items.map(function (c) {
+          return (
+            '<div class="country-card">' + EXTRA_ART.flag(c.flag) +
+            '<span class="country-name">' + c.country + '<span class="en" lang="en">' + c.en + "</span></span>" +
+            '<span class="country-row"><span>kişi</span><b>' + c.person + "</b></span>" +
+            '<span class="country-row"><span>dil</span><b>' + c.lang + "</b></span>" +
+            "</div>"
+          );
+        }).join("") +
+        "</div></section>"
+      );
+    }
+
+    /* Büyük resimler: apartman, soy ağacı */
+    if (block.type === "building" || block.type === "familyTree") {
+      return (
+        '<section class="block">' +
+        (block.title ? '<h2 class="block-title">' + block.title + "</h2>" : "") +
+        (block.intro ? '<p class="block-intro">' + block.intro + "</p>" : "") +
+        '<figure class="scene">' + (block.type === "building" ? EXTRA_ART.building() : EXTRA_ART.familyTree()) +
+        (block.caption ? "<figcaption>" + block.caption + "</figcaption>" : "") +
+        "</figure></section>"
+      );
+    }
+
+    /* "Bu kimin?" kartları */
+    if (block.type === "whose") {
+      return (
+        '<section class="block">' +
+        '<h2 class="block-title">' + block.title + "</h2>" +
+        (block.intro ? '<p class="block-intro">' + block.intro + "</p>" : "") +
+        '<div class="job-qa-list">' +
+        block.items.map(function (it) {
+          return (
+            '<div class="job-qa">' +
+            '<div class="job-pic">' + iconFor(it.icon, it.bg) + "</div>" +
+            '<div class="job-qa-text">' +
+            '<p class="phrase-line">' + ART.avatar(block.ask) + "<span>" + it.q + "</span></p>" +
+            '<p class="phrase-line answer">' + ART.avatar(block.answer) + "<span>" + it.a + "</span></p>" +
+            (it.en ? '<p class="en" lang="en">' + it.en + "</p>" : "") +
+            "</div></div>"
+          );
+        }).join("") +
+        "</div></section>"
+      );
+    }
+
+    /* Form: doldurulmuş örnek ya da öğrencinin dolduracağı boş form */
+    if (block.type === "form") {
+      return (
+        '<section class="block">' +
+        '<h2 class="block-title">' + block.title + "</h2>" +
+        (block.intro ? '<p class="block-intro">' + block.intro + "</p>" : "") +
+        '<div class="form-card' + (block.blank ? " is-blank" : "") + '">' +
+        '<p class="form-head">' + block.heading + "</p>" +
+        block.fields.map(function (f) {
+          return (
+            '<label class="form-row"><span class="form-label">' + f[0] +
+            (f[2] ? '<span class="en" lang="en">' + f[2] + "</span>" : "") + "</span>" +
+            (block.blank
+              ? '<input class="form-input" type="text" autocomplete="off" placeholder="' + (f[1] || "") + '">'
+              : '<span class="form-value">' + f[1] + "</span>") +
+            "</label>"
+          );
+        }).join("") +
+        "</div></section>"
+      );
+    }
+
+    /* Günlük: resim + ne zaman + cümle */
+    if (block.type === "diary") {
+      return (
+        '<section class="block">' +
+        '<h2 class="block-title">' + block.title + "</h2>" +
+        (block.intro ? '<p class="block-intro">' + block.intro + "</p>" : "") +
+        '<div class="diary">' +
+        block.items.map(function (d) {
+          return (
+            '<div class="diary-item">' +
+            '<div class="diary-pic">' + iconFor(d.icon, d.bg) + "</div>" +
+            '<div class="diary-text"><span class="diary-when">' + d.when + "</span>" +
+            '<span class="tr">' + d.tr + "</span>" +
+            '<span class="en" lang="en">' + d.en + "</span></div>" +
+            "</div>"
+          );
+        }).join("") +
+        "</div></section>"
+      );
+    }
+
+    /* Hobi kartları */
+    if (block.type === "hobbies") {
+      return (
+        '<section class="block">' +
+        '<h2 class="block-title">' + block.title + "</h2>" +
+        (block.intro ? '<p class="block-intro">' + block.intro + "</p>" : "") +
+        '<div class="job-grid">' +
+        block.items.map(function (h) {
+          return (
+            '<figure class="job-card">' + iconFor(h.icon, h.bg) +
+            "<figcaption>" + h.name +
+            '<span class="with-form">' + h.like + "</span>" +
+            '<span class="en" lang="en">' + h.en + "</span></figcaption>" +
+            "</figure>"
           );
         }).join("") +
         "</div></section>"

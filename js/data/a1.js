@@ -1718,7 +1718,656 @@ window.COURSE = window.COURSE || {};
         ]
       },
 
-      /* ---------------- 16. Ders: A1 Tekrar ---------------- */
+      /* ---------------- 16. Ders: Ülkeler, Diller ve Milliyetler ---------------- */
+      {
+        title: "Ülkeler ve Diller",
+        summary: "Nerelisin? · Hangi dilleri konuşuyorsun? · Sıra sayıları",
+        intro: "Tom bir Türkçe kursunda yeni bir arkadaşla tanışıyor: Fransız öğrenci <b>Marie</b>. Bu derste ülkeleri, dilleri ve milliyetleri, sınıfta işe yarayan cümleleri ve <b>birinci, ikinci, üçüncü</b> gibi sıra sayılarını öğreneceğiz.",
+        blocks: [
+          {
+            type: "countries",
+            title: "Ülkeler, kişiler, diller",
+            items: [
+              { flag: "turkiye", country: "Türkiye", person: "Türk", lang: "Türkçe", en: "Turkey" },
+              { flag: "almanya", country: "Almanya", person: "Alman", lang: "Almanca", en: "Germany" },
+              { flag: "ingiltere", country: "İngiltere", person: "İngiliz", lang: "İngilizce", en: "England / UK" },
+              { flag: "fransa", country: "Fransa", person: "Fransız", lang: "Fransızca", en: "France" },
+              { flag: "italya", country: "İtalya", person: "İtalyan", lang: "İtalyanca", en: "Italy" },
+              { flag: "ispanya", country: "İspanya", person: "İspanyol", lang: "İspanyolca", en: "Spain" },
+              { flag: "rusya", country: "Rusya", person: "Rus", lang: "Rusça", en: "Russia" },
+              { flag: "yunanistan", country: "Yunanistan", person: "Yunan", lang: "Yunanca", en: "Greece" },
+              { flag: "japonya", country: "Japonya", person: "Japon", lang: "Japonca", en: "Japan" },
+              { flag: "cin", country: "Çin", person: "Çinli", lang: "Çince", en: "China" },
+              { flag: "amerika", country: "Amerika", person: "Amerikalı", lang: "İngilizce", en: "USA" },
+              { flag: "hollanda", country: "Hollanda", person: "Hollandalı", lang: "Felemenkçe", en: "the Netherlands" }
+            ]
+          },
+          {
+            type: "note",
+            title: "Dil adları nasıl yapılır?",
+            text: "Dil adlarının çoğu, kişiye <b>-ca / -ce / -ça / -çe</b> eklenerek yapılır: Türk → Türk<b>çe</b>, Alman → Alman<b>ca</b>, Rus → Rus<b>ça</b>, İngiliz → İngiliz<b>ce</b>. Bazı ülkelerde kişi için ülke adına <b>-lı / -li</b> gelir: Amerika<b>lı</b>, Çin<b>li</b>, Hollanda<b>lı</b>."
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog: Türkçe kursunda",
+            left: "marie",
+            lines: [
+              { who: "marie", tr: "Merhaba! Ben Marie. Sen de bu kursta mısın?", en: "Hi! I'm Marie. Are you in this course too?" },
+              { who: "tom", tr: "Evet! Ben Tom. Nerelisin, Marie?", en: "Yes! I'm Tom. Where are you from, Marie?" },
+              { who: "marie", tr: "Fransa'dan geliyorum. Sen?", en: "I come from France. And you?" },
+              { who: "tom", tr: "İngiltere'den geliyorum. Kaç dil konuşuyorsun?", en: "I come from England. How many languages do you speak?" },
+              { who: "marie", tr: "Üç dil: Fransızca, İngilizce ve biraz İspanyolca.", en: "Three languages: French, English and a little Spanish." },
+              { who: "tom", tr: "Harika! Ben İngilizce ve biraz Almanca biliyorum.", en: "Great! I know English and a little German." },
+              { who: "marie", tr: "Sence Türkçe zor mu?", en: "Do you think Turkish is difficult?" },
+              { who: "tom", tr: "Biraz zor ama çok güzel!", en: "A little difficult, but very beautiful!" },
+              { who: "marie", tr: "Sınıf kaçıncı katta?", en: "Which floor is the classroom on?" },
+              { who: "tom", tr: "Dördüncü katta. Asansör orada.", en: "On the fourth floor. The lift is over there." }
+            ]
+          },
+          {
+            type: "table",
+            title: "Nerelisin? Hangi dili konuşuyorsun?",
+            wrap: true,
+            head: ["Soru", "Cevap"],
+            rows: [
+              ["<b>Nerelisin?</b>", "Fransa<b>'dan</b> geliyorum. · Marie Fransız."],
+              ["<b>Hangi dilleri konuşuyorsun?</b>", "İngilizce ve biraz Türkçe konuşuyorum."],
+              ["<b>Türkçe biliyor musun?</b>", "Evet, biraz biliyorum. · Hayır, bilmiyorum."],
+              ["<b>Ana dilin ne?</b>", "Ana dilim Almanca."]
+            ]
+          },
+          {
+            type: "note",
+            title: "Fransa'dan geliyorum",
+            text: "Nereli olduğumuzu söylemenin en kolay yolu, 12. dersteki <b>-dan / -den</b> ekini kullanmaktır: Almanya<b>'dan</b> geliyorum, Japonya<b>'dan</b> geliyorum, İtalya<b>'dan</b> geliyorum."
+          },
+          {
+            type: "wordGroups",
+            title: "Sınıfta işe yarayan cümleler",
+            groups: [
+              {
+                title: "Öğretmenine söyleyebilirsin",
+                words: [
+                  { tr: "Anlamadım.", en: "I didn't understand." },
+                  { tr: "Tekrar eder misiniz?", en: "Could you repeat that?" },
+                  { tr: "Daha yavaş, lütfen.", en: "More slowly, please." },
+                  { tr: "Bu kelime ne demek?", en: "What does this word mean?" },
+                  { tr: "Türkçede nasıl denir?", en: "How do you say it in Turkish?" },
+                  { tr: "Bilmiyorum.", en: "I don't know." },
+                  { tr: "Bir sorum var.", en: "I have a question." }
+                ]
+              }
+            ]
+          },
+          {
+            type: "table",
+            title: "Sıra sayıları",
+            intro: "Sıralamayı söylemek için sayıya <b>-ıncı / -inci / -uncu / -üncü</b> ekleriz. Sayı ünlüyle bitiyorsa sadece <b>-ncı / -nci</b> gelir. Dikkat: dört → <b>dörd</b>üncü.",
+            head: ["Sayı", "Sıra sayısı"],
+            rows: [
+              ["1.", "bir<b>inci</b>"], ["2.", "iki<b>nci</b>"], ["3.", "üç<b>üncü</b>"], ["4.", "dörd<b>üncü</b>"],
+              ["5.", "beş<b>inci</b>"], ["6.", "altı<b>ncı</b>"], ["7.", "yedi<b>nci</b>"], ["8.", "sekiz<b>inci</b>"],
+              ["9.", "dokuz<b>uncu</b>"], ["10.", "on<b>uncu</b>"], ["20.", "yirmi<b>nci</b>"], ["100.", "yüz<b>üncü</b>"]
+            ]
+          },
+          {
+            type: "building",
+            title: "Kaçıncı kattasın?",
+            intro: "Apartmanlarda kat söylerken sıra sayısı kullanırız. En alttaki kata <b>zemin kat</b> deriz.",
+            caption: "Marie üçüncü katta oturuyor."
+          },
+          {
+            type: "note",
+            title: "Rakamla yazarken",
+            text: "Sıra sayılarını rakamla yazarken sayıdan sonra <b>nokta</b> koyarız: <b>1.</b> kat (birinci kat), <b>2.</b> sokak (ikinci sokak), <b>16.</b> ders (on altıncı ders)."
+          },
+          {
+            type: "suffixQuiz",
+            title: "Alıştırma: Hangi ek?",
+            intro: "Sayıya doğru eki seç.",
+            options: ["-ıncı", "-inci", "-uncu", "-üncü"],
+            items: [
+              { word: "üç", answer: "-üncü" },
+              { word: "beş", answer: "-inci" },
+              { word: "on", answer: "-uncu" },
+              { word: "sekiz", answer: "-inci" },
+              { word: "dokuz", answer: "-uncu" },
+              { word: "yüz", answer: "-üncü" },
+              { word: "kırk", answer: "-ıncı" },
+              { word: "otuz", answer: "-uncu" }
+            ]
+          }
+        ]
+      },
+
+      /* ---------------- 17. Ders: İyelik ekleri ve isim tamlaması ---------------- */
+      {
+        title: "Benim, Senin, Onun…",
+        summary: "İyelik ekleri · Kimin? · Ayşe'nin annesi",
+        intro: "6. derste sadece “benim” demeyi öğrendik: anne<b>m</b>, kardeş<b>im</b>. Bu derste <b>senin, onun, bizim, sizin, onların</b> eklerini ve <b>Ayşe'nin annesi</b> gibi yapıları öğreneceğiz.",
+        blocks: [
+          {
+            type: "table",
+            title: "Benim arabam, senin araban…",
+            intro: "Her kişi için ismin sonuna farklı bir ek gelir. Üç yeni kelimeyle örnek: <b>araba</b>, <b>cüzdan</b> (wallet), <b>köpek</b> (dog).",
+            head: ["Kimin?", "araba", "cüzdan", "köpek"],
+            rows: [
+              ["benim", "araba<b>m</b>", "cüzdan<b>ım</b>", "köpe<b>ğim</b>"],
+              ["senin", "araba<b>n</b>", "cüzdan<b>ın</b>", "köpe<b>ğin</b>"],
+              ["onun", "araba<b>sı</b>", "cüzdan<b>ı</b>", "köpe<b>ği</b>"],
+              ["bizim", "araba<b>mız</b>", "cüzdan<b>ımız</b>", "köpe<b>ğimiz</b>"],
+              ["sizin", "araba<b>nız</b>", "cüzdan<b>ınız</b>", "köpe<b>ğiniz</b>"],
+              ["onların", "araba<b>ları</b>", "cüzdan<b>ları</b>", "köpek<b>leri</b>"]
+            ]
+          },
+          {
+            type: "note",
+            title: "Kolay kural",
+            text: "“benim, senin…” kelimelerini söylemesek de olur, çünkü ek zaten kimin olduğunu gösterir: <b>Arabam</b> kırmızı. = Benim arabam kırmızı. Kelime ünlüyle bitiyorsa “onun” için <b>-sı / -si</b> gelir: araba<b>sı</b>, anne<b>si</b>. Kelime <b>k</b> ile bitiyorsa ünlüden önce <b>ğ</b> olur: köpek → köpe<b>ğ</b>im."
+          },
+          {
+            type: "whose",
+            title: "Bu kimin?",
+            ask: "tom",
+            answer: "ayse",
+            items: [
+              { icon: "clothes:semsiye", bg: "#f5f3ff", q: "Bu kimin şemsiyesi?", a: "Tom<b>'un</b> şemsiye<b>si</b>.", en: "Whose umbrella is this? – It's Tom's umbrella." },
+              { icon: "clothes:canta", bg: "#fff7ed", q: "Bu kimin çantası?", a: "Anne<b>min</b> çanta<b>sı</b>.", en: "Whose bag is this? – It's my mother's bag." },
+              { icon: "city:bisiklet", bg: "#f0fdf4", q: "Bu kimin bisikleti?", a: "Zeynep<b>'in</b> bisiklet<b>i</b>.", en: "Whose bicycle is this? – It's Zeynep's bicycle." },
+              { icon: "clothes:gozluk", bg: "#fefce8", q: "Bu kimin gözlüğü?", a: "Benim gözlüğ<b>üm</b>.", en: "Whose glasses are these? – They're my glasses." },
+              { icon: "city:araba", bg: "#fef2f2", q: "Bu kimin arabası?", a: "Baba<b>mın</b> araba<b>sı</b>.", en: "Whose car is this? – It's my father's car." }
+            ]
+          },
+          {
+            type: "table",
+            title: "Kimin? → -ın / -in / -un / -ün",
+            intro: "Bir şeyin sahibini söylerken sahibin adına <b>-ın / -in / -un / -ün</b> gelir. Ad ünlüyle bitiyorsa araya <b>n</b> girer.",
+            wrap: true,
+            head: ["Kelimenin sonu", "Örnekler"],
+            rows: [
+              ["<b>Ünsüz</b><br>-ın / -in / -un / -ün", "Tom<b>'un</b> · Mehmet<b>'in</b> · ev<b>in</b> · okul<b>un</b> · göz<b>ün</b>"],
+              ["<b>Ünlü</b><br>-nın / -nin / -nun / -nün", "Ayşe<b>'nin</b> · Emre<b>'nin</b> · kapı<b>nın</b> · köprü<b>nün</b>"],
+              ["<b>Özel</b>", "ben → <b>benim</b> · biz → <b>bizim</b>"]
+            ]
+          },
+          {
+            type: "table",
+            title: "Bu yapıyı zaten biliyorsun!",
+            intro: "İki ismi bağlarken ikinci isme <b>-ı / -i / -u / -ü</b> (ünlüden sonra <b>-sı / -si</b>) gelir. Belli bir sahip varsa birinci isim de <b>-ın / -in</b> alır.",
+            wrap: true,
+            head: ["Yapı", "Örnekler"],
+            rows: [
+              ["<b>Belli bir sahip</b><br>Ayşe'nin anne<b>si</b>", "Tom'un araba<b>sı</b> · evin kapı<b>sı</b> · Zeynep'in okul<b>u</b>"],
+              ["<b>Genel bir tür</b><br>Türk kahve<b>si</b>", "yatak oda<b>sı</b> · otobüs durağ<b>ı</b> · portakal su<b>yu</b> · doğum gün<b>ü</b> · metro istasyon<b>u</b>"]
+            ]
+          },
+          {
+            type: "familyTree",
+            title: "Ayşe'nin ailesi",
+            intro: "Kutulardaki küçük kelimeler Ayşe'ye göre: <b>Kemal, Ayşe'nin amcası.</b> <b>Emine, Ayşe'nin anneannesi.</b>"
+          },
+          {
+            type: "mcq",
+            title: "Soy ağacına bak",
+            items: [
+              { q: "Ayşe'nin amcası kim?", options: ["Mustafa", "Kemal", "Can"], answer: "Kemal" },
+              { q: "Zeynep'in ablası kim?", options: ["Ayşe", "Selin", "Melisa"], answer: "Ayşe" },
+              { q: "Melisa'nın annesi kim?", options: ["Fatma", "Selin", "Emine"], answer: "Emine" },
+              { q: "Can'ın babası kim?", options: ["Kemal", "Ahmet", "Hasan"], answer: "Kemal" },
+              { q: "Selin, Ayşe'nin nesi?", options: ["halası", "teyzesi", "yengesi"], answer: "teyzesi" },
+              { q: "Hasan, Zeynep'in nesi?", options: ["dedesi", "amcası", "babası"], answer: "dedesi" }
+            ]
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog",
+            left: "tom",
+            lines: [
+              { who: "tom", tr: "Ayşe, bu senin anahtarın mı?", en: "Ayşe, is this your key?" },
+              { who: "ayse", tr: "Hayır, benim değil. Belki Zeynep'in anahtarı.", en: "No, it's not mine. Maybe it's Zeynep's key." },
+              { who: "tom", tr: "Peki bu kırmızı çanta kimin?", en: "And whose is this red bag?" },
+              { who: "ayse", tr: "O annemin çantası.", en: "That's my mother's bag." },
+              { who: "tom", tr: "Senin kuzenin var mı?", en: "Do you have a cousin?" },
+              { who: "ayse", tr: "Evet, bir kuzenim var. Adı Can. Amcamın oğlu.", en: "Yes, I have a cousin. His name is Can. He's my uncle's son." },
+              { who: "tom", tr: "Can'ın köpeği var mı?", en: "Does Can have a dog?" },
+              { who: "ayse", tr: "Evet! Köpeğinin adı Pamuk. Çok tatlı!", en: "Yes! His dog's name is Pamuk. It's so cute!" },
+              { who: "tom", tr: "Bizim köpeğimiz yok ama iki kedimiz var.", en: "We don't have a dog, but we have two cats." },
+              { who: "ayse", tr: "Kedilerinizin adı ne?", en: "What are your cats' names?" },
+              { who: "tom", tr: "Tarçın ve Fıstık!", en: "Tarçın (Cinnamon) and Fıstık (Peanut)!" }
+            ]
+          },
+          {
+            type: "suffixQuiz",
+            title: "Alıştırma: Kimin?",
+            intro: "Doğru eki seç.",
+            options: ["-in", "-un", "-nin"],
+            items: [
+              { word: "Tom'", after: "arabası", options: ["-un", "-in", "-nin"], answer: "-un" },
+              { word: "Mehmet'", after: "dükkânı", options: ["-in", "-un", "-nin"], answer: "-in" },
+              { word: "Ayşe'", after: "telefonu", options: ["-in", "-nin", "-ın"], answer: "-nin" },
+              { word: "kapı", after: "rengi", options: ["-ın", "-nın", "-nin"], answer: "-nın" },
+              { word: "otel", after: "adı", options: ["-in", "-ın", "-nin"], answer: "-in" },
+              { word: "okul", after: "bahçesi", options: ["-un", "-ın", "-nun"], answer: "-un" },
+              { word: "Zeynep'", after: "okulu", options: ["-in", "-nin", "-ün"], answer: "-in" },
+              { word: "köprü", after: "adı", options: ["-nün", "-ün", "-nin"], answer: "-nün" }
+            ]
+          }
+        ]
+      },
+
+      /* ---------------- 18. Ders: -mak istiyorum, belirtme eki, hobiler ---------------- */
+      {
+        title: "Ne Yapmak İstiyorsun?",
+        summary: "-mak istiyorum · Hobiler · Bu kitabı okuyorum",
+        intro: "Bu derste ne yapmak istediğimizi söylemeyi, hobilerimizi anlatmayı ve <b>bu kitabı</b>, <b>o filmi</b> gibi belli şeylerden bahsederken kullandığımız eki öğreneceğiz.",
+        blocks: [
+          {
+            type: "table",
+            title: "Ne yapmak istiyorsun?",
+            intro: "Bir şey yapmak istediğimizi söylerken fiilin sözlük hâlini (<b>-mak / -mek</b>) ve <b>istemek</b> fiilini kullanırız.",
+            wrap: true,
+            head: ["Kişi", "Cümle"],
+            rows: [
+              ["ben", "Türkçe öğren<b>mek istiyorum</b>."],
+              ["sen", "Ne yap<b>mak istiyorsun</b>?"],
+              ["o", "Zeynep dondurma ye<b>mek istiyor</b>."],
+              ["biz", "Tatile git<b>mek istiyoruz</b>."],
+              ["siz", "Kahve iç<b>mek istiyor musunuz</b>?"],
+              ["onlar", "Çocuklar oyun oyna<b>mak istiyor</b>."]
+            ]
+          },
+          {
+            type: "note",
+            title: "İstemiyorum",
+            text: "Olumsuz için <b>istemiyorum</b> deriz: Bugün çalışmak <b>istemiyorum</b>. Sadece bir şey istiyorsak fiil gerekmez: Bir çay <b>istiyorum</b>."
+          },
+          {
+            type: "hobbies",
+            title: "Hobiler",
+            intro: "Sevdiğimiz bir etkinliği söylerken fiilin sözlük hâli <b>-mayı / -meyi</b> olur: yüzmek → yüzme<b>yi</b> seviyorum.",
+            items: [
+              { icon: "hobby:yuzmek", name: "yüzmek", like: "Yüzme<b>yi</b> seviyorum.", en: "to swim", bg: "#f0f9ff" },
+              { icon: "hobby:dans", name: "dans etmek", like: "Dans etme<b>yi</b> seviyorum.", en: "to dance", bg: "#fdf2f8" },
+              { icon: "hobby:resim", name: "resim yapmak", like: "Resim yapma<b>yı</b> seviyorum.", en: "to paint", bg: "#fefce8" },
+              { icon: "hobby:fotograf", name: "fotoğraf çekmek", like: "Fotoğraf çekme<b>yi</b> seviyorum.", en: "to take photos", bg: "#f8fafc" },
+              { icon: "hobby:gitar", name: "gitar çalmak", like: "Gitar çalma<b>yı</b> seviyorum.", en: "to play the guitar", bg: "#fff7ed" },
+              { icon: "hobby:futbol", name: "futbol oynamak", like: "Futbol oynama<b>yı</b> seviyorum.", en: "to play football", bg: "#f0fdf4" },
+              { icon: "hobby:satranc", name: "satranç oynamak", like: "Satranç oynama<b>yı</b> seviyorum.", en: "to play chess", bg: "#fafaf9" },
+              { icon: "hobby:balik", name: "balık tutmak", like: "Balık tutma<b>yı</b> seviyorum.", en: "to go fishing", bg: "#f0f9ff" },
+              { icon: "hobby:kamp", name: "kamp yapmak", like: "Kamp yapma<b>yı</b> seviyorum.", en: "to go camping", bg: "#ecfdf5" },
+              { icon: "hobby:yoga", name: "yoga yapmak", like: "Yoga yapma<b>yı</b> seviyorum.", en: "to do yoga", bg: "#f5f3ff" },
+              { icon: "hobby:orgu", name: "örgü örmek", like: "Örgü örme<b>yi</b> seviyorum.", en: "to knit", bg: "#fff1f2" },
+              { icon: "city:bisiklet", name: "bisiklete binmek", like: "Bisiklete binme<b>yi</b> seviyorum.", en: "to ride a bike", bg: "#f0fdf4" }
+            ]
+          },
+          {
+            type: "table",
+            title: "Genel mi, belli bir şey mi?",
+            intro: "<b>Belli bir şeyden</b> (bu kitap, o film, Ayşe'nin çantası) bahsediyorsak isme <b>-ı / -i / -u / -ü</b> gelir. Ünlüden sonra <b>-yı / -yi / -yu / -yü</b> olur. Genel konuşuyorsak ek gelmez.",
+            wrap: true,
+            head: ["Genel", "Belli bir şey"],
+            rows: [
+              ["Kitap okuyorum.", "Bu kitab<b>ı</b> okuyorum."],
+              ["Film izliyoruz.", "O film<b>i</b> izliyoruz."],
+              ["Müzik dinliyorum.", "Bu şarkı<b>yı</b> dinliyorum."],
+              ["Bir araba istiyorum.", "Şu araba<b>yı</b> istiyorum."],
+              ["Otobüs bekliyoruz.", "Bu otobüs<b>ü</b> bekliyoruz."]
+            ]
+          },
+          {
+            type: "note",
+            title: "Küçük değişiklikler",
+            text: "Kelime <b>p, ç, t, k</b> ile bitiyorsa ünlüden önce yumuşar: kitap → kita<b>b</b>ı, ağaç → ağa<b>c</b>ı, renk → ren<b>g</b>i. 13. dersteki <b>Baklavayı çok seviyorum</b> cümlesinde de bu eki kullandık."
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog: Hafta sonu planı",
+            left: "ayse",
+            lines: [
+              { who: "ayse", tr: "Tom, hafta sonu ne yapmak istiyorsun?", en: "Tom, what do you want to do at the weekend?" },
+              { who: "tom", tr: "Boğaz'da vapura binmek istiyorum. Sen?", en: "I want to take a ferry on the Bosphorus. You?" },
+              { who: "ayse", tr: "Ben ormanda yürüyüş yapmak istiyorum. Doğayı çok seviyorum.", en: "I want to go hiking in the forest. I love nature." },
+              { who: "tom", tr: "Harika fikir! Ben de gelmek istiyorum. Fotoğraf çekmeyi çok seviyorum.", en: "Great idea! I want to come too. I love taking photos." },
+              { who: "ayse", tr: "Tamam! Cumartesi sabah dokuzda buluşalım mı?", en: "OK! Shall we meet on Saturday at nine in the morning?" },
+              { who: "tom", tr: "Olur! Peki pazar günü ne yapıyoruz?", en: "Sure! And what are we doing on Sunday?" },
+              { who: "ayse", tr: "Pazar günü hiçbir şey yapmak istemiyorum. Sadece dinlenmek istiyorum.", en: "I don't want to do anything on Sunday. I just want to rest." },
+              { who: "tom", tr: "Haklısın. Ben de o yeni diziyi izlemek istiyorum.", en: "You're right. I want to watch that new series too." }
+            ]
+          },
+          {
+            type: "suffixQuiz",
+            title: "Alıştırma: Hangi ek?",
+            intro: "Belli bir şeyden bahsediyoruz. Doğru eki seç.",
+            options: ["-ı", "-i", "-yi"],
+            items: [
+              { word: "Bu film", after: "izliyorum.", options: ["-i", "-ı", "-yi"], answer: "-i" },
+              { word: "Şu çanta", after: "istiyorum.", options: ["-yı", "-ı", "-yi"], answer: "-yı" },
+              { word: "Kahve", after: "çok seviyorum.", options: ["-yi", "-i", "-yı"], answer: "-yi" },
+              { word: "Yüzme", after: "seviyorum.", options: ["-yi", "-i", "-yü"], answer: "-yi" },
+              { word: "Bu şarkı", after: "dinliyorum.", options: ["-yı", "-ı", "-yi"], answer: "-yı" },
+              { word: "O kitab", after: "okuyorum.", options: ["-ı", "-i", "-u"], answer: "-ı" },
+              { word: "Türkçe", after: "öğreniyorum.", options: ["-yi", "-i", "-yı"], answer: "-yi" },
+              { word: "Bu otobüs", after: "bekliyoruz.", options: ["-ü", "-u", "-i"], answer: "-ü" }
+            ]
+          },
+          {
+            type: "phrases",
+            title: "Sık kullanılan sorular",
+            ask: "tom",
+            answer: "ayse",
+            items: [
+              { label: "İstek", q: "Bu akşam ne yapmak istiyorsun?", a: "Sinemaya gitmek istiyorum.", en: "What do you want to do this evening? – I want to go to the cinema." },
+              { label: "Boş zaman", q: "Boş zamanlarında ne yapıyorsun?", a: "Gitar çalıyorum ve resim yapıyorum.", en: "What do you do in your free time? – I play the guitar and paint." },
+              { label: "Sevmek", q: "Satranç oynamayı seviyor musun?", a: "Evet, ama iyi oynamıyorum!", en: "Do you like playing chess? – Yes, but I don't play well!" },
+              { label: "Davet", q: "Benimle gelmek istiyor musun?", a: "Tabii, çok isterim!", en: "Do you want to come with me? – Of course, I'd love to!" }
+            ]
+          }
+        ]
+      },
+
+      /* ---------------- 19. Ders: Kişisel bilgiler ---------------- */
+      {
+        title: "Kişisel Bilgiler",
+        summary: "Adres · Telefon · E-posta · Form doldurmak",
+        intro: "Marie Türkçe kursuna kayıt oluyor. Kursta çalışan Ayşe ona sorular soruyor. Bu derste adres, telefon numarası ve e-posta söylemeyi ve <b>form doldurmayı</b> öğreneceğiz.",
+        blocks: [
+          {
+            type: "dialogue",
+            title: "Diyalog: Kursa kayıt",
+            left: "ayse",
+            lines: [
+              { who: "ayse", tr: "Hoş geldiniz! Kayıt için birkaç bilgi alabilir miyim?", en: "Welcome! Could I take some information for the registration?" },
+              { who: "marie", tr: "Tabii, buyurun.", en: "Of course, go ahead." },
+              { who: "ayse", tr: "Adınız ve soyadınız?", en: "Your first name and surname?" },
+              { who: "marie", tr: "Marie Dubois.", en: "Marie Dubois." },
+              { who: "ayse", tr: "Soyadınızı harf harf söyler misiniz?", en: "Could you spell your surname?" },
+              { who: "marie", tr: "D, U, B, O, İ, S.", en: "D-U-B-O-I-S." },
+              { who: "ayse", tr: "Teşekkürler. Doğum tarihiniz?", en: "Thank you. Your date of birth?" },
+              { who: "marie", tr: "On iki Mart iki bin bir.", en: "The twelfth of March, 2001." },
+              { who: "ayse", tr: "Nerede oturuyorsunuz?", en: "Where do you live?" },
+              { who: "marie", tr: "Kadıköy'de oturuyorum. Moda Mahallesi, Gül Sokak, numara on iki, daire yedi.", en: "I live in Kadıköy. Moda neighbourhood, Gül Street, number 12, flat 7." },
+              { who: "ayse", tr: "Telefon numaranız kaç?", en: "What's your phone number?" },
+              { who: "marie", tr: "Sıfır beş yüz otuz iki, dört yüz elli altı, yetmiş sekiz, doksan.", en: "0532 456 78 90." },
+              { who: "ayse", tr: "E-posta adresiniz?", en: "Your email address?" },
+              { who: "marie", tr: "marie nokta dubois et ornek nokta com.", en: "marie.dubois@ornek.com" },
+              { who: "ayse", tr: "Çok teşekkürler. Şurayı imzalar mısınız?", en: "Thank you very much. Could you sign here?" },
+              { who: "marie", tr: "Tabii, buyurun.", en: "Of course, here you are." }
+            ]
+          },
+          {
+            type: "note",
+            title: "Nerede oturuyorsunuz?",
+            text: "Günlük konuşmada <b>oturmak</b> hem “to sit” hem de “to live (somewhere)” anlamına gelir: <b>Nerede oturuyorsunuz?</b> = Nerede yaşıyorsunuz? Ayşe'nin sorularındaki <b>-ınız / -iniz</b> ekleri “sizin” demektir (17. ders): ad<b>ınız</b>, telefon numara<b>nız</b>."
+          },
+          {
+            type: "wordGroups",
+            title: "Formdaki kelimeler",
+            groups: [
+              {
+                title: "Kişisel bilgiler",
+                words: [
+                  { tr: "ad", en: "first name" },
+                  { tr: "soyadı", en: "surname" },
+                  { tr: "doğum tarihi", en: "date of birth" },
+                  { tr: "doğum yeri", en: "place of birth" },
+                  { tr: "uyruk", desc: "hangi ülkenin vatandaşı", en: "nationality" },
+                  { tr: "medeni hâl", desc: "bekâr ya da evli", en: "marital status" },
+                  { tr: "adres", en: "address" },
+                  { tr: "cep telefonu", en: "mobile phone" },
+                  { tr: "e-posta", en: "email" },
+                  { tr: "imza", en: "signature" },
+                  { tr: "pasaport", en: "passport" },
+                  { tr: "kimlik", en: "ID card" }
+                ]
+              }
+            ]
+          },
+          {
+            type: "table",
+            title: "Telefon numarası nasıl okunur?",
+            intro: "Türkiye'de cep telefonu numaraları <b>0</b> ile başlar ve 11 rakamdır. Rakamlar tek tek değil, gruplar hâlinde okunur.",
+            wrap: true,
+            head: ["Yazılışı", "Okunuşu"],
+            rows: [
+              ["<b>0532 456 78 90</b>", "sıfır beş yüz otuz iki · dört yüz elli altı · yetmiş sekiz · doksan"],
+              ["<b>0216 345 12 08</b>", "sıfır iki yüz on altı · üç yüz kırk beş · on iki · sıfır sekiz"]
+            ]
+          },
+          {
+            type: "table",
+            title: "E-posta nasıl okunur?",
+            intro: "Örnek: <b>marie.dubois@ornek.com</b> → marie nokta dubois et ornek nokta com. E-posta adreslerinde Türkçe harfler (ç, ğ, ı, ö, ş, ü) kullanılmaz.",
+            head: ["İşaret", "Okunuşu"],
+            rows: [
+              ["@", "et"],
+              [".", "nokta"],
+              ["_", "alt çizgi"],
+              ["-", "tire"]
+            ]
+          },
+          {
+            type: "table",
+            title: "Türkiye'de adres",
+            intro: "Türkçe adreste önce mahalle, sonra cadde ya da sokak, sonra bina, kat ve daire, en son posta kodu, ilçe ve il yazılır. Örnek: <b>Moda Mah. Gül Sk. No: 12 Kat: 3 D: 7, 34710 Kadıköy / İstanbul</b>",
+            head: ["Kısaltma", "Açık hâli", "Örnek"],
+            rows: [
+              ["Mah.", "mahalle", "Moda Mah."],
+              ["Cad.", "cadde", "Bahariye Cad."],
+              ["Sk.", "sokak", "Gül Sk."],
+              ["No:", "numara (bina)", "No: 12"],
+              ["Kat:", "kat", "Kat: 3"],
+              ["D:", "daire", "D: 7"]
+            ]
+          },
+          {
+            type: "form",
+            title: "Örnek: Marie'nin kayıt formu",
+            heading: "KAYIT FORMU · Türkçe Kursu",
+            fields: [
+              ["Adı", "Marie", "first name"],
+              ["Soyadı", "Dubois", "surname"],
+              ["Doğum tarihi", "12.03.2001", "date of birth"],
+              ["Doğum yeri", "Lyon", "place of birth"],
+              ["Uyruğu", "Fransa", "nationality"],
+              ["Mesleği", "öğrenci", "occupation"],
+              ["Adresi", "Moda Mah. Gül Sk. No: 12 Kat: 3 D: 7, 34710 Kadıköy / İstanbul", "address"],
+              ["Cep telefonu", "0532 456 78 90", "mobile phone"],
+              ["E-posta", "marie.dubois@ornek.com", "email"]
+            ]
+          },
+          {
+            type: "form",
+            title: "Şimdi sen doldur",
+            intro: "Formu öğretmeninle birlikte kendi bilgilerinle doldur. Yazdıkların hiçbir yere gönderilmez ve sayfayı kapatınca silinir.",
+            heading: "KAYIT FORMU · Türkçe Kursu",
+            blank: true,
+            fields: [
+              ["Adı", "", "first name"],
+              ["Soyadı", "", "surname"],
+              ["Doğum tarihi", "gg.aa.yyyy", "date of birth"],
+              ["Doğum yeri", "", "place of birth"],
+              ["Uyruğu", "", "nationality"],
+              ["Mesleği", "", "occupation"],
+              ["Adresi", "", "address"],
+              ["Cep telefonu", "", "mobile phone"],
+              ["E-posta", "", "email"]
+            ]
+          },
+          {
+            type: "note",
+            title: "Harf harf söylemek",
+            text: "Adını harf harf söylerken Türkçe harf adlarını kullanırız: <b>a, be, ce, çe, de, e, fe, ge, yumuşak ge, he, ı, i, je, ke, le, me, ne, o, ö, pe, re, se, şe, te, u, ü, ve, ye, ze</b>."
+          },
+          {
+            type: "phrases",
+            title: "Resmî sorular",
+            ask: "ayse",
+            answer: "marie",
+            items: [
+              { label: "Ad", q: "Adınız ne?", a: "Adım Marie.", en: "What's your name? – My name is Marie." },
+              { label: "Soyadı", q: "Soyadınız ne?", a: "Soyadım Dubois.", en: "What's your surname? – My surname is Dubois." },
+              { label: "Adres", q: "Nerede oturuyorsunuz?", a: "Kadıköy'de oturuyorum.", en: "Where do you live? – I live in Kadıköy." },
+              { label: "Telefon", q: "Telefon numaranız kaç?", a: "0532 456 78 90.", en: "What's your phone number? – 0532 456 78 90." },
+              { label: "Doğum tarihi", q: "Doğum tarihiniz ne?", a: "12 Mart 2001.", en: "What's your date of birth? – 12 March 2001." }
+            ]
+          }
+        ]
+      },
+
+      /* ---------------- 20. Ders: Geçmiş zaman -dı ---------------- */
+      {
+        title: "Dün Ne Yaptın?",
+        summary: "Geçmiş zaman -dı · Dün, geçen hafta",
+        intro: "Pazartesi sabahı. Ayşe, Tom'a hafta sonunu soruyor. Bu derste geçmişte olan şeyleri anlatmayı öğreneceğiz: <b>Dün sinemaya gittim.</b>",
+        blocks: [
+          {
+            type: "table",
+            title: "Geçmiş zaman: kök + -dı + kişi eki",
+            intro: "Fiil köküne <b>-dı / -di / -du / -dü</b> gelir. Kök <b>ç, f, h, k, p, s, ş, t</b> ile bitiyorsa <b>-tı / -ti / -tu / -tü</b> olur (Fıstıkçı Şahap!).",
+            head: ["Kişi", "gelmek", "yapmak", "okumak", "görmek"],
+            rows: [
+              ["ben", "gel<b>dim</b>", "yap<b>tım</b>", "oku<b>dum</b>", "gör<b>düm</b>"],
+              ["sen", "gel<b>din</b>", "yap<b>tın</b>", "oku<b>dun</b>", "gör<b>dün</b>"],
+              ["o", "gel<b>di</b>", "yap<b>tı</b>", "oku<b>du</b>", "gör<b>dü</b>"],
+              ["biz", "gel<b>dik</b>", "yap<b>tık</b>", "oku<b>duk</b>", "gör<b>dük</b>"],
+              ["siz", "gel<b>diniz</b>", "yap<b>tınız</b>", "oku<b>dunuz</b>", "gör<b>dünüz</b>"],
+              ["onlar", "gel<b>diler</b>", "yap<b>tılar</b>", "oku<b>dular</b>", "gör<b>düler</b>"]
+            ]
+          },
+          {
+            type: "note",
+            title: "Dikkat: kişi ekleri farklı",
+            text: "Geçmiş zamanda kişi ekleri <b>-m, -n, —, -k, -nız, -lar</b> olur: geldi<b>m</b>, geldi<b>n</b>, geldi, geldi<b>k</b>, geldi<b>niz</b>, geldi<b>ler</b>. Şimdiki zamandaki -um, -sun, -uz ile karıştırma!"
+          },
+          {
+            type: "verbs",
+            title: "Yeni fiiller",
+            intro: "Her kartın altında fiilin “ben” ile geçmiş zamanı var.",
+            items: [
+              { stem: "gez", mak: "mek", en: "to travel / to wander", prog: ["gez", "dim"] },
+              { stem: "dolaş", mak: "mak", en: "to stroll around", prog: ["dolaş", "tım"] },
+              { stem: "bin", mak: "mek", en: "to get on (a vehicle)", prog: ["bin", "dim"] },
+              { stem: "ziyaret et", mak: "mek", en: "to visit", prog: ["ziyaret et", "tim"] },
+              { stem: "dinlen", mak: "mek", en: "to rest", prog: ["dinlen", "dim"] },
+              { stem: "uyan", mak: "mak", en: "to wake up", prog: ["uyan", "dım"] },
+              { stem: "unut", mak: "mak", en: "to forget", prog: ["unut", "tum"] },
+              { stem: "kaybet", mak: "mek", en: "to lose", prog: ["kaybet", "tim"] },
+              { stem: "bul", mak: "mak", en: "to find", prog: ["bul", "dum"] },
+              { stem: "kazan", mak: "mak", en: "to win / to earn", prog: ["kazan", "dım"] },
+              { stem: "taşın", mak: "mak", en: "to move (house)", prog: ["taşın", "dım"] },
+              { stem: "doğ", mak: "mak", en: "to be born", prog: ["doğ", "dum"] }
+            ]
+          },
+          {
+            type: "diary",
+            title: "Tom'un hafta sonu",
+            items: [
+              { icon: "city:vapur", bg: "#f0f9ff", when: "Cumartesi sabah", tr: "Vapura bindim ve Kadıköy'e gittim.", en: "I took the ferry and went to Kadıköy." },
+              { icon: "cafe:simit", bg: "#fffbeb", when: "Cumartesi sabah", tr: "Vapurda simit yedim ve çay içtim.", en: "I ate a simit and drank tea on the ferry." },
+              { icon: "hobby:fotograf", bg: "#f8fafc", when: "Cumartesi öğleden sonra", tr: "Çarşıda dolaştım ve fotoğraf çektim.", en: "I strolled around the market and took photos." },
+              { icon: "hobby:balik", bg: "#f0f9ff", when: "Cumartesi akşam", tr: "Bir restoranda balık yedim.", en: "I ate fish in a restaurant." },
+              { icon: "home:yatak", bg: "#f5f3ff", when: "Pazar sabah", tr: "Geç uyandım. Çok yorgundum.", en: "I woke up late. I was very tired." },
+              { icon: "home:televizyon", bg: "#f0f9ff", when: "Pazar akşam", tr: "Evde dinlendim ve dizi izledim.", en: "I rested at home and watched a series." }
+            ]
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog: Pazartesi sabahı",
+            left: "ayse",
+            lines: [
+              { who: "ayse", tr: "Günaydın Tom! Hafta sonu ne yaptın?", en: "Good morning Tom! What did you do at the weekend?" },
+              { who: "tom", tr: "Cumartesi vapura bindim ve Kadıköy'e gittim.", en: "On Saturday I took the ferry and went to Kadıköy." },
+              { who: "ayse", tr: "Ne güzel! Orada ne yaptın?", en: "How nice! What did you do there?" },
+              { who: "tom", tr: "Çarşıda dolaştım, fotoğraf çektim ve balık yedim.", en: "I strolled around the market, took photos and ate fish." },
+              { who: "ayse", tr: "Pazar günü ne yaptın?", en: "What did you do on Sunday?" },
+              { who: "tom", tr: "Hiçbir şey yapmadım. Evde dinlendim. Sen ne yaptın?", en: "I didn't do anything. I rested at home. What did you do?" },
+              { who: "ayse", tr: "Cumartesi annemi ziyaret ettim. Pazar günü arkadaşlarımla sinemaya gittik.", en: "On Saturday I visited my mother. On Sunday I went to the cinema with my friends." },
+              { who: "tom", tr: "Hangi filmi izlediniz?", en: "Which film did you watch?" },
+              { who: "ayse", tr: "Bir Türk komedisi. Çok güldük!", en: "A Turkish comedy. We laughed a lot!" },
+              { who: "tom", tr: "Güzel miydi?", en: "Was it good?" },
+              { who: "ayse", tr: "Evet, çok güzeldi!", en: "Yes, it was very good!" }
+            ]
+          },
+          {
+            type: "table",
+            title: "Olumsuz ve soru",
+            intro: "Olumsuzda kök ile ek arasına <b>-ma / -me</b> gelir: gel<b>me</b>dim. Soruda <b>mi</b> ayrı yazılır ve kişi eki fiilde kalır: Geldi<b>n</b> mi?",
+            head: ["Kişi", "Olumsuz", "Soru"],
+            rows: [
+              ["ben", "gel<b>medim</b>", "Geldim <b>mi</b>?"],
+              ["sen", "gel<b>medin</b>", "Geldin <b>mi</b>?"],
+              ["o", "gel<b>medi</b>", "Geldi <b>mi</b>?"],
+              ["biz", "gel<b>medik</b>", "Geldik <b>mi</b>?"],
+              ["siz", "gel<b>mediniz</b>", "Geldiniz <b>mi</b>?"],
+              ["onlar", "gel<b>mediler</b>", "Geldiler <b>mi</b>?"]
+            ]
+          },
+          {
+            type: "table",
+            title: "İsimlerle: evdeydim, yorgundum",
+            intro: "İsim ve sıfatlarla da geçmiş zaman kullanırız: hasta<b>ydım</b>, yorgun<b>dum</b>, güzel<b>di</b>. Ünlüden sonra araya <b>y</b> girer.",
+            head: ["Bugün", "Dün"],
+            rows: [
+              ["Evdeyim.", "Evde<b>ydim</b>."],
+              ["Hastayım.", "Hasta<b>ydım</b>."],
+              ["Yorgunum.", "Yorgun<b>dum</b>."],
+              ["Hava güzel.", "Hava güzel<b>di</b>."],
+              ["Film çok komik.", "Film çok komik<b>ti</b>."]
+            ]
+          },
+          {
+            type: "wordGroups",
+            title: "Geçmişi anlatan kelimeler",
+            groups: [
+              {
+                title: "Ne zaman?",
+                words: [
+                  { tr: "dün", en: "yesterday" },
+                  { tr: "dün akşam", en: "yesterday evening / last night" },
+                  { tr: "önceki gün", en: "the day before yesterday" },
+                  { tr: "geçen hafta", en: "last week" },
+                  { tr: "geçen ay", en: "last month" },
+                  { tr: "geçen yıl", en: "last year" },
+                  { tr: "iki gün önce", en: "two days ago" },
+                  { tr: "2020'de", desc: "iki bin yirmide", en: "in 2020" }
+                ]
+              }
+            ]
+          },
+          {
+            type: "suffixQuiz",
+            title: "Alıştırma: Dün ne oldu? (o)",
+            intro: "Fiil köküne doğru eki seç. Fıstıkçı Şahap harflerini unutma!",
+            options: ["-dı", "-di", "-tı"],
+            items: [
+              { word: "gel", options: ["-di", "-dı", "-ti"], answer: "-di" },
+              { word: "yap", options: ["-dı", "-tı", "-ti"], answer: "-tı" },
+              { word: "oku", options: ["-du", "-tu", "-dı"], answer: "-du" },
+              { word: "gör", options: ["-dü", "-tü", "-di"], answer: "-dü" },
+              { word: "iç", options: ["-di", "-ti", "-tı"], answer: "-ti" },
+              { word: "konuş", options: ["-du", "-tu", "-tı"], answer: "-tu" },
+              { word: "al", options: ["-dı", "-tı", "-di"], answer: "-dı" },
+              { word: "dinle", options: ["-di", "-ti", "-dı"], answer: "-di" },
+              { word: "bul", options: ["-du", "-tu", "-dü"], answer: "-du" },
+              { word: "gül", options: ["-dü", "-tü", "-du"], answer: "-dü" }
+            ]
+          },
+          {
+            type: "phrases",
+            title: "Sık kullanılan sorular",
+            ask: "ayse",
+            answer: "tom",
+            items: [
+              { label: "Dün", q: "Dün ne yaptın?", a: "Evde ders çalıştım.", en: "What did you do yesterday? – I studied at home." },
+              { label: "Tatil", q: "Geçen yaz nereye gittin?", a: "Antalya'ya gittim. Çok güzeldi!", en: "Where did you go last summer? – I went to Antalya. It was lovely!" },
+              { label: "Evet / hayır", q: "Kahvaltı yaptın mı?", a: "Hayır, yapmadım. Çok açım!", en: "Did you have breakfast? – No, I didn't. I'm very hungry!" },
+              { label: "Doğum", q: "Nerede doğdun?", a: "Londra'da doğdum.", en: "Where were you born? – I was born in London." }
+            ]
+          }
+        ]
+      },
+
+      /* ---------------- 21. Ders: A1 Tekrar ---------------- */
       {
         title: "A1 Tekrar",
         summary: "Bütün A1 konularını tekrar et ve kendini dene",
@@ -1736,7 +2385,10 @@ window.COURSE = window.COURSE || {};
               { q: "Haftanın ilk günü hangisi?", options: ["pazar", "cuma", "pazartesi"], answer: "pazartesi" },
               { q: "Hava çok soğuk. Ne giyiyorsun?", options: ["mont", "şort", "tişört"], answer: "mont" },
               { q: "Mutfakta ne var?", options: ["yatak", "buzdolabı", "ayna"], answer: "buzdolabı" },
-              { q: "Hastayız. Nereye gidiyoruz?", options: ["kütüphaneye", "müzeye", "hastaneye"], answer: "hastaneye" }
+              { q: "Hastayız. Nereye gidiyoruz?", options: ["kütüphaneye", "müzeye", "hastaneye"], answer: "hastaneye" },
+              { q: "Japonya'da hangi dili konuşuyorlar?", options: ["Japonyaca", "Japonca", "Japonça"], answer: "Japonca" },
+              { q: "Babanın erkek kardeşine ne deriz?", options: ["dayı", "amca", "enişte"], answer: "amca" },
+              { q: "Hangisi bir hobi?", options: ["imza", "daire", "satranç oynamak"], answer: "satranç oynamak" }
             ]
           },
           {
@@ -1748,7 +2400,9 @@ window.COURSE = window.COURSE || {};
               { q: "Saat 08.15", options: ["on beş sekiz", "sekiz elli bir", "sekiz on beş"], answer: "sekiz on beş" },
               { q: "Saat 14.30", options: ["on dört otuz", "dört otuz", "on dört üç"], answer: "on dört otuz" },
               { q: "250 TL", options: ["iki elli lira", "iki yüz elli lira", "yirmi beş lira"], answer: "iki yüz elli lira" },
-              { q: "1.000.000", options: ["bin bin", "yüz bin", "bir milyon"], answer: "bir milyon" }
+              { q: "1.000.000", options: ["bin bin", "yüz bin", "bir milyon"], answer: "bir milyon" },
+              { q: "3. kat", options: ["üç kat", "üçüncü kat", "üçinci kat"], answer: "üçüncü kat" },
+              { q: "ayse@ornek.com: “@” nasıl okunur?", options: ["et", "nokta", "tire"], answer: "et" }
             ]
           },
           {
@@ -1765,7 +2419,13 @@ window.COURSE = window.COURSE || {};
               { q: "Mutfak___ bir masa var.", options: ["-da", "-ta", "-te"], answer: "-ta" },
               { q: "Çocuklar parkta ___.", options: ["oynuyoruz", "oynuyorsun", "oynuyorlar"], answer: "oynuyorlar" },
               { q: "İşe otobüs___ gidiyorum.", options: ["-le", "-la", "-yle"], answer: "-le" },
-              { q: "Ben kahve ___. (olumsuz)", options: ["içmeyorum", "içmiyorum", "içmıyorum"], answer: "içmiyorum" }
+              { q: "Ben kahve ___. (olumsuz)", options: ["içmeyorum", "içmiyorum", "içmıyorum"], answer: "içmiyorum" },
+              { q: "Tom___ arabası", options: ["'in", "'un", "'nin"], answer: "'un" },
+              { q: "Bu kitab___ okuyorum.", options: ["-ı", "-a", "-da"], answer: "-ı" },
+              { q: "Yüzme___ çok seviyorum.", options: ["-ye", "-de", "-yi"], answer: "-yi" },
+              { q: "Türkçe öğrenmek ___.", options: ["istiyorum", "istiyor musun", "istemek"], answer: "istiyorum" },
+              { q: "Dün sinemaya ___. (ben)", options: ["gidiyorum", "gittim", "gitti"], answer: "gittim" },
+              { q: "Geçen hafta çok hasta___. (ben)", options: ["-yım", "-ydım", "-dım"], answer: "-ydım" }
             ]
           },
           {
@@ -1779,7 +2439,8 @@ window.COURSE = window.COURSE || {};
               { q: "Biri sana “Hoş geldin!” diyor.", options: ["Hoş geldin!", "Hoş bulduk!", "Rica ederim!"], answer: "Hoş bulduk!" },
               { q: "Çalışan birini görüyorsun.", options: ["Çok yaşa!", "Afiyet olsun!", "Kolay gelsin!"], answer: "Kolay gelsin!" },
               { q: "Biri sana “Teşekkür ederim” diyor.", options: ["Rica ederim!", "Teşekkür ederim!", "Geçmiş olsun!"], answer: "Rica ederim!" },
-              { q: "Arkadaşın hapşırıyor.", options: ["Kolay gelsin!", "Çok yaşa!", "Hoş geldin!"], answer: "Çok yaşa!" }
+              { q: "Arkadaşın hapşırıyor.", options: ["Kolay gelsin!", "Çok yaşa!", "Hoş geldin!"], answer: "Çok yaşa!" },
+              { q: "Öğretmenin çok hızlı konuşuyor.", options: ["Afiyet olsun!", "Daha yavaş, lütfen.", "Hoş bulduk!"], answer: "Daha yavaş, lütfen." }
             ]
           },
           {
@@ -1790,7 +2451,7 @@ window.COURSE = window.COURSE || {};
           {
             type: "note",
             title: "Tebrikler!",
-            text: "A1 seviyesini bitirdin! Artık kendini ve aileni tanıtabilir, alışveriş yapabilir, kafede sipariş verebilir, yol sorabilir, saati söyleyebilir, gününü anlatabilir ve doktora derdini anlatabilirsin. Sıradaki seviye: <b>A2</b>."
+            text: "A1 seviyesini bitirdin! Artık kendini ve aileni tanıtabilir, hangi dilleri konuştuğunu söyleyebilir, alışveriş yapabilir, kafede sipariş verebilir, yol sorabilir, saati söyleyebilir, gününü ve hobilerini anlatabilir, form doldurabilir, doktora derdini anlatabilir ve dün ne yaptığını söyleyebilirsin. Sıradaki seviye: <b>A2</b>."
           }
         ]
       }
