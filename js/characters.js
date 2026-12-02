@@ -89,15 +89,21 @@
   }
 
   /* Konuşma balonu: (cx) ortası, metin ve renk */
-  function bubble(cx, text, color) {
-    /* Uzun yazılarda yazı küçülür, balon genişler */
+  /* Uzun yazılarda yazı küçülür, balon genişler */
+  function bubbleSize(text) {
     var fs = text.length > 10 ? 20 : 24;
-    var w = Math.max(150, Math.round(text.length * fs * 0.58 + 32));
-    var x = cx - w / 2;
+    return { fs: fs, w: Math.max(150, Math.round(text.length * fs * 0.58 + 32)) };
+  }
+
+  /* cx: balonun kuyruğu (konuşan kişinin üstü), bx: balonun ortası */
+  function bubble(cx, text, color, bx) {
+    var size = bubbleSize(text), fs = size.fs, w = size.w;
+    if (bx === undefined) bx = cx;
+    var x = bx - w / 2;
     return (
       '<rect x="' + x + '" y="22" width="' + w + '" height="54" rx="16" fill="#ffffff"/>' +
       '<path d="M' + (cx - 12) + ' 74 L' + (cx - 4) + ' 98 L' + (cx + 10) + ' 74 Z" fill="#ffffff"/>' +
-      '<text x="' + cx + '" y="' + (fs === 24 ? 57 : 56) + '" text-anchor="middle" font-size="' + fs + '" font-weight="800" ' +
+      '<text x="' + bx + '" y="' + (fs === 24 ? 57 : 56) + '" text-anchor="middle" font-size="' + fs + '" font-weight="800" ' +
       'font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" fill="' + color + '">' + text + "</text>"
     );
   }
@@ -164,6 +170,20 @@
       '<path d="M282 236 L286 226 L302 226 L306 236 Z" fill="#ffffff"/><ellipse cx="294" cy="226" rx="8" ry="2" fill="#78350f"/>'
   };
 
+  /* İki balon üst üste binerse ikisini de kenarlara doğru kaydır */
+  function bubbles(leftText, rightText, leftColor, rightColor) {
+    var wl = bubbleSize(leftText).w, wr = bubbleSize(rightText).w;
+    var bl = 190, br = 410;
+    var overlap = (bl + wl / 2) + 14 - (br - wr / 2);
+    if (overlap > 0) {
+      bl = Math.max(wl / 2 + 8, bl - overlap / 2);
+      br = Math.min(600 - wr / 2 - 8, br + overlap / 2);
+      overlap = (bl + wl / 2) + 14 - (br - wr / 2);
+      if (overlap > 0) { bl = Math.max(wl / 2 + 8, bl - overlap); br = Math.min(600 - wr / 2 - 8, br + overlap); }
+    }
+    return bubble(190, leftText, leftColor, bl) + bubble(410, rightText, rightColor, br);
+  }
+
   /* İki kişinin konuştuğu sahne (park ya da market) */
   function scene(leftKey, rightKey, leftText, rightText, label, setting) {
     var L = CHARACTERS[leftKey], R = CHARACTERS[rightKey];
@@ -174,12 +194,11 @@
       '<g transform="translate(90 100) scale(2)">' + L.person + "</g>" +
       '<g transform="translate(310 100) scale(2)">' + R.person + "</g>" +
       /* balonlar */
-      bubble(190, leftText, L.color) +
-      bubble(410, rightText, R.color) +
+      bubbles(leftText, rightText, L.color, R.color) +
       "</svg>"
     );
   }
 
   window.CHARACTERS = CHARACTERS;
-  window.CHARACTER_ART = { avatar: avatar, scene: scene };
+  window.CHARACTER_ART = { avatar: avatar, scene: scene, backgrounds: BACKGROUNDS };
 })();

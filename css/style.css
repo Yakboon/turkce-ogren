@@ -636,7 +636,7 @@ body {
 .plural-card .en { flex-basis: 100%; margin: 0; text-align: center; }
 
 /* Alıştırma */
-.quiz-items { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.quiz-items { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 .quiz-item {
   display: flex;
   align-items: center;
@@ -661,6 +661,9 @@ body {
   cursor: pointer;
 }
 .quiz-opt:hover { border-color: var(--base); }
+/* Ek alıştırmalarında “-sem” gibi kısa seçenekler kırılmasın */
+.quiz-item:not(.quiz-mcq) .quiz-opt { white-space: nowrap; }
+.quiz-item:not(.quiz-mcq) .quiz-opts { flex-wrap: wrap; justify-content: flex-end; }
 .quiz-item.is-done .quiz-opt { cursor: default; opacity: 0.5; }
 .quiz-item.is-done .quiz-opt:hover { border-color: var(--border); }
 .quiz-opt.picked-right { opacity: 1 !important; background: #16a34a; border-color: #16a34a !important; color: #fff; }
@@ -1042,4 +1045,132 @@ body {
   .letter-upper { font-size: 1.6rem; }
   .letter-lower { font-size: 1.1rem; }
   .badge:not(.badge-sm) { min-width: 52px; height: 52px; font-size: 1.3rem; }
+}
+
+/* ================= A2: yeni kelimeler, sıklık, okuma, konuşma ================= */
+
+.vocab-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+  text-align: left;
+}
+.vocab-card {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 3px;
+  padding: 14px 14px 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--base);
+  border-radius: 14px;
+}
+.vocab-word { font-size: 1.3rem; font-weight: 800; }
+.vocab-kind {
+  justify-self: start;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: #e0f2fe;
+  color: #0369a1;
+}
+.vocab-kind-fiil { background: #dcfce7; color: #15803d; }
+.vocab-kind-sıfat { background: #fef3c7; color: #b45309; }
+.vocab-kind-zarf { background: #f3e8ff; color: #7e22ce; }
+.vocab-kind-deyim { background: #ffe4e6; color: #be123c; }
+.vocab-ex {
+  margin: 8px 0 0;
+  padding-top: 8px;
+  border-top: 1px dashed var(--border);
+  line-height: 1.45;
+}
+.vocab-card .en { margin: 2px 0 0; font-size: 0.85rem; }
+
+.scale { display: grid; gap: 10px; text-align: left; }
+.scale-row {
+  display: grid;
+  grid-template-columns: 170px 1fr 1.4fr;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.scale-word { font-weight: 800; }
+.scale-word .en { margin: 0; font-size: 0.82rem; font-weight: 500; }
+.scale-bar { height: 12px; border-radius: 999px; background: #f1ede6; overflow: hidden; }
+.scale-bar i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--light), var(--base)); }
+.scale-ex { color: var(--muted); }
+.scale-ex b { color: var(--base); }
+
+.reading {
+  padding: 20px 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--base);
+  border-radius: 14px;
+  text-align: left;
+  line-height: 1.75;
+  font-size: 1.05rem;
+}
+.reading .tr { margin: 0 0 12px; }
+.reading .tr:last-child, .reading .en:last-child { margin-bottom: 0; }
+.reading .en { margin: -6px 0 14px; }
+.reading-ad {
+  max-width: 460px;
+  margin: 0 auto;
+  background: #fffbea;
+  border: 1px solid #f3e2a9;
+  border-top: 14px solid #fde68a;
+  transform: rotate(-1deg);
+  box-shadow: 0 8px 18px rgba(120, 90, 20, 0.12);
+  text-align: center;
+}
+.reading-ad .tr:first-child { font-size: 1.25rem; letter-spacing: 0.04em; color: var(--base); }
+
+.speak {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: speak;
+  text-align: left;
+}
+.speak li {
+  position: relative;
+  padding: 14px 14px 12px 48px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  counter-increment: speak;
+}
+.speak li::before {
+  content: counter(speak);
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--base);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+}
+.speak-q { margin: 0; font-weight: 700; font-size: 1.05rem; }
+.speak li .en { margin: 2px 0 0; font-size: 0.85rem; }
+.speak-sample { margin: 8px 0 0; color: var(--muted); font-style: italic; }
+.speak-sample span { font-style: normal; font-weight: 700; color: var(--base); }
+
+@media (max-width: 520px) {
+  .scale-row { grid-template-columns: 1fr 1fr; gap: 6px 12px; }
+  .scale-ex { grid-column: 1 / -1; }
+  .reading { padding: 16px; }
 }

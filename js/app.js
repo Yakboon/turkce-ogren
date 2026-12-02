@@ -124,7 +124,8 @@
         b.type === "clocks" || b.type === "seasons" || b.type === "routine" ||
         b.type === "cases" || b.type === "directions" || b.type === "transport" || b.type === "menu" ||
         b.type === "weather" || b.type === "clothes" || b.type === "countries" || b.type === "whose" ||
-        b.type === "form" || b.type === "diary" || b.type === "hobbies";
+        b.type === "form" || b.type === "diary" || b.type === "hobbies" ||
+        b.type === "vocab" || b.type === "scale" || b.type === "reading" || b.type === "speak" || b.type === "portraits";
     });
 
     var prevLink = number > 1
@@ -990,11 +991,12 @@
     /* A1 özeti: bütün dersler, bağlantılarıyla */
     if (block.type === "lessonSummary") {
       var all = COURSE[block.level].lessons;
+      var upTo = block.upTo || all.length - 1;
       return (
         '<section class="block">' +
         '<h2 class="block-title">' + block.title + "</h2>" +
         '<div class="summary-grid">' +
-        all.slice(0, all.length - 1).map(function (l, i) {
+        all.slice(0, upTo).map(function (l, i) {
           return (
             '<a class="summary-card" href="#/' + block.level + "/" + (i + 1) + '">' +
             '<span class="lesson-num">' + (i + 1) + "</span>" +
@@ -1120,6 +1122,103 @@
           );
         }).join("") +
         "</div></section>"
+      );
+    }
+
+    /* Dersin yeni kelimeleri: kelime, tür, anlam, örnek cümle */
+    if (block.type === "vocab") {
+      return (
+        '<section class="block">' +
+        '<h2 class="block-title">' + block.title + "</h2>" +
+        (block.intro ? '<p class="block-intro">' + block.intro + "</p>" : "") +
+        '<div class="vocab-grid">' +
+        block.items.map(function (w, i) {
+          return (
+            '<div class="vocab-card">' +
+            '<span class="verb-num">' + (i + 1) + "</span>" +
+            '<span class="vocab-kind vocab-kind-' + w.kind + '">' + w.kind + "</span>" +
+            '<span class="vocab-word">' + w.tr + "</span>" +
+            '<span class="verb-en" lang="en">' + w.en + "</span>" +
+            '<p class="vocab-ex">' + w.ex + "</p>" +
+            (w.exEn ? '<p class="en" lang="en">' + w.exEn + "</p>" : "") +
+            "</div>"
+          );
+        }).join("") +
+        "</div></section>"
+      );
+    }
+
+    /* Portreler: dış görünüş kartları */
+    if (block.type === "portraits") {
+      return (
+        '<section class="block">' +
+        '<h2 class="block-title">' + block.title + "</h2>" +
+        (block.intro ? '<p class="block-intro">' + block.intro + "</p>" : "") +
+        '<div class="job-grid">' +
+        block.items.map(function (p) {
+          return (
+            '<figure class="job-card">' + window.A2_ART.portrait(p.art, p.bg) +
+            "<figcaption>" + p.name +
+            '<span class="with-form">' + p.desc + "</span>" +
+            '<span class="en" lang="en">' + p.en + "</span></figcaption>" +
+            "</figure>"
+          );
+        }).join("") +
+        "</div></section>"
+      );
+    }
+
+    /* Sıklık ölçeği: her zaman → hiçbir zaman */
+    if (block.type === "scale") {
+      return (
+        '<section class="block">' +
+        '<h2 class="block-title">' + block.title + "</h2>" +
+        (block.intro ? '<p class="block-intro">' + block.intro + "</p>" : "") +
+        '<div class="scale">' +
+        block.items.map(function (s) {
+          return (
+            '<div class="scale-row">' +
+            '<span class="scale-word">' + s.tr + '<span class="en" lang="en">' + s.en + "</span></span>" +
+            '<span class="scale-bar"><i style="width:' + s.pct + '%"></i></span>' +
+            '<span class="scale-ex">' + s.ex + "</span>" +
+            "</div>"
+          );
+        }).join("") +
+        "</div></section>"
+      );
+    }
+
+    /* Okuma metni (variant: "ad" → ilan kâğıdı) */
+    if (block.type === "reading") {
+      return (
+        '<section class="block">' +
+        '<h2 class="block-title">' + block.title + "</h2>" +
+        (block.intro ? '<p class="block-intro">' + block.intro + "</p>" : "") +
+        '<div class="reading' + (block.variant ? " reading-" + block.variant : "") + '">' +
+        block.paragraphs.map(function (p) {
+          return '<p class="tr">' + p.tr + "</p>" + (p.en ? '<p class="en" lang="en">' + p.en + "</p>" : "");
+        }).join("") +
+        "</div></section>"
+      );
+    }
+
+    /* Konuşma soruları: öğrenci kendi cevabını verir */
+    if (block.type === "speak") {
+      return (
+        '<section class="block">' +
+        '<h2 class="block-title">' + block.title + "</h2>" +
+        (block.intro ? '<p class="block-intro">' + block.intro + "</p>" : "") +
+        '<ol class="speak">' +
+        block.items.map(function (it) {
+          return (
+            "<li>" +
+            '<p class="speak-q">' + it.q + "</p>" +
+            (it.en ? '<p class="en" lang="en">' + it.en + "</p>" : "") +
+            '<p class="speak-sample"><span>Örnek:</span> ' + it.sample + "</p>" +
+            "</li>"
+          );
+        }).join("") +
+        "</ol></section>"
       );
     }
 
