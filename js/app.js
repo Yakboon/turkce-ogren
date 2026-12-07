@@ -125,7 +125,7 @@
         b.type === "cases" || b.type === "directions" || b.type === "transport" || b.type === "menu" ||
         b.type === "weather" || b.type === "clothes" || b.type === "countries" || b.type === "whose" ||
         b.type === "form" || b.type === "diary" || b.type === "hobbies" ||
-        b.type === "vocab" || b.type === "scale" || b.type === "reading" || b.type === "speak" || b.type === "portraits";
+        b.type === "vocab" || b.type === "scale" || b.type === "reading" || b.type === "speak" || b.type === "portraits" || b.type === "write";
     });
 
     var prevLink = number > 1
@@ -151,6 +151,7 @@
       "</article>";
 
     setupQuizzes();
+    setupWriting(id, number);
 
     var toggle = app.querySelector(".toggle-en");
     if (toggle) {
@@ -236,6 +237,28 @@
         done = 0; right = 0;
         score.textContent = "";
         reset.hidden = true;
+      });
+    });
+  }
+
+  /* Yazma görevleri: kelime sayacı; yazılan metin bu tarayıcıda saklanır */
+  function setupWriting(id, number) {
+    app.querySelectorAll(".write-input").forEach(function (box, i) {
+      var key = "turkce-yaz:" + id + "/" + number + ":" + i;
+      var count = box.parentNode.querySelector(".write-count");
+      var min = Number(box.dataset.min) || 0;
+
+      function update() {
+        var words = box.value.trim() ? box.value.trim().split(/\s+/).length : 0;
+        count.textContent = words + " kelime" + (min ? " · hedef: en az " + min : "");
+        count.classList.toggle("is-enough", min > 0 && words >= min);
+      }
+
+      try { box.value = localStorage.getItem(key) || ""; } catch (e) { /* depolama kapalı */ }
+      update();
+      box.addEventListener("input", function () {
+        update();
+        try { localStorage.setItem(key, box.value); } catch (e) { /* depolama kapalı */ }
       });
     });
   }
@@ -1219,6 +1242,29 @@
           );
         }).join("") +
         "</ol></section>"
+      );
+    }
+
+    /* Yazma görevi: görev, kullanılacak kelimeler, yazı alanı, örnek metin */
+    if (block.type === "write") {
+      return (
+        '<section class="block">' +
+        '<h2 class="block-title">' + block.title + "</h2>" +
+        (block.intro ? '<p class="block-intro">' + block.intro + "</p>" : "") +
+        '<div class="write-list">' +
+        block.items.map(function (it) {
+          return (
+            '<div class="write-task">' +
+            '<p class="write-q">' + it.task + "</p>" +
+            (it.en ? '<p class="en" lang="en">' + it.en + "</p>" : "") +
+            (it.words ? '<p class="write-words"><span>Kullan:</span> ' + it.words.map(function (w) { return "<b>" + w + "</b>"; }).join(" · ") + "</p>" : "") +
+            '<textarea class="write-input" rows="6" lang="tr" spellcheck="false" data-min="' + (it.min || 0) + '" placeholder="Buraya yaz…" aria-label="Yazma alanı"></textarea>' +
+            '<p class="write-count" aria-live="polite"></p>' +
+            (it.sample ? '<details class="write-sample"><summary>Örnek metni göster</summary><p>' + it.sample + "</p></details>" : "") +
+            "</div>"
+          );
+        }).join("") +
+        "</div></section>"
       );
     }
 

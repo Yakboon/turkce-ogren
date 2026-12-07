@@ -6,6 +6,8 @@ A1'den C2'ye Türkçe öğreten, resimli ve etkileşimli bir web sitesi.
 
 **A2 seviyesinin 24 dersi** de hazır: her derste 10 yeni kelime, diyalog, okuma metni ve konuşma soruları var (toplam 240 kelime ve deyim). Dersler: geniş zaman (olumlu), geniş zaman (olumsuz ve soru), gelecek zaman, -ebilmek, gereklilik (-malı, lazım, gerek), emir kipi, karşılaştırma (daha, en, kadar), -la / -le ve -lı / -sız, bağlaçlar, -iyordu, -ken ve -ınca, -madan önce / -dıktan sonra, -mış, bir ara tekrar, dış görünüş ve karakter, -dır / -dan beri, -ki, -mak için ve bayramlar, şart -sa ile mağazada iade, -ip ile teknoloji, ettirgen fiillerle kuaför ve berber, fikir bildirme ve çevre, keşke + -sa ile kartpostal ve resmî e-posta ve bir genel tekrar dersi.
 
+**B1** hazırlanıyor (yaklaşık 26 ders): her derste 12 yeni kelime, diyalog, uzun okuma metni, alıştırmalar, konuşma soruları ve bir yazma görevi var. Öğrencinin yazdığı metin tarayıcıda saklanır ve kelime sayısı gösterilir. Hazır dersler: sıfat-fiil -an / -en (kitaplar), sıfat-fiil -dık / -acak (kayıp eşya), -ardı / -ırdı ile eski mahalle hayatı, -dığında ve -mıştı ile sinema, dolaylı anlatım (-dığını söyledi, -mesini istedi) ile iş hayatı, edilgen çatı ile Topkapı Sarayı ve Yerebatan Sarnıcı, -sa … -ardı ve -saydı … -ardı ile hayaller ve süper güçler, sebep bildirme (-dığı için, yüzünden, sayesinde) ile apartman toplantısı, -masına rağmen ve -dığı hâlde ile bir mezuniyet töreni, -arak / -erek ile dil öğrenme yöntemleri, -alı / -eli, -ana kadar, -ar -maz ve -dıkça ile barınaktan köpek sahiplenmek, tahmin bildiren -malı ve -dır ile gizemli bir komşu ve bir dedektif hikâyesi; 13. ders ara tekrar (12 deyim ve 6 test), -ma / -me + iyelik (-masını, -masına, -masından, -ması için) ile kuşak çatışması, -dığını / -acağını (bilmek, sanmak, fark etmek; ne yaptığını, nerede olduğunu) ile sürpriz bir doğum günü partisi, -mış gibi / -ıyormuş gibi ile bir tiyatro atölyesi, işteş (-ış: buluşmak, barışmak) ve dönüşlü (-ın: giyinmek, yıkanmak) fiiller ile bir lise buluşması, duyulan bilgi -ıyormuş / -acakmış / -ırmış ve haber dili (iddiaya göre, -dığı söyleniyor) ile apartmanda bir söylenti ve Van Gölü Canavarı.
+
 Canlı site: https://yakboon.github.io/turkce-ogren/ Derslerde çizimler, diyaloglar, tablolar, küçük alıştırmalar ve isteğe bağlı İngilizce çeviriler var.
 
 ## Çalıştırma
@@ -27,8 +29,9 @@ Sonra tarayıcıda `http://localhost:8080` adresini aç.
 | `js/app.js` | Sayfalar arası geçiş ve ders bloklarının gösterilmesi |
 | `js/data/a1.js` | A1 derslerinin içeriği |
 | `js/data/a2.js` | A2 derslerinin içeriği |
+| `js/data/b1.js` | B1 derslerinin içeriği |
 | `js/characters.js` | Karakterler (Tom, Ayşe, Mehmet Bey, Garson Emre…) ve sahneler |
-| `js/professions.js`, `food.js`, `family.js`, `home.js`, `time.js`, `city.js`, `cafe.js`, `weather.js`, `health.js`, `extras.js`, `a2-art.js`, `pictograms.js` | Derslerdeki SVG çizimler |
+| `js/professions.js`, `food.js`, `family.js`, `home.js`, `time.js`, `city.js`, `cafe.js`, `weather.js`, `health.js`, `extras.js`, `a2-art.js`, `b1-art.js`, `pictograms.js` | Derslerdeki SVG çizimler |
 
 ## Yeni ders eklemek
 

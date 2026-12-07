@@ -1174,3 +1174,38 @@ body {
   .scale-ex { grid-column: 1 / -1; }
   .reading { padding: 16px; }
 }
+
+/* ================= B1: yazma görevi ================= */
+.write-list { display: grid; gap: 12px; }
+.write-task {
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  text-align: left;
+}
+.write-q { margin: 0; font-weight: 700; font-size: 1.05rem; }
+.write-task .en { margin: 2px 0 0; font-size: 0.85rem; }
+.write-words { margin: 10px 0 0; font-size: 0.92rem; color: var(--muted); }
+.write-words span { font-weight: 700; color: var(--base); margin-right: 4px; }
+.write-words b { color: var(--text); font-weight: 600; }
+.write-input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fffdf9;
+  font: inherit;
+  line-height: 1.6;
+  resize: vertical;
+}
+.write-input:focus { outline: none; border-color: var(--base); box-shadow: 0 0 0 3px var(--glow, rgba(0, 0, 0, 0.08)); }
+.write-count { margin: 6px 0 0; font-size: 0.85rem; color: var(--muted); text-align: right; }
+.write-count.is-enough { color: #15803d; font-weight: 700; }
+.write-count.is-enough::after { content: " ✓"; }
+.write-sample { margin-top: 10px; }
+.write-sample summary { cursor: pointer; font-weight: 700; color: var(--base); font-size: 0.92rem; }
+.write-sample p { margin: 8px 0 0; padding: 12px 14px; background: #f8fafc; border-left: 4px solid var(--base); border-radius: 10px; font-style: italic; line-height: 1.6; color: var(--text); }
