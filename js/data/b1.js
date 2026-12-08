@@ -4556,6 +4556,2160 @@ window.COURSE = window.COURSE || {};
             ]
           }
         ]
+      },
+      /* ---------------- 19. Ders: -acaktı ve -malıydı ---------------- */
+      {
+        title: "Daha Erken Başlamalıydım!",
+        summary: "-acaktı: olmayan planlar (gelecekti ama gelmedi) · Kibar -acaktım: Bir şey soracaktım · Az kalsın · -malıydı / -mamalıydı: pişmanlık ve eleştiri · Kötü geçen bir taşınma günü",
+        intro: "Tom bugün Ayşe'nin apartmanına taşınıyor. Her şey planlıydı: Nakliyeciler dokuzda <b>gelecekti</b>, öğlen her şey <b>bitecekti</b>… Ama her şey ters gitti! Şimdi Tom pişman: <b>Daha erken başlamalıydım! Kolilerin üstüne yazmalıydım!</b> Bu derste olmayan planları (<b>-acaktı</b>) ve geçmişteki hataları (<b>-malıydı</b>) anlatmayı öğreneceğiz.",
+        blocks: [
+          {
+            type: "scene",
+            left: "tom",
+            right: "ayse",
+            leftText: "Her şey ters gitti!",
+            rightText: "Erken başlamalıydın!",
+            caption: "Tom'un yeni dairesinde taşınma günü. Her yerde koliler var.",
+            setting: "moving"
+          },
+          {
+            type: "vocab",
+            title: "Bu dersin 12 yeni kelimesi",
+            intro: "Aksilikler, hatalar ve pişmanlıklar.",
+            items: [
+              { tr: "pişman olmak", kind: "fiil", en: "to regret (+ -dan / -dığına)", ex: "O işi kabul ettiğime çok pişmanım.", exEn: "I really regret accepting that job." },
+              { tr: "aksilik", kind: "isim", en: "mishap, bad luck, something going wrong", ex: "Bugün başıma bir sürü aksilik geldi.", exEn: "Loads of things went wrong for me today." },
+              { tr: "ters gitmek", kind: "fiil", en: "to go wrong", ex: "Sabahtan beri her şey ters gidiyor!", exEn: "Everything has been going wrong since this morning!" },
+              { tr: "sakar", kind: "sıfat", en: "clumsy", ex: "Çok sakarım; her gün bir şey kırıyorum.", exEn: "I'm very clumsy; I break something every day." },
+              { tr: "dikkatsiz", kind: "sıfat", en: "careless", ex: "Dikkatsiz bir şoför arabama çarptı.", exEn: "A careless driver hit my car." },
+              { tr: "önceden", kind: "zarf", en: "in advance, beforehand", ex: "Restoranda yer yok; önceden rezervasyon yapmalıydık.", exEn: "There are no tables at the restaurant; we should have booked in advance." },
+              { tr: "son anda", kind: "zarf", en: "at the last minute", ex: "Her şeyi son anda yapıyorsun!", exEn: "You do everything at the last minute!" },
+              { tr: "telaşlanmak", kind: "fiil", en: "to panic, get flustered", ex: "Telaşlanma, daha çok vaktimiz var.", exEn: "Don't panic, we still have plenty of time." },
+              { tr: "devirmek", kind: "fiil", en: "to knock over", ex: "Kedi masadaki bardağı devirdi.", exEn: "The cat knocked over the glass on the table." },
+              { tr: "çizilmek", kind: "fiil", en: "to get scratched", ex: "Yeni telefonumun ekranı çizildi.", exEn: "My new phone's screen got scratched." },
+              { tr: "kırılgan", kind: "sıfat", en: "fragile", ex: "Dikkat, bu kolide kırılgan eşyalar var!", exEn: "Careful, there are fragile items in this box!" },
+              { tr: "az kalsın", kind: "zarf", en: "almost, nearly (something bad)", ex: "Az kalsın otobüsü kaçırıyordum!", exEn: "I almost missed the bus!" }
+            ]
+          },
+          {
+            type: "table",
+            title: "1. -acaktı / -ecekti: Plan vardı ama olmadı",
+            intro: "Gelecek zaman <b>-acak</b> + geçmiş <b>-tı</b>. Geçmişteki bir plan anlatılır; çoğu zaman plan gerçekleşmemiştir.",
+            wrap: true,
+            head: ["Kişi", "Örnek"],
+            rows: [
+              ["ben", "Dokuzda başla<b>yacaktım</b> ama uyuyakaldım."],
+              ["sen", "Bana yardım ed<b>ecektin</b>! Neredeydin?"],
+              ["o", "Nakliyeciler dokuzda gel<b>ecekti</b> ama öğlen geldiler."],
+              ["biz", "Bu yaz İtalya'ya git<b>ecektik</b> ama param yetmedi."],
+              ["siz", "Saat kaçta çık<b>acaktınız</b>?"],
+              ["onlar", "Yazın evlen<b>eceklerdi</b>, düğünü ertelediler."],
+              ["olumsuz", "Bugün kimseye söyle<b>meyecektim</b> ama dayanamadım!"]
+            ]
+          },
+          {
+            type: "note",
+            title: "Günlük konuşmada kibar -acaktım",
+            text: "Türkler bir şey sormadan ya da istemeden önce çok sık <b>-acaktım</b> der. Bu, “Bir şey sormak istiyordum” gibi kibar bir giriştir:<br><b>Bir şey soracaktım…</b> (I wanted to ask you something…)<br><b>Size bir şey diyecektim.</b> (I was going to tell you something.)<br><b>Hocam, ödevi yarın getirecektim, olur mu?</b> (Would it be OK if I brought the homework tomorrow?)"
+          },
+          {
+            type: "note",
+            title: "Az kalsın / neredeyse: Kötü bir şey oluyordu ama olmadı",
+            text: "<b>az kalsın</b> ya da <b>neredeyse</b> ile <b>-ıyordum</b> veya <b>-acaktım</b> kullanırız. İkisi de aynı anlamdadır:<br>Az kalsın merdivenden düş<b>üyordum</b>! = Az kalsın merdivenden düş<b>ecektim</b>!<br>(I almost fell down the stairs! = Ama düşmedim.)<br>Neredeyse uçağı kaçır<b>ıyorduk</b>."
+          },
+          {
+            type: "table",
+            title: "2. -malıydı / -meliydi: Yapmalıydım ama yapmadım",
+            intro: "A2'de <b>-malı</b> (şimdi gerekli) öğrendik. <b>-malı + -ydı</b>: Geçmişte gerekliydi ama yapılmadı. Pişmanlık ya da eleştiri anlatır.",
+            wrap: true,
+            head: ["Kişi", "Örnek"],
+            rows: [
+              ["ben", "Daha erken başla<b>malıydım</b>."],
+              ["sen", "Bana söyle<b>meliydin</b>! Yardım ederdim."],
+              ["o", "Nakliyeci daha dikkatli ol<b>malıydı</b>."],
+              ["biz", "Önceden rezervasyon yap<b>malıydık</b>."],
+              ["siz", "Doktora daha önce git<b>meliydiniz</b>."],
+              ["onlar", "Kolileri etiketle<b>meliydiler</b>."],
+              ["olumsuz", "O kadar çok ye<b>memeliydim</b>. Midem ağrıyor!"]
+            ]
+          },
+          {
+            type: "table",
+            title: "Şimdi mi, geçmiş mi, duyulan mı?",
+            intro: "Aynı fiil, üç farklı anlam.",
+            wrap: true,
+            head: ["Türkçe", "Anlam"],
+            rows: [
+              ["Erken çık<b>malıyız</b>.", "Şimdi gerekli. (A2)"],
+              ["Erken çık<b>malıydık</b>.", "Gerekliydi ama yapmadık. (pişmanlık)"],
+              ["Erken çık<b>malıymışız</b>.", "Biri söyledi: gerekliymiş. (18. ders)"],
+              ["Yarın gel<b>ecek</b>.", "Plan: gelecek."],
+              ["Dün gel<b>ecekti</b>.", "Plan vardı ama gelmedi."],
+              ["Yarın gel<b>ecekmiş</b>.", "Biri söyledi: gelecek. (18. ders)"]
+            ]
+          },
+          {
+            type: "table",
+            title: "3. Aynı anlamın başka yolları",
+            intro: "Konuşurken bunları da sık sık duyarsın.",
+            wrap: true,
+            head: ["Kalıp", "Örnek"],
+            rows: [
+              ["-ması gerekiyordu", "Asansörü önceden ayırtmam <b>gerekiyordu</b>."],
+              ["-ması lazımdı", "Bunu bana daha önce söylemen <b>lazımdı</b>."],
+              ["Keşke -saydı (7. ders)", "<b>Keşke</b> daha erken başla<b>saydım</b>!"],
+              ["-dığına pişman olmak", "O kanepeyi al<b>dığıma pişmanım</b>."],
+              ["-malıydı ama…", "Gelmeliydi <b>ama</b> gelmedi."]
+            ]
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog 1: Sabah dokuz buçuk, apartmanın önü",
+            left: "riza",
+            lines: [
+              { who: "tom", tr: "Günaydın Rıza Bey! Bugün taşınıyorum. Nakliyeciler dokuzda gelecekti ama hâlâ yoklar.", en: "Good morning, Rıza Bey! I'm moving in today. The movers were supposed to come at nine, but they're still not here." },
+              { who: "riza", tr: "Hoş geldiniz Tom Bey! Ama bir sorun var: Asansör bugün bakımda.", en: "Welcome, Tom Bey! But there's a problem: the lift is under maintenance today." },
+              { who: "tom", tr: "Ne? Ama ben beşinci kata taşınıyorum! Bütün eşyaları merdivenden mi çıkaracağız?", en: "What? But I'm moving to the fifth floor! Are we going to carry everything up the stairs?" },
+              { who: "riza", tr: "Maalesef. Bana önceden haber vermeliydiniz. Bakımı başka bir güne alırdım.", en: "I'm afraid so. You should have let me know in advance. I'd have moved the maintenance to another day." },
+              { who: "tom", tr: "Haklısınız. Size söyleyecektim ama unuttum. Her şeyi son anda yapıyorum.", en: "You're right. I was going to tell you, but I forgot. I do everything at the last minute." },
+              { who: "riza", tr: "Telaşlanmayın. Ben size yardım ederim. Bu arada bir söylenti duydum: İngiltere'ye dönüyormuşsunuz?", en: "Don't panic. I'll help you. By the way, I heard a rumour: you're going back to England, apparently?" },
+              { who: "tom", tr: "Ha ha! Hayır Rıza Bey, sadece beşinci kata taşınıyorum.", en: "Ha ha! No, Rıza Bey, I'm just moving to the fifth floor." }
+            ]
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog 2: Akşam, Tom'un yeni dairesinde",
+            left: "tom",
+            lines: [
+              { who: "ayse", tr: "Tom! Hoş geldin komşu! Taşınma nasıl geçti?", en: "Tom! Welcome, neighbour! How did the move go?" },
+              { who: "tom", tr: "Sorma! Bugün başıma gelmeyen aksilik kalmadı.", en: "Don't ask! Every possible mishap happened to me today." },
+              { who: "ayse", tr: "Neler oldu? Anlat!", en: "What happened? Tell me!" },
+              { who: "tom", tr: "Nakliyeciler dokuzda gelecekti, on ikide geldiler. Asansör bakımdaydı, her şeyi beş kat merdivenden çıkardık. Öğlen bitecektik, akşam yedide bitirdik.", en: "The movers were supposed to come at nine; they came at twelve. The lift was under maintenance, so we carried everything up five floors of stairs. We were going to finish by noon; we finished at seven in the evening." },
+              { who: "ayse", tr: "Vay be! Başka?", en: "Wow! What else?" },
+              { who: "tom", tr: "Nakliyecilerden biri çok sakardı. Kanepeyi duvara çarptı, duvar çizildi. Sonra büyük aynayı düşürdü ve ayna çatladı.", en: "One of the movers was very clumsy. He banged the sofa into the wall, and the wall got scratched. Then he dropped the big mirror and it cracked." },
+              { who: "ayse", tr: "Eyvah! Kolinin üstüne “Kırılgan” yazmadın mı?", en: "Oh no! Didn't you write “Fragile” on the box?" },
+              { who: "tom", tr: "Hayır, yazmalıydım. Kolileri hiç etiketlemedim. Şimdi mutfak eşyaları yatak odasında, kitaplar banyoda!", en: "No, I should have. I didn't label the boxes at all. Now the kitchen things are in the bedroom and the books are in the bathroom!" },
+              { who: "ayse", tr: "Ha ha! Bana söylemeliydin. Ben hepsini etiketlerdim!", en: "Ha ha! You should have told me. I'd have labelled them all!" },
+              { who: "tom", tr: "Biliyorum. Bir de ben telaşlandım ve kahvemi bilgisayarın üstüne devirdim. Az kalsın bilgisayar bozuluyordu!", en: "I know. And then I panicked and knocked my coffee over onto the computer. The computer almost broke!" },
+              { who: "ayse", tr: "Zavallı Tom! Çok yorulmuşsun. Bu kadar yorgunken biraz dikkatsiz olman normal.", en: "Poor Tom! You're worn out. It's normal to be a bit careless when you're this tired." },
+              { who: "tom", tr: "Pişmanım, Ayşe. Daha erken başlamalıydım, her şeyi önceden planlamalıydım. Bir dahaki sefere…", en: "I regret it, Ayşe. I should have started earlier, I should have planned everything in advance. Next time…" },
+              { who: "ayse", tr: "Bir dahaki sefer mi? Yine mi taşınacaksın?", en: "Next time? Are you going to move again?" },
+              { who: "tom", tr: "Asla! Burada kalıyorum. Ha, sana bir şey soracaktım: Yarın kahvaltıya gelir misin? Mutfağım hâlâ kolilerle dolu, ben de senin evine gelecektim aslında!", en: "Never! I'm staying here. Oh, I wanted to ask you something: will you come for breakfast tomorrow? My kitchen is still full of boxes, so actually I was going to come to your place!" },
+              { who: "ayse", tr: "Ha ha! Tamam, gel. Ama sakın bardak devirme!", en: "Ha ha! OK, come. But don't you dare knock over any glasses!" }
+            ]
+          },
+          {
+            type: "reading",
+            title: "Okuma: Yirmi yaşındaki kendime mektup",
+            intro: "Altmış yaşındaki gazeteci Sevim Erdem, köşe yazısında genç hâline bir mektup yazdı.",
+            paragraphs: [
+              { tr: "Sevgili yirmi yaşındaki Sevim, bu mektubu sana kırk yıl sonra yazıyorum. Şu anda üniversitedesin, hayatın önünde. Sana birkaç şey söylemek istiyorum. Ama merak etme, kızmayacağım. Sadece benim yaptığım hataları sen yapma diye yazıyorum.", en: "Dear twenty-year-old Sevim, I'm writing this letter to you forty years later. Right now you're at university, with your life ahead of you. I want to tell you a few things. But don't worry, I won't be angry. I'm only writing so that you don't make the mistakes I made." },
+              { tr: "Sen mimar olacaktın. Çocukluğundan beri binalar çizerdin. Ama annen “Gazetecilik daha iyi” dedi, sen de dinledin. Gazeteciliği sevdim, pişman değilim. Ama bazen düşünüyorum: Kendi kararını kendin vermeliydin. Başkalarının hayalini değil, kendi hayalini yaşamalıydın.", en: "You were going to be an architect. You used to draw buildings ever since you were a child. But your mother said, “Journalism is better,” and you listened. I came to love journalism; I don't regret it. But sometimes I think: you should have made your own decision. You should have lived your own dream, not other people's." },
+              { tr: "Üniversitenin son yılında Japonya'da bir yıl okuyacaktın. Burs bile almıştın. Ama son anda korktun ve gitmedin. Gitmeliydin! O kadar korkmamalıydın. Hayatta en çok yapmadığımız şeylere pişman oluyoruz, yaptıklarımıza değil.", en: "In your last year at university you were going to study in Japan for a year. You'd even got a scholarship. But at the last minute you got scared and didn't go. You should have gone! You shouldn't have been so afraid. In life we regret the things we didn't do most, not the things we did." },
+              { tr: "En yakın arkadaşın Leyla'yla küçük bir kavga yüzünden yıllarca konuşmadınız. Onu aramalıydın. Leyla on yıl önce başka bir şehre taşındı ve haberleşmeyi tamamen bıraktık. Gururlu olmamalıydın. Bir de anneannenle daha çok vakit geçirmeliydin. Onun hikâyelerini kaydetmeliydin. Şimdi o hikâyeleri hatırlamaya çalışıyorum ama çoğunu unuttum.", en: "You and your best friend Leyla didn't speak for years because of a small fight. You should have called her. Ten years ago Leyla moved to another city and we completely lost touch. You shouldn't have been so proud. And you should have spent more time with your grandmother. You should have recorded her stories. Now I try to remember those stories, but I've forgotten most of them." },
+              { tr: "Ama sevgili Sevim, sakın üzülme. Hata yapacaksın, çünkü herkes hata yapar. Hatalarından öğreneceksin. Benim sana son tavsiyem şu: “Keşke” deme, “Neden olmasın?” de. Ve lütfen, her şeyi son ana bırakma! Sevgilerle, altmış yaşındaki sen.", en: "But dear Sevim, don't be sad. You'll make mistakes, because everyone does. You'll learn from your mistakes. My last piece of advice to you is this: don't say “If only”; say “Why not?” And please, don't leave everything to the last minute! With love, sixty-year-old you." }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Okuduğunu anladın mı?",
+            items: [
+              { q: "Sevim gençken ne olmak istiyordu?", options: ["Mimar", "Gazeteci", "Öğretmen"], answer: "Mimar" },
+              { q: "Sevim neden gazeteci oldu?", options: ["Annesi istedi.", "Mimarlığı sevmedi.", "Bursu kaybetti."], answer: "Annesi istedi." },
+              { q: "Sevim Japonya'ya neden gitmedi?", options: ["Son anda korktu.", "Burs alamadı.", "Annesi izin vermedi."], answer: "Son anda korktu." },
+              { q: "Sevim'e göre insanlar en çok neye pişman oluyor?", options: ["Yapmadıkları şeylere", "Yaptıkları şeylere", "Kavgalarına"], answer: "Yapmadıkları şeylere" },
+              { q: "Sevim'in son tavsiyesi ne?", options: ["Neden olmasın? de.", "Daha çok çalış.", "Annene her zaman uy."], answer: "Neden olmasın? de." }
+            ]
+          },
+          {
+            type: "suffixQuiz",
+            title: "Alıştırma 1: -acaktı mı, -malıydı mı?",
+            intro: "Doğru eki seç.",
+            items: [
+              { word: "gel", after: "Nakliyeciler dokuzda … ama öğlen geldiler.", options: ["-ecekti", "-meliydi", "-iyordu"], answer: "-ecekti" },
+              { word: "başla", after: "Daha erken … . Şimdi çok geç! (ben)", options: ["-malıydım", "-yacaktım", "-malıyım"], answer: "-malıydım" },
+              { word: "git", after: "Bu yaz İtalya'ya … ama param yetmedi. (biz)", options: ["-ecektik", "-meliydik", "-miştik"], answer: "-ecektik" },
+              { word: "söyle", after: "Bana … ! Ben de yardım ederdim. (sen)", options: ["-meliydin", "-yecektin", "-yeceksin"], answer: "-meliydin" },
+              { word: "sor", after: "Hocam, bir şey … .", options: ["-acaktım", "-malıydım", "-mıştım"], answer: "-acaktım" },
+              { word: "ye", after: "O kadar çok … . Midem ağrıyor! (ben)", options: ["-memeliydim", "-meyecektim", "-mezdim"], answer: "-memeliydim" },
+              { word: "düş", after: "Az kalsın merdivenden … ! (ben)", options: ["-ecektim", "-meliydim", "-sem"], answer: "-ecektim" },
+              { word: "etiketle", after: "Kolileri … . Şimdi hiçbir şey bulamıyorum. (ben)", options: ["-meliydim", "-yecektim", "-miyordum"], answer: "-meliydim" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 2: Ne dersin?",
+            items: [
+              { q: "Arkadaşın şemsiye almadı ve sırılsıklam oldu. Ona ne dersin?", options: ["Şemsiye almalıydın.", "Şemsiye alacaktın.", "Şemsiye almalısın."], answer: "Şemsiye almalıydın." },
+              { q: "Sinemaya gitmeyi planlamıştın ama hastalandın. Ne dersin?", options: ["Sinemaya gidecektim ama hastalandım.", "Sinemaya gitmeliydim.", "Sinemaya gidiyormuşum."], answer: "Sinemaya gidecektim ama hastalandım." },
+              { q: "Öğretmenine kibarca bir soru sormak istiyorsun. Nasıl başlarsın?", options: ["Hocam, bir şey soracaktım.", "Hocam, bir şey sormalıydım.", "Hocam, bir şey sormuşum."], answer: "Hocam, bir şey soracaktım." },
+              { q: "Sınavdan önce hiç çalışmadın ve kötü not aldın. Ne dersin?", options: ["Daha çok çalışmalıydım.", "Daha çok çalışacaktım.", "Daha çok çalışmalıyım."], answer: "Daha çok çalışmalıydım." },
+              { q: "Bisikletten neredeyse düştün ama düşmedin. Ne dersin?", options: ["Az kalsın düşüyordum!", "Düşmeliydim!", "Düşecekmişim!"], answer: "Az kalsın düşüyordum!" },
+              { q: "Kardeşin senin pastanı izin almadan yedi. Ne dersin?", options: ["Önce bana sormalıydın!", "Önce bana soracaktın.", "Önce bana sormalısın."], answer: "Önce bana sormalıydın!" },
+              { q: "Restoranda yer yok, çünkü rezervasyon yapmadınız. Ne dersin?", options: ["Önceden rezervasyon yapmalıydık.", "Önceden rezervasyon yapacaktık.", "Önceden rezervasyon yapmalıymışız."], answer: "Önceden rezervasyon yapmalıydık." },
+              { q: "Bir sırrı arkadaşına anlattın ve o herkese söyledi. Ne dersin?", options: ["Ona söylememeliydim.", "Ona söylemeyecektim.", "Ona söylemiyordum."], answer: "Ona söylememeliydim." }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 3: Hangi anlam?",
+            items: [
+              { q: "Doktora gitmeliyim.", options: ["Şimdi gerekli.", "Gerekliydi ama yapmadım.", "Biri söyledi."], answer: "Şimdi gerekli." },
+              { q: "Doktora gitmeliydim.", options: ["Gerekliydi ama yapmadım.", "Şimdi gerekli.", "Biri söyledi."], answer: "Gerekliydi ama yapmadım." },
+              { q: "Doktora gitmeliymişim.", options: ["Biri söyledi.", "Şimdi gerekli.", "Gerekliydi ama yapmadım."], answer: "Biri söyledi." },
+              { q: "Tom dün bize gelecekti.", options: ["Plan vardı ama olmadı.", "Gelecekte olacak.", "Biri söyledi."], answer: "Plan vardı ama olmadı." },
+              { q: "Tom yarın bize gelecekmiş.", options: ["Biri söyledi.", "Plan vardı ama olmadı.", "Gerekliydi."], answer: "Biri söyledi." },
+              { q: "Tom yarın bize gelecek.", options: ["Gelecekte olacak.", "Plan vardı ama olmadı.", "Biri söyledi."], answer: "Gelecekte olacak." }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 4: Kelimeler",
+            items: [
+              { q: "Yaptığın ya da yapmadığın bir şey için üzülmek: ___", options: ["pişman olmak", "telaşlanmak", "çizilmek"], answer: "pişman olmak" },
+              { q: "Planlamadığın, kötü ve küçük bir olay: ___", options: ["aksilik", "tesadüf", "ihtimal"], answer: "aksilik" },
+              { q: "İşlerin kötü gitmesi: ___", options: ["ters gitmek", "devirmek", "toparlanmak"], answer: "ters gitmek" },
+              { q: "Sık sık bir şeyler düşüren, kıran kişi: ___", options: ["sakar", "kırılgan", "meraklı"], answer: "sakar" },
+              { q: "Dikkat etmeyen, özensiz: ___", options: ["dikkatsiz", "güvenilir", "sadık"], answer: "dikkatsiz" },
+              { q: "Bir şeyden daha önce, zamanından önce: ___", options: ["önceden", "son anda", "az kalsın"], answer: "önceden" },
+              { q: "Zamanın neredeyse bittiği an: ___", options: ["son anda", "önceden", "sözde"], answer: "son anda" },
+              { q: "Heyecan ve korkuyla acele etmek: ___", options: ["telaşlanmak", "pişman olmak", "övünmek"], answer: "telaşlanmak" },
+              { q: "Bir şeye çarpıp onu yere düşürmek: ___", options: ["devirmek", "çizilmek", "uydurmak"], answer: "devirmek" },
+              { q: "Bir yüzeyde ince bir iz oluşması: ___", options: ["çizilmek", "devirmek", "kırılgan"], answer: "çizilmek" },
+              { q: "Kolay kırılan: ___", options: ["kırılgan", "sakar", "dikkatsiz"], answer: "kırılgan" },
+              { q: "“Kötü bir şey neredeyse oluyordu ama olmadı” anlamında: ___", options: ["az kalsın", "önceden", "muhtemelen"], answer: "az kalsın" }
+            ]
+          },
+          {
+            type: "speak",
+            title: "Konuşalım: Planlar ve pişmanlıklar",
+            intro: "Cevaplarında <b>-acaktım ama…, -malıydım, -mamalıydım, az kalsın</b> kullan.",
+            items: [
+              { q: "Geçen hafta ne yapacaktın ama yapamadın? Neden?", sample: "Cumartesi müzeye gidecektim ama yağmur yağdı, evde kaldım.", en: "What were you going to do last week but couldn't? Why?" },
+              { q: "Hiç taşındın mı? Neler ters gitti?", sample: "Evet, iki yıl önce. Kolileri etiketlemedim; tabakları bir hafta bulamadım. Etiketlemeliydim!", en: "Have you ever moved? What went wrong?" },
+              { q: "Bugüne kadar en çok neye pişman oldun?", sample: "Üniversitede bir yıl yurt dışında okuyabilirdim ama gitmedim. Gitmeliydim.", en: "What have you regretted most so far?" },
+              { q: "Hiç son anda bir şey yaptın mı? Ne oldu?", sample: "Bir sunumu son gece hazırladım. Sabah çok yorgundum. Önceden hazırlamalıydım.", en: "Have you ever done something at the last minute? What happened?" },
+              { q: "Hiç az kalsın bir uçağı, treni ya da otobüsü kaçırdın mı?", sample: "Evet! Havalimanına geç kaldım, az kalsın uçağı kaçırıyordum. Son anda kapıya koştum.", en: "Have you ever almost missed a plane, train or bus?" },
+              { q: "Sakar mısın? En son neyi devirdin ya da kırdın?", sample: "Biraz sakarım. Dün sabah kahvemi masaya devirdim, bütün kâğıtlarım ıslandı.", en: "Are you clumsy? What did you last knock over or break?" },
+              { q: "Bir arkadaşın sana kötü bir haberi geç söyledi. Ona ne dersin?", sample: "Bana daha önce söylemeliydin! Ben de sana yardım ederdim.", en: "A friend told you some bad news late. What do you say to them?" },
+              { q: "Telaşlanınca ne yaparsın?", sample: "Telaşlanınca hep bir şey unutuyorum. Geçen hafta telaşla anahtarımı evde bıraktım.", en: "What do you do when you panic?" },
+              { q: "Yirmi yaşındaki kendine bir tavsiye verseydin ne derdin?", sample: "Daha çok seyahat etmeliydin, o kadar çok çalışmamalıydın derdim.", en: "If you gave your twenty-year-old self one piece of advice, what would you say?" },
+              { q: "Rol oyunu: Öğretmeninden ödevi yarın getirmek için kibarca izin iste.", sample: "– Hocam, bir şey soracaktım. Ödevi bugün getirecektim ama bilgisayarım bozuldu. Yarın getirsem olur mu? – Tamam, ama bir daha olmasın!", en: "Role play: politely ask your teacher for permission to bring your homework tomorrow." }
+            ]
+          },
+          {
+            type: "write",
+            title: "Yazalım",
+            intro: "<b>-acaktı, -malıydı / -mamalıydı, az kalsın</b> kullan.",
+            items: [
+              {
+                task: "1. Her şeyin ters gittiği bir günü anlat. Ne yapacaktın? Neler oldu? Ne yapmalıydın?",
+                en: "Describe a day when everything went wrong. What were you going to do? What happened? What should you have done?",
+                words: ["-acaktım", "-malıydım", "az kalsın", "aksilik", "son anda"],
+                min: 80,
+                sample: "Geçen ay önemli bir iş görüşmem vardı. Sabah yedide kalkacaktım ama alarmım çalmadı ve sekizde uyandım. Çok telaşlandım. Giyinirken kahvemi gömleğimin üstüne devirdim, başka bir gömlek giymek zorunda kaldım. Otobüse koştum, az kalsın düşüyordum! Otobüste dosyamı evde unuttuğumu fark ettim. Görüşmeye on beş dakika geç kaldım. Neyse ki görüşme iyi geçti ve işi aldım. Ama o gün çok şey öğrendim: Akşamdan hazırlanmalıydım, kıyafetimi ve dosyamı önceden hazırlamalıydım. Hiçbir şeyi son ana bırakmamalıydım. Şimdi her akşam yatmadan önce ertesi günün planını yapıyorum ve iki alarm kuruyorum."
+              },
+              {
+                task: "2. On yıl önceki kendine kısa bir mektup yaz. Neyi yapmalıydın, neyi yapmamalıydın?",
+                en: "Write a short letter to yourself ten years ago. What should you have done, and what shouldn't you have done?",
+                words: ["-malıydın", "-mamalıydın", "-acaktın", "pişman olmak", "önceden"],
+                min: 60,
+                sample: "Sevgili on yıl önceki ben, sana birkaç tavsiye vermek istiyorum. Sen piyano öğrenecektin ve bir öğretmen bile bulmuştun ama hiç başlamadın. Başlamalıydın! Bir de o kadar çok çalışmamalıydın; ailene ve arkadaşlarına daha çok vakit ayırmalıydın. Para biriktirmeye de önceden başlamalıydın. Ama çok üzülme, her şey kötü değildi. Türkçe öğrenmeye başladın ve bu harika bir karardı. Bunun için hiç pişman değilim. Sevgilerle, bugünkü sen."
+              }
+            ]
+          }
+        ]
+      },
+      /* ---------------- 20. Ders: Resmî dil ---------------- */
+      {
+        title: "Belgelerinizin Aslı Gerekmektedir",
+        summary: "Resmî dil: -maktadır / -mektedir · -ması gerekmektedir, zorunludur, rica olunur · Günlük dil ↔ resmî dil · Dilekçe yazmak · Göç İdaresi'nde ikamet izni",
+        intro: "Marie'nin ikamet izninin süresi doluyor. Bugün izni yenilemek için Göç İdaresi'ne gidiyor. Memur Sevda Hanım çok kibar ama çok resmî konuşuyor: <b>Belgelerinizin aslını getirmeniz gerekmektedir.</b> Bu derste resmî dairelerde, duyurularda ve dilekçelerde kullanılan dili öğreneceğiz. Bir de günlük dile nasıl “çevireceğimizi”!",
+        blocks: [
+          {
+            type: "scene",
+            left: "marie",
+            right: "sevda",
+            leftText: "Kolay gelsin!",
+            rightText: "Belgeleriniz eksiktir.",
+            caption: "Göç İdaresi'nde 3 numaralı gişe. Marie, memur Sevda Hanım'la konuşuyor.",
+            setting: "govoffice"
+          },
+          {
+            type: "vocab",
+            title: "Bu dersin 12 yeni kelimesi",
+            intro: "Resmî dairelerde her gün duyacağın kelimeler.",
+            items: [
+              { tr: "başvuru", kind: "isim", en: "application (başvuru yapmak = to apply)", ex: "Başvurumu internetten yaptım.", exEn: "I made my application online." },
+              { tr: "belge", kind: "isim", en: "document", ex: "Hangi belgeleri getirmem gerekiyor?", exEn: "Which documents do I need to bring?" },
+              { tr: "dilekçe", kind: "isim", en: "petition, formal written request", ex: "Okul müdürüne bir dilekçe yazdım.", exEn: "I wrote a formal request to the school principal." },
+              { tr: "fotokopi", kind: "isim", en: "photocopy", ex: "Pasaportunuzun fotokopisini de getirin.", exEn: "Bring a photocopy of your passport too." },
+              { tr: "onaylamak", kind: "fiil", en: "to approve, certify", ex: "Başvurunuz onaylandı; kartınız postayla gelecek.", exEn: "Your application has been approved; your card will come by post." },
+              { tr: "harç", kind: "isim", en: "official fee", ex: "Harcı bankaya ödedim ve dekontu aldım.", exEn: "I paid the fee at the bank and got the receipt." },
+              { tr: "memur", kind: "isim", en: "civil servant, clerk", ex: "Gişedeki memur bana bir form verdi.", exEn: "The clerk at the counter gave me a form." },
+              { tr: "süresi dolmak", kind: "fiil", en: "to expire", ex: "Pasaportumun süresi gelecek ay doluyor.", exEn: "My passport expires next month." },
+              { tr: "yenilemek", kind: "fiil", en: "to renew", ex: "Ehliyetimi yenilemem lazım.", exEn: "I need to renew my driving licence." },
+              { tr: "eksik", kind: "sıfat", en: "missing, incomplete", ex: "Dosyanızda bir belge eksik.", exEn: "One document is missing from your file." },
+              { tr: "geçerli", kind: "sıfat", en: "valid", ex: "Bu bilet sadece bugün geçerli.", exEn: "This ticket is only valid today." },
+              { tr: "zorunlu", kind: "sıfat", en: "compulsory, mandatory", ex: "Toplantıya katılmak zorunlu değil.", exEn: "Attending the meeting isn't compulsory." }
+            ]
+          },
+          {
+            type: "note",
+            title: "Bunları zaten biliyorsun!",
+            text: "Resmî dilin bazı parçalarını daha önce öğrendik:<br>• <b>-ınız / -iniz</b> (A2, 6. ders): Lütfen bekle<b>yiniz</b>.<br>• <b>-dır</b> ile kesin bilgi (12. ders): Sigara içmek yasak<b>tır</b>.<br>• <b>Edilgen</b> (6. ders): Başvurular internetten yap<b>ılır</b>.<br>Bu derste bunlara yenilerini ekleyeceğiz."
+          },
+          {
+            type: "table",
+            title: "1. -maktadır / -mektedir: Resmî şimdiki zaman",
+            intro: "Fiil + <b>-makta / -mekte</b> + <b>-dır / -dir</b>. Duyurularda, haberlerde ve resmî yazılarda <b>-ıyor</b> ve <b>-ır</b> yerine kullanılır.",
+            wrap: true,
+            head: ["Günlük → Resmî", "Örnek"],
+            rows: [
+              ["alıyoruz → alın<b>maktadır</b>", "Başvurular internetten alın<b>maktadır</b>."],
+              ["devam ediyor → devam et<b>mektedir</b>", "Yol çalışmaları devam et<b>mektedir</b>."],
+              ["bekliyoruz → bekle<b>mekteyiz</b>", "Görüşlerinizi bekle<b>mekteyiz</b>."],
+              ["kabul etmiyoruz →<br>kabul edil<b>memektedir</b>", "Eksik başvurular kabul edil<b>memektedir</b>."],
+              ["gerekiyor → gerek<b>mektedir</b>", "Randevu almanız gerek<b>mektedir</b>."]
+            ]
+          },
+          {
+            type: "table",
+            title: "2. Gerekli, zorunlu, yasak",
+            intro: "Resmî yazılarda kural ve zorunluluk böyle anlatılır.",
+            wrap: true,
+            head: ["Kalıp", "Örnek"],
+            rows: [
+              ["-ması gerekmektedir", "Belgelerinizin aslını getir<b>meniz gerekmektedir</b>."],
+              ["-mak zorunludur", "Randevu al<b>mak zorunludur</b>."],
+              ["-ması rica olunur", "Telefonların kapatıl<b>ması rica olunur</b>."],
+              ["-mak yasaktır", "Binaya hayvanla gir<b>mek yasaktır</b>."],
+              ["-madan … yapılamaz", "Harç öde<b>nmeden</b> başvuru <b>yapılamaz</b>."],
+              ["-mak üzere (= -mak için)", "İkamet izni al<b>mak üzere</b> başvurdum."]
+            ]
+          },
+          {
+            type: "table",
+            title: "3. Resmî dil ↔ Günlük dil",
+            intro: "Memur böyle söyler, arkadaşına sen böyle anlatırsın.",
+            wrap: true,
+            head: ["Memur", "Sen, arkadaşına"],
+            rows: [
+              ["Belgelerinizin aslını getirmeniz gerekmektedir.", "Belgelerin aslını getirmem lazımmış."],
+              ["Lütfen formu doldurunuz.", "Formu doldurmamı istedi."],
+              ["Harç ödenmeden başvuru yapılamaz.", "Önce harcı ödemem gerekiyor."],
+              ["Başvurunuz onaylanmıştır.", "Başvurum onaylandı!"],
+              ["Kartınız adresinize gönderilecektir.", "Kartımı eve postayla yollayacaklar."]
+            ]
+          },
+          {
+            type: "note",
+            title: "Resmî dairede kibar konuşmak",
+            text: "<b>Kolay gelsin!</b> Çalışan birine selam verirken. (Türkler bunu çok sever!)<br><b>Rica etsem…</b> / <b>Mümkünse…</b> Kibar bir istek başlatırken.<br><b>Bir şey soracaktım.</b> (19. ders) · <b>Acaba … -abilir miyim?</b>: Acaba yarın gelebilir miyim?<br><b>Kusura bakmayın.</b> Özür dilerken.<br>Memur sana <b>efendim</b> ve <b>siz</b> der; sen de <b>Hanımefendi / Beyefendi</b> ya da <b>Sevda Hanım</b> dersin."
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog 1: Gişe 3",
+            left: "marie",
+            lines: [
+              { who: "marie", tr: "Merhaba, kolay gelsin! Saat on bire randevum vardı. Sıra numaram 147.", en: "Hello, hope your work's going well! I had an appointment at eleven. My queue number is 147." },
+              { who: "sevda", tr: "Hoş geldiniz, buyurun oturun. İşleminiz nedir efendim?", en: "Welcome, please sit down. What is your business, madam?" },
+              { who: "marie", tr: "İkamet iznimin süresi gelecek ay doluyor. Yenilemek istiyorum.", en: "My residence permit expires next month. I'd like to renew it." },
+              { who: "sevda", tr: "Pasaportunuzu ve başvuru formunuzu alabilir miyim?", en: "May I have your passport and your application form?" },
+              { who: "marie", tr: "Tabii, buyurun. Fotokopilerini de getirdim.", en: "Of course, here you are. I've brought photocopies as well." },
+              { who: "sevda", tr: "Teşekkür ederim. Fotoğraflarınız uygundur. Kira sözleşmeniz de geçerlidir. Ama sağlık sigortası poliçeniz dosyada bulunmamaktadır.", en: "Thank you. Your photos are suitable. Your rental contract is also valid. However, your health insurance policy is not in the file." },
+              { who: "marie", tr: "Ah, kusura bakmayın! Evde unuttum. Telefonumda bir kopyası var, olur mu?", en: "Oh, I'm sorry! I forgot it at home. I have a copy on my phone; is that OK?" },
+              { who: "sevda", tr: "Maalesef olmaz efendim. Belgelerin aslının ya da onaylı bir kopyasının getirilmesi zorunludur. Bir de harç dekontunu göremiyorum.", en: "I'm afraid not, madam. The original documents or a certified copy must be brought. And I can't see the fee receipt either." },
+              { who: "marie", tr: "Harcı da mı ödemem gerekiyor? Bunu bilmiyordum.", en: "Do I have to pay the fee too? I didn't know that." },
+              { who: "sevda", tr: "Evet. Harç ödenmeden başvuru onaylanamaz. Harcı vezneye ya da bankaya ödeyebilirsiniz.", en: "Yes. An application cannot be approved before the fee is paid. You can pay the fee at the cashier's desk or at a bank." },
+              { who: "marie", tr: "Rica etsem, yarın eksik belgeleri getirsem, yeniden randevu almam gerekir mi?", en: "Could I ask: if I bring the missing documents tomorrow, will I need to make a new appointment?" },
+              { who: "sevda", tr: "Gerek yok. Dosyanız bende kalacaktır. Yarın doğrudan 3 numaralı gişeye gelmeniz yeterlidir.", en: "No need. Your file will stay with me. It's enough for you to come straight to counter 3 tomorrow." },
+              { who: "marie", tr: "Çok teşekkür ederim, çok yardımcı oldunuz.", en: "Thank you very much, you've been very helpful." },
+              { who: "sevda", tr: "Rica ederim. İyi günler dilerim.", en: "You're welcome. Have a good day." }
+            ]
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog 2: Akşam, evde",
+            left: "marie",
+            lines: [
+              { who: "ayse", tr: "Eee, ne oldu? İkamet iznini yeniledin mi?", en: "So, what happened? Did you renew your residence permit?" },
+              { who: "marie", tr: "Daha değil! İki belgem eksikmiş. Sağlık sigortamı evde unuttum, bir de harcı ödemem gerekiyormuş.", en: "Not yet! Two of my documents were missing. I forgot my health insurance at home, and I also have to pay a fee, apparently." },
+              { who: "ayse", tr: "Ah, bürokrasi! Memur kibar mıydı bari?", en: "Ah, bureaucracy! Was the clerk at least polite?" },
+              { who: "marie", tr: "Çok kibardı ama çok resmî konuşuyordu. “Belgelerin aslının getirilmesi zorunludur” dedi. İlk önce hiçbir şey anlamadım!", en: "Very polite, but she spoke very formally. She said, “The original documents must be brought.” At first I didn't understand a thing!" },
+              { who: "ayse", tr: "Ha ha! Yani “Belgelerin aslını getir” demek istedi.", en: "Ha ha! So she meant, “Bring the originals of the documents.”" },
+              { who: "marie", tr: "Aynen öyle! Sonra “Yarın 3 numaralı gişeye gelmeniz yeterlidir” dedi. Ben de “Kolay gelsin” dedim, çok hoşuna gitti.", en: "Exactly! Then she said, “It's enough for you to come to counter 3 tomorrow.” And I said “Kolay gelsin”; she really liked that." },
+              { who: "ayse", tr: "Aferin sana! Resmî dairede kibar olmak her zaman işe yarar. Yarın harcı ödemeyi unutma ama.", en: "Well done! Being polite in a government office always helps. But don't forget to pay the fee tomorrow." },
+              { who: "marie", tr: "Unutmayacağım. Bu sefer her şeyi önceden hazırladım: pasaport, fotokopiler, sigorta, dekont… Bu dosyanın içinde eksik belge yoktur!", en: "I won't. This time I've prepared everything in advance: passport, photocopies, insurance, receipt… There are no missing documents in this file!" },
+              { who: "ayse", tr: "Bak, sen de resmî konuşmaya başladın!", en: "Look, now you've started talking formally too!" }
+            ]
+          },
+          {
+            type: "reading",
+            title: "Okuma: Belediye duyurusu",
+            intro: "Bir belediyenin internet sitesinde yayımlanan duyuru. <b>-maktadır</b> ve resmî kalıpları bul!",
+            paragraphs: [
+              { tr: "DUYURU: Yabancı Uyruklu Komşularımız İçin Ücretsiz Türkçe Kursu. Belediyemiz tarafından, ilçemizde yaşayan yabancı uyruklu komşularımız için ücretsiz Türkçe kursları düzenlenmektedir. Kurslar A1, A2 ve B1 seviyelerinde açılacaktır.", en: "ANNOUNCEMENT: Free Turkish Course for Our Foreign Neighbours. Our municipality is organising free Turkish courses for our foreign neighbours living in our district. Courses will be opened at A1, A2 and B1 levels." },
+              { tr: "Başvurular 1–15 Eylül tarihleri arasında belediyemizin internet sitesinden alınmaktadır. Başvuru sırasında pasaport ya da ikamet izni numarasının yazılması zorunludur. Eksik doldurulan formlar kabul edilmemektedir.", en: "Applications are being accepted on our municipality's website between 1 and 15 September. It is compulsory to enter your passport or residence permit number when applying. Incompletely filled forms are not accepted." },
+              { tr: "Başvuru yapan herkesin 20 Eylül'de yapılacak seviye sınavına katılması gerekmektedir. Sınav sonuçları 25 Eylül'de internet sitemizde yayımlanacaktır. Dersler 1 Ekim'de başlayacak ve haftada iki gün, akşam saatlerinde yapılacaktır.", en: "Everyone who applies must take the level test on 20 September. Test results will be published on our website on 25 September. Lessons will start on 1 October and will take place two days a week, in the evenings." },
+              { tr: "Kursa devam zorunludur. Toplam ders saatinin en az yüzde sekseninde derse katılan kursiyerlere kurs sonunda sertifika verilecektir. Kursiyerlerin ders kitaplarını belediyeden ücretsiz olarak alabilmesi için kimlik belgelerini getirmeleri rica olunur.", en: "Attendance is compulsory. Trainees who attend at least eighty per cent of the total lesson hours will be given a certificate at the end of the course. Trainees are kindly asked to bring their identity documents so that they can collect their textbooks from the municipality free of charge." },
+              { tr: "Kurs sırasında çocuklarını getirmek isteyen anne ve babalar için belediyemizin çocuk oyun odası ücretsiz olarak hizmet vermektedir. Daha fazla bilgi için 444 00 00 numaralı telefonu arayabilirsiniz. Kamuoyuna saygıyla duyurulur.", en: "For mothers and fathers who wish to bring their children during the course, our municipality's children's playroom is available free of charge. For more information, you can call 444 00 00. Respectfully announced to the public." }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Okuduğunu anladın mı?",
+            items: [
+              { q: "Kurslar kimler için düzenleniyor?", options: ["Yabancı uyruklu komşular için", "Öğretmenler için", "Çocuklar için"], answer: "Yabancı uyruklu komşular için" },
+              { q: "Başvurular nasıl yapılıyor?", options: ["İnternetten", "Belediyeye giderek", "Telefonla"], answer: "İnternetten" },
+              { q: "Eksik doldurulan formlara ne oluyor?", options: ["Kabul edilmiyor.", "Onaylanıyor.", "Postayla geri geliyor."], answer: "Kabul edilmiyor." },
+              { q: "Başvuranlar 20 Eylül'de ne yapmak zorunda?", options: ["Seviye sınavına girmek", "Harç ödemek", "Kitap almak"], answer: "Seviye sınavına girmek" },
+              { q: "Kim sertifika alacak?", options: ["Derslerin en az yüzde sekseninde olanlar", "Sınavı geçen herkes", "Başvuru yapan herkes"], answer: "Derslerin en az yüzde sekseninde olanlar" }
+            ]
+          },
+          {
+            type: "table",
+            title: "4. Dilekçe nasıl yazılır?",
+            intro: "Türkiye'de resmî bir kuruma bir şey istemek için dilekçe yazarsın. Kalıpları hep aynıdır.",
+            wrap: true,
+            head: ["Bölüm", "Örnek"],
+            rows: [
+              ["Kime? (ortada, büyük harfle)", "<b>ÖZYURT DİL OKULU MÜDÜRLÜĞÜNE</b>"],
+              ["Konu ve sebep", "Okulunuzun B1 kursunda öğrenciyim. Yeni işim nedeniyle akşam derslerine katılamamaktayım."],
+              ["İstek", "Sabah sınıfına geçmem konusunda <b>gereğinin yapılmasını</b>"],
+              ["Kapanış", "<b>Saygılarımla arz ederim.</b>"],
+              ["Tarih, ad soyad, imza", "07.12.2026 · Marie Dubois · (imza)"],
+              ["Adres, telefon, ekler", "<b>Ek:</b> İş yerimden alınan belge (1 sayfa)"]
+            ]
+          },
+          {
+            type: "note",
+            title: "arz ederim ve rica ederim",
+            text: "Dilekçenin sonunda <b>arz ederim</b> (bir üst makama “sunarım”) yazarız: <b>Gereğini saygılarımla arz ederim.</b><br>Aynı seviyedeki birine ya da şirkete yazarken <b>rica ederim</b> da kullanılır: <b>Bilgilerinize sunar, gereğini rica ederim.</b>"
+          },
+          {
+            type: "suffixQuiz",
+            title: "Alıştırma 1: Resmî şimdiki zaman",
+            intro: "<b>-maktadır / -mektedir</b> eklerinden doğrusunu seç.",
+            items: [
+              { word: "alın", after: "Başvurular internetten … .", options: ["-maktadır", "-mektedir", "-maktayız"], answer: "-maktadır" },
+              { word: "devam et", after: "Yol çalışmaları … .", options: ["-mektedir", "-maktadır", "-mekteyiz"], answer: "-mektedir" },
+              { word: "bekle", after: "Görüşlerinizi … . (biz)", options: ["-mekteyiz", "-mektedir", "-mektesiniz"], answer: "-mekteyiz" },
+              { word: "kabul edil", after: "Eksik başvurular … .", options: ["-memektedir", "-mektedir", "-mamaktadır"], answer: "-memektedir" },
+              { word: "gerek", after: "Randevu almanız … .", options: ["-mektedir", "-maktadır", "-mektesiniz"], answer: "-mektedir" },
+              { word: "düzenlen", after: "Ücretsiz Türkçe kursları … .", options: ["-mektedir", "-maktadır", "-mekteyim"], answer: "-mektedir" },
+              { word: "bulun", after: "Sigorta poliçeniz dosyada … .", options: ["-mamaktadır", "-memektedir", "-maktayız"], answer: "-mamaktadır" },
+              { word: "katıl", after: "Yeni işim nedeniyle derslere … . (ben, olumsuz)", options: ["-amamaktayım", "-amamaktadır", "-mamaktasın"], answer: "-amamaktayım" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 2: Memur ne demek istedi?",
+            items: [
+              { q: "“Belgelerinizin aslını getirmeniz gerekmektedir.”", options: ["Belgelerin aslını getirmen lazım.", "Fotokopi yeterli.", "Belge getirmene gerek yok."], answer: "Belgelerin aslını getirmen lazım." },
+              { q: "“Harç ödenmeden başvuru yapılamaz.”", options: ["Önce harcı ödemen gerekiyor.", "Harç ödemek zorunlu değil.", "Harcı sonra ödeyebilirsin."], answer: "Önce harcı ödemen gerekiyor." },
+              { q: "“Başvurunuz onaylanmıştır.”", options: ["Başvurun kabul edildi.", "Başvurun eksik.", "Başvurun reddedildi."], answer: "Başvurun kabul edildi." },
+              { q: "“Telefonların kapatılması rica olunur.”", options: ["Lütfen telefonunu kapat.", "Telefonunu açık tut.", "Telefonla ara."], answer: "Lütfen telefonunu kapat." },
+              { q: "“Randevu almak zorunludur.”", options: ["Randevusuz gelemezsin.", "Randevuya gerek yok.", "Randevu almak iyi olur."], answer: "Randevusuz gelemezsin." },
+              { q: "“Yarın gişeye gelmeniz yeterlidir.”", options: ["Yarın sadece gişeye gel, başka bir şey yapma.", "Yarın yeni randevu al.", "Yarın gelme."], answer: "Yarın sadece gişeye gel, başka bir şey yapma." }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 3: Resmî mi, günlük mü?",
+            items: [
+              { q: "Başvurular internetten alınmaktadır.", options: ["resmî", "günlük"], answer: "resmî" },
+              { q: "Formu doldurup bana ver.", options: ["günlük", "resmî"], answer: "günlük" },
+              { q: "Gereğini saygılarımla arz ederim.", options: ["resmî", "günlük"], answer: "resmî" },
+              { q: "Belgelerin aslını getirmem lazımmış.", options: ["günlük", "resmî"], answer: "günlük" },
+              { q: "Binaya hayvanla girmek yasaktır.", options: ["resmî", "günlük"], answer: "resmî" },
+              { q: "Bu kart sadece bir yıl geçerli, biliyor musun?", options: ["günlük", "resmî"], answer: "günlük" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 4: Kelimeler",
+            items: [
+              { q: "Bir kuruma bir şey istemek için yapılan resmî istek: ___", options: ["başvuru", "harç", "memur"], answer: "başvuru" },
+              { q: "Pasaport, diploma, sözleşme gibi resmî kâğıt: ___", options: ["belge", "fotokopi", "dekont"], answer: "belge" },
+              { q: "Resmî bir kuruma yazılan istek mektubu: ___", options: ["dilekçe", "duyuru", "başvuru formu"], answer: "dilekçe" },
+              { q: "Bir belgenin makineyle çekilen kopyası: ___", options: ["fotokopi", "imza", "aslı"], answer: "fotokopi" },
+              { q: "Resmî olarak “Evet, kabul” demek: ___", options: ["onaylamak", "yalanlamak", "yenilemek"], answer: "onaylamak" },
+              { q: "Resmî bir işlem için devlete ödenen para: ___", options: ["harç", "kira", "maaş"], answer: "harç" },
+              { q: "Devlet dairesinde çalışan kişi: ___", options: ["memur", "nakliyeci", "veteriner"], answer: "memur" },
+              { q: "Bir belgenin kullanım zamanının bitmesi: ___", options: ["süresi dolmak", "yenilemek", "onaylamak"], answer: "süresi dolmak" },
+              { q: "Süresi dolan bir belgeyi tekrar almak: ___", options: ["yenilemek", "devirmek", "uydurmak"], answer: "yenilemek" },
+              { q: "Tam olmayan, bir parçası olmayan: ___", options: ["eksik", "geçerli", "zorunlu"], answer: "eksik" },
+              { q: "Kullanılabilen, süresi dolmamış: ___", options: ["geçerli", "eksik", "kırılgan"], answer: "geçerli" },
+              { q: "Yapılması mecburi olan: ___", options: ["zorunlu", "ücretsiz", "güvenilir"], answer: "zorunlu" }
+            ]
+          },
+          {
+            type: "speak",
+            title: "Konuşalım: Bürokrasi",
+            intro: "Resmî ve günlük dili karşılaştır. <b>Kolay gelsin, rica etsem, -ması gerekiyor</b> gibi kalıpları kullan.",
+            items: [
+              { q: "Hiç Türkiye'de ya da kendi ülkende resmî bir daireye gittin mi? Ne için?", sample: "Evet, geçen yıl ikamet izni almak için Göç İdaresi'ne gittim.", en: "Have you ever been to a government office in Türkiye or your own country? What for?" },
+              { q: "Ne oldu? Belgelerin eksik miydi?", sample: "Evet, kira sözleşmemin fotokopisi eksikti. Ertesi gün tekrar gitmek zorunda kaldım.", en: "What happened? Were your documents incomplete?" },
+              { q: "Pasaportunun ya da ehliyetinin süresi ne zaman doluyor? Nasıl yeniliyorsun?", sample: "Pasaportumun süresi iki yıl sonra doluyor. Benim ülkemde internetten başvuru yapıp randevu alıyorsun.", en: "When does your passport or licence expire? How do you renew it?" },
+              { q: "Senin ülkende bürokrasi zor mu? Türkiye'yle karşılaştır.", sample: "Bence benim ülkemde de bürokrasi zor. Ama artık birçok işlem internetten yapılıyor.", en: "Is bureaucracy difficult in your country? Compare it with Türkiye." },
+              { q: "Bir memura kibarca nasıl soru sorarsın?", sample: "Önce “Kolay gelsin” derim. Sonra “Rica etsem, bu formu nasıl dolduracağımı anlatabilir misiniz?” diye sorarım.", en: "How do you ask a clerk a question politely?" },
+              { q: "Bu cümleyi günlük dile çevir: “Başvuruların internetten yapılması gerekmektedir.”", sample: "Başvuruyu internetten yapman lazım.", en: "Translate this sentence into everyday language." },
+              { q: "Bu cümleyi resmî dile çevir: “Telefonunu kapat, lütfen.”", sample: "Telefonların kapatılması rica olunur.", en: "Translate this sentence into formal language." },
+              { q: "Hiç dilekçe yazdın mı? Ne için?", sample: "Evet, üniversitede bir sınavım için yeni bir tarih istemek üzere dilekçe yazdım.", en: "Have you ever written a petition? What for?" },
+              { q: "Sence hangi işlemler internetten yapılmalı?", sample: "Bence adres değişikliği ve harç ödemek internetten yapılmalı. Böylece kimse saatlerce sıra beklemez.", en: "Which procedures do you think should be done online?" },
+              { q: "Rol oyunu: Sen bir memursun, arkadaşın başvuru yapıyor. Ona belgelerinin eksik olduğunu resmî dille söyle!", sample: "– Kolay gelsin, ehliyetimi yenilemek istiyorum. – Hoş geldiniz efendim. Maalesef sağlık raporunuz dosyada bulunmamaktadır. Raporun getirilmesi zorunludur.", en: "Role play: you're a clerk and your friend is applying. Tell them formally that their documents are incomplete!" }
+            ]
+          },
+          {
+            type: "write",
+            title: "Yazalım",
+            intro: "Birinci görevde resmî, ikincide günlük dil kullan.",
+            items: [
+              {
+                task: "1. Bir dilekçe yaz. Örneğin dil okulunun müdürlüğüne sınıf değiştirmek, belediyeye sokağındaki bir sorunu bildirmek ya da bir sınav için yeni tarih istemek için.",
+                en: "Write a formal petition. For example, to your language school to change class, to the municipality about a problem in your street, or to ask for a new exam date.",
+                words: ["MÜDÜRLÜĞÜNE", "-maktayım", "gereğinin yapılmasını", "arz ederim", "Ek:"],
+                min: 60,
+                sample: "ÇİÇEK MAHALLESİ BELEDİYE BAŞKANLIĞINA. Mahallenizde, Lale Sokak 12 numarada oturmaktayım. Sokağımızdaki lambalar iki aydır çalışmamaktadır. Akşamları sokak çok karanlık olduğu için yaşlı komşularımız dışarı çıkamamaktadır. Geçen hafta bir komşumuz karanlıkta düştü ve ayağı kırıldı. Bu konuda daha önce telefonla da başvuru yaptım ama bir sonuç alamadım. Lambaların en kısa zamanda tamir edilmesi konusunda gereğinin yapılmasını saygılarımla arz ederim. 07.12.2026, Ali Yılmaz. Ek: Sokağın fotoğrafları (3 sayfa)"
+              },
+              {
+                task: "2. Resmî bir dairede yaşadığın bir deneyimi bir arkadaşına anlat (gerçek ya da hayal). Memur ne dedi? Sen ne yaptın?",
+                en: "Tell a friend about an experience you had in a government office (real or imaginary). What did the clerk say? What did you do?",
+                words: ["memur", "belge", "eksik", "harç", "süresi dolmak"],
+                min: 80,
+                sample: "Geçen ay pasaportumun süresi doluyordu, yenilemek için randevu aldım. Sabah erkenden gittim ve bir saat sıra bekledim. Sonunda gişeye gittim. Memur çok resmî konuşuyordu: “Harç dekontunuz dosyada bulunmamaktadır” dedi. Yani harcı ödemem gerekiyormuş! Bunu bilmiyordum. Hemen yakındaki bankaya koştum, harcı ödedim ve dekontla geri döndüm. Bu sefer de bir fotoğrafım eksikmiş! Çok sinirlendim ama memur çok kibardı ve yardım etti. Binanın içinde fotoğraf çekilen bir yer varmış. Sonunda başvurum onaylandı. İki haftada yeni pasaportum geldi. Bir dahaki sefere bütün belgeleri önceden kontrol edeceğim!"
+              }
+            ]
+          }
+        ]
+      },
+      /* ---------------- 21. Ders: Nasreddin Hoca ve fıkra anlatmak ---------------- */
+      {
+        title: "Ya Tutarsa!",
+        summary: "Fıkra anlatmak: -mış, -ıyormuş, -ırmış, -acakmış · “…” diye sormuş / cevap vermiş · bunun üzerine, derken, o sırada · diye: söz ve amaç (-sın diye) · Nasreddin Hoca",
+        intro: "A2'de Nasreddin Hoca'nın “Ye kürküm ye!” fıkrasını okumuştuk. Bu derste Hoca'nın memleketi Akşehir'e gidiyoruz ve onun en ünlü fıkralarını okuyoruz. Bir fıkrayı Türkler gibi nasıl anlatırız? <b>Bir gün Hoca göl kenarında oturuyormuş. Bunun üzerine… “Ya tutarsa!” diye cevap vermiş.</b>",
+        blocks: [
+          {
+            type: "scene",
+            left: "hoca",
+            right: "tom",
+            leftText: "Ya tutarsa!",
+            rightText: "Göle maya mı?!",
+            caption: "Nasreddin Hoca göl kenarında, eşeği de yanında. Hoca göle yoğurt mayası çalıyor.",
+            setting: "lake"
+          },
+          {
+            type: "vocab",
+            title: "Bu dersin 12 yeni kelimesi",
+            intro: "Fıkraların kelimeleri: kişiler, eşyalar ve karakterler.",
+            items: [
+              { tr: "fıkra", kind: "isim", en: "joke, short funny story", ex: "Dedem bize her akşam bir fıkra anlatırdı.", exEn: "My grandfather used to tell us a joke every evening." },
+              { tr: "kavuk", kind: "isim", en: "large old-style turban", ex: "Nasreddin Hoca'nın başında hep büyük bir kavuk vardır.", exEn: "Nasreddin Hodja always has a big turban on his head." },
+              { tr: "eşek", kind: "isim", en: "donkey", ex: "Köyde eşekler hâlâ yük taşıyor.", exEn: "In the village, donkeys still carry loads." },
+              { tr: "kazan", kind: "isim", en: "cauldron, large cooking pot", ex: "Düğün yemeği büyük kazanlarda pişiyor.", exEn: "The wedding food is cooking in big cauldrons." },
+              { tr: "ödünç vermek", kind: "fiil", en: "to lend", ex: "Kardeşime arabamı ödünç verdim.", exEn: "I lent my car to my brother." },
+              { tr: "hazırcevap", kind: "sıfat", en: "quick-witted, always ready with a reply", ex: "Çok hazırcevap bir çocuk; her soruya komik bir cevabı var.", exEn: "He's a very quick-witted child; he has a funny answer to every question." },
+              { tr: "kurnaz", kind: "sıfat", en: "cunning, sly", ex: "Masallarda tilki hep kurnazdır.", exEn: "In fairy tales the fox is always cunning." },
+              { tr: "cimri", kind: "sıfat", en: "stingy, mean with money", ex: "Çok cimri; kimseye bir çay bile ısmarlamaz.", exEn: "He's very stingy; he won't even buy anyone a tea." },
+              { tr: "saf", kind: "sıfat", en: "naive, gullible", ex: "Her söylediğime inanıyor, çok saf!", exEn: "She believes everything I say; she's so naive!" },
+              { tr: "kandırmak", kind: "fiil", en: "to fool, trick", ex: "Bu satıcı beni kandırdı; telefon bozuk çıktı.", exEn: "This seller tricked me; the phone turned out to be broken." },
+              { tr: "ders çıkarmak", kind: "fiil", en: "to learn a lesson (from something)", ex: "Bu hatadan büyük bir ders çıkardım.", exEn: "I learned a big lesson from this mistake." },
+              { tr: "ters binmek", kind: "fiil", en: "to ride backwards (facing the tail)", ex: "Hoca eşeğine ters binmiş.", exEn: "The Hodja rode his donkey backwards." }
+            ]
+          },
+          {
+            type: "table",
+            title: "1. Fıkra anlatırken zamanlar",
+            intro: "Fıkralarda olayları biz görmedik, bu yüzden <b>-mış</b> kullanırız. Ama 18. dersteki gibi her zamanla:",
+            wrap: true,
+            head: ["Görev", "Örnek"],
+            rows: [
+              ["Olaylar: <b>-mış</b>", "Hoca komşusundan bir kazan ödünç al<b>mış</b>."],
+              ["Arka plan: <b>-ıyormuş</b>", "Hava çok sıcak<b>mış</b>. Hoca göl kenarında otur<b>uyormuş</b>."],
+              ["Alışkanlık: <b>-ırmış</b>", "Hoca her cuma camide konuşma yap<b>armış</b>."],
+              ["Niyet, plan: <b>-acakmış</b>", "Komşu kazanı hiç geri iste<b>meyecekmiş</b>."],
+              ["Sürpriz son: <b>meğer … -mış</b>", "<b>Meğer</b> kazanın içinde küçük bir tencere var<b>mış</b>!"]
+            ]
+          },
+          {
+            type: "note",
+            title: "Günümüzde fıkra: -ıyor ile de olur",
+            text: "Bugün arkadaşlar arasında fıkra anlatırken çoğu kişi <b>-ıyor</b> da kullanır. Böylece fıkra daha canlı olur:<br>Hoca bir gün eşeğine <b>biniyor</b>, pazara <b>gidiyor</b>. Yolda komşusu <b>soruyor</b>…<br>İki şekil de doğru. Ama bir fıkranın içinde ikisini karıştırma!"
+          },
+          {
+            type: "table",
+            title: "2. Konuşmaları aktarmak",
+            intro: "Fıkraların en komik yeri genellikle son cümledir. Bu cümleyi aynen aktarırız.",
+            wrap: true,
+            head: ["Kalıp", "Örnek"],
+            rows: [
+              ["“…” demiş", "“Kazanınız doğurdu” <b>demiş</b>."],
+              ["“…” diye sormuş", "“Hiç göl maya tutar mı?” <b>diye sormuşlar</b>."],
+              ["“…” diye cevap vermiş", "Hoca “Ya tutarsa!” <b>diye cevap vermiş</b>."],
+              ["“…” diye bağırmış", "Komşu “Eşek içeride!” <b>diye bağırmış</b>."],
+              ["-dığını söylemiş (5. ders)", "Hoca kazanın öl<b>düğünü söylemiş</b>."],
+              ["-masını istemiş (5. ders)", "Komşu eşeği ödünç ver<b>mesini istemiş</b>."]
+            ]
+          },
+          {
+            type: "table",
+            title: "3. Hikâyeyi bağlamak",
+            intro: "Bu kelimeler fıkrayı akıcı yapar.",
+            wrap: true,
+            head: ["Kelime", "Örnek"],
+            rows: [
+              ["bir gün", "<b>Bir gün</b> Hoca pazara gitmiş."],
+              ["o sırada (at that moment)", "<b>O sırada</b> eşek anırmaya başlamış."],
+              ["derken (and then, just then)", "Hoca yürüyormuş, <b>derken</b> bir ses duymuş."],
+              ["bunun üzerine (thereupon)", "<b>Bunun üzerine</b> Hoca kazanı geri götürmüş."],
+              ["-ır -maz (11. ders)", "Komşu kazanı gör<b>ür görmez</b> sevinmiş."],
+              ["sonunda", "<b>Sonunda</b> herkes gülmüş."]
+            ]
+          },
+          {
+            type: "table",
+            title: "4. diye: iki görev",
+            intro: "<b>diye</b> hem söz aktarır hem de amaç anlatır.",
+            wrap: true,
+            head: ["Görev", "Örnek"],
+            rows: [
+              ["Söz aktarma", "“Ya tutarsa!” <b>diye</b> cevap vermiş."],
+              ["Amaç: <b>-sın diye</b> (biri için)", "Eşek yorul<b>masın diye</b> çuvalı kendi omzuna almış."],
+              ["Amaç: <b>-ayım diye</b> (kendim için)", "Unutma<b>yayım diye</b> telefonuma not aldım."],
+              ["Amaç: <b>-sın diye</b>", "Herkes gül<b>sün diye</b> bu fıkrayı anlattım."],
+              ["-mak için ile karşılaştır", "Fıkra anlat<b>mak için</b> geldim. (aynı kişi)"]
+            ]
+          },
+          {
+            type: "note",
+            title: "Hatırlayalım: -sın / -sınlar (A2, 6. ders)",
+            text: "Üçüncü kişiye emir: <b>gelsin, anlatsın, anlatsınlar</b>. Hoca'nın en ünlü sözlerinden biri bu ekle biter:<br><b>Bilenler bilmeyenlere anlatsın!</b> (Those who know should tell those who don't!)"
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog 1: Akşehir'de",
+            left: "kemal",
+            lines: [
+              { who: "kemal", tr: "Akşehir'e hoş geldiniz! Nasreddin Hoca 13. yüzyılda yaşamış. Hayatının büyük bölümünü burada geçirmiş ve burada ölmüş.", en: "Welcome to Akşehir! Nasreddin Hodja lived in the 13th century. He spent most of his life here and died here." },
+              { who: "tom", tr: "Şu meydandaki heykel onun mu? Neden eşeğine ters binmiş?", en: "Is that statue in the square him? Why is he riding his donkey backwards?" },
+              { who: "kemal", tr: "Ha ha, onun da bir fıkrası var! Bir gün Hoca öğrencileriyle bir yere gidiyormuş. Eşeğine ters binmiş. Öğrencileri şaşırmış, “Hocam, neden ters bindiniz?” diye sormuşlar.", en: "Ha ha, there's a joke about that too! One day the Hodja was going somewhere with his students. He got on his donkey backwards. His students were surprised and asked, “Hodja, why did you get on backwards?”" },
+              { who: "tom", tr: "Hoca ne demiş?", en: "What did the Hodja say?" },
+              { who: "kemal", tr: "“Ben önden gidersem size arkamı dönerim. Siz önden giderseniz bana arkanızı dönersiniz. Böyle yüz yüze konuşuruz!” demiş.", en: "He said, “If I go in front, I turn my back on you. If you go in front, you turn your backs on me. This way we can talk face to face!”" },
+              { who: "tom", tr: "Çok hazırcevapmış! Peki Hoca'nın mezarı nerede?", en: "He was really quick-witted! So where is the Hodja's grave?" },
+              { who: "kemal", tr: "Hemen şurada, türbesinde. Ama bakın, türbenin kapısında kocaman bir kilit var ama duvarı yok! Herkes etrafından girebilir.", en: "Right there, in his tomb. But look: there's a huge lock on the tomb's gate, but there are no walls! Anyone can walk in around it." },
+              { who: "tom", tr: "Ha ha! Bu da bir fıkra gibi.", en: "Ha ha! That's like a joke too." },
+              { who: "kemal", tr: "Akşehirliler “Bu, Hoca'nın son şakası” der. Bir de her yıl temmuzda burada Nasreddin Hoca Şenliği yapılır. Herkes kavuk takar, fıkra anlatır.", en: "The people of Akşehir say, “This is the Hodja's last joke.” And every July the Nasreddin Hodja Festival is held here. Everyone wears a turban and tells jokes." },
+              { who: "tom", tr: "Gelecek temmuzda kesinlikle geleceğim. Kendime bir kavuk da alacağım!", en: "I'll definitely come next July. I'll buy myself a turban too!" }
+            ]
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog 2: Nine fıkra anlatıyor",
+            left: "nine",
+            lines: [
+              { who: "kerem", tr: "Nine, sıkıldım. İnternet de yok. Bir şey anlatsana!", en: "Grandma, I'm bored. And there's no internet. Tell me something!" },
+              { who: "nine", tr: "Gel bakalım, sana bir Nasreddin Hoca fıkrası anlatayım. Bir gün Hoca komşusundan büyük bir kazan ödünç almış.", en: "Come here, let me tell you a Nasreddin Hodja joke. One day the Hodja borrowed a big cauldron from his neighbour." },
+              { who: "kerem", tr: "Kazan mı? Ne yapacakmış kazanla?", en: "A cauldron? What was he going to do with a cauldron?" },
+              { who: "nine", tr: "Yemek yapacakmış herhalde. Neyse, birkaç gün sonra kazanı geri götürmüş ama içine küçük bir tencere koymuş. Komşu “Bu tencere ne?” diye sormuş. Hoca da “Kazanınız doğurdu” demiş.", en: "To cook, I suppose. Anyway, a few days later he took the cauldron back, but he'd put a little pot inside it. The neighbour asked, “What's this pot?” And the Hodja said, “Your cauldron has given birth.”" },
+              { who: "kerem", tr: "Ha ha! Komşu inanmış mı?", en: "Ha ha! Did the neighbour believe him?" },
+              { who: "nine", tr: "Komşu biraz cimriymiş, biraz da saf. Bedava bir tencere görür görmez sevinmiş, hiç ses çıkarmamış. Tencereyi almış.", en: "The neighbour was a bit stingy and a bit naive. As soon as he saw a free pot, he was delighted and didn't say a word. He took the pot." },
+              { who: "kerem", tr: "Sonra ne olmuş?", en: "Then what happened?" },
+              { who: "nine", tr: "Bir hafta sonra Hoca kazanı yine ödünç istemiş. Komşu hemen vermiş tabii. Ama bu sefer Hoca kazanı geri getirmemiş. Günler geçmiş… Sonunda komşu Hoca'nın kapısına gelmiş ve kazanını sormuş.", en: "A week later the Hodja asked to borrow the cauldron again. Of course the neighbour gave it straight away. But this time the Hodja didn't bring it back. Days went by… Finally the neighbour came to the Hodja's door and asked about his cauldron." },
+              { who: "nine", tr: "Hoca üzgün bir yüzle “Başınız sağ olsun, kazanınız öldü” demiş. Komşu “Hiç kazan ölür mü?” diye bağırmış.", en: "With a sad face the Hodja said, “My condolences, your cauldron has died.” The neighbour shouted, “Can a cauldron die?!”" },
+              { who: "kerem", tr: "Hoca ne cevap vermiş?", en: "What did the Hodja answer?" },
+              { who: "nine", tr: "“Doğurduğuna inandın da öldüğüne neden inanmıyorsun?” demiş.", en: "He said, “You believed it gave birth, so why don't you believe it died?”" },
+              { who: "kerem", tr: "Ha ha ha! Hoca çok kurnazmış! Komşuyu güzel kandırmış.", en: "Ha ha ha! The Hodja was so cunning! He tricked the neighbour nicely." },
+              { who: "nine", tr: "Peki bu fıkradan ne ders çıkarıyoruz?", en: "So what lesson do we learn from this joke?" },
+              { who: "kerem", tr: "Cimri olmamak lazım. Bir de işine gelen şeye inanıp işine gelmeyene inanmamak olmaz!", en: "You shouldn't be stingy. And you can't believe things when they suit you and not believe them when they don't!" },
+              { who: "nine", tr: "Aferin benim akıllı torunuma!", en: "Well done, my clever grandson!" },
+              { who: "kerem", tr: "Yarın bu fıkrayı sınıfta anlatacağım, herkes gülsün diye. Nine, bir tane daha anlatsana!", en: "Tomorrow I'll tell this joke in class, so that everyone laughs. Grandma, tell me one more!" }
+            ]
+          },
+          {
+            type: "reading",
+            title: "Okuma: Dört kısa fıkra",
+            intro: "Nasreddin Hoca'nın en ünlü fıkralarından dördü. Zamanlara ve <b>diye</b>'ye dikkat et!",
+            paragraphs: [
+              { tr: "Göle maya çalmak. Bir gün Hoca elinde bir kap yoğurtla göl kenarına gitmiş. Kaşıkla gölün içine yoğurt koyuyormuş. Bunu görenler şaşırmış ve “Hocam, ne yapıyorsun?” diye sormuşlar. Hoca “Göle maya çalıyorum” demiş. “Aman Hocam, hiç göl maya tutar mı?” demişler. Hoca hiç düşünmeden “Ya tutarsa!” diye cevap vermiş.", en: "Adding yeast to the lake. One day the Hodja went to the lakeside with a bowl of yoghurt. He was putting yoghurt into the lake with a spoon. Those who saw this were amazed and asked, “Hodja, what are you doing?” The Hodja said, “I'm adding yoghurt culture to the lake.” They said, “Oh Hodja, can a lake ever turn into yoghurt?” Without a moment's thought the Hodja replied, “But what if it does!”" },
+              { tr: "Eşek evde yok. Bir gün komşusu Hoca'dan eşeğini ödünç istemiş. Hoca eşeğini vermek istemiyormuş, “Kusura bakma, eşek evde yok” demiş. Derken ahırdaki eşek anırmaya başlamış. Komşu “Hocam, eşek içeride, sesini duyuyorum!” diye bağırmış. Hoca kızmış: “Ne biçim adamsın! Sen bana mı inanıyorsun, eşeğe mi?”", en: "The donkey isn't home. One day a neighbour asked to borrow the Hodja's donkey. The Hodja didn't want to lend it and said, “Sorry, the donkey isn't home.” Just then the donkey in the stable started braying. The neighbour shouted, “Hodja, the donkey's inside, I can hear it!” The Hodja got angry: “What kind of man are you! Do you believe me or the donkey?”" },
+              { tr: "Sen de haklısın. Hoca bir dönem kadılık, yani hâkimlik yapıyormuş. Bir gün iki adam kavga ederek gelmiş. Birinci adam anlatmış, Hoca dinlemiş ve “Haklısın” demiş. Sonra ikinci adam anlatmış. Hoca onu da dinlemiş ve “Sen de haklısın” demiş. Hoca'nın karısı her şeyi duyuyormuş. “Efendi, ikisi birden haklı olur mu?” diye sormuş. Hoca biraz düşünmüş ve “Hanım, sen de haklısın!” demiş.", en: "You're right too. For a while the Hodja worked as a kadı, that is, a judge. One day two men came in, fighting. The first man told his story; the Hodja listened and said, “You're right.” Then the second man told his. The Hodja listened to him too and said, “You're right too.” The Hodja's wife was hearing everything. She asked, “Husband, how can both of them be right?” The Hodja thought for a moment and said, “Wife, you're right too!”" },
+              { tr: "Bilenler bilmeyenlere anlatsın. Bir gün Hoca camide konuşma yapacakmış. Kürsüye çıkmış ve “Size ne anlatacağımı biliyor musunuz?” diye sormuş. Herkes “Hayır” demiş. Hoca “Bilmiyorsanız size ne anlatayım?” demiş ve gitmiş. Ertesi hafta aynı soruyu sormuş. Bu sefer herkes “Evet” demiş. Hoca “Biliyorsanız neden anlatayım?” demiş ve yine gitmiş.", en: "Those who know should tell those who don't. One day the Hodja was going to give a talk at the mosque. He went up to the pulpit and asked, “Do you know what I'm going to tell you?” Everyone said, “No.” The Hodja said, “If you don't know, what can I tell you?” and left. The next week he asked the same question. This time everyone said, “Yes.” The Hodja said, “If you know, why should I tell you?” and left again." },
+              { tr: "Üçüncü hafta cemaat bir plan yapmış. Hoca yine aynı soruyu sorunca yarısı “Evet”, yarısı “Hayır” demiş. Bunun üzerine Hoca gülümsemiş ve “O zaman bilenler bilmeyenlere anlatsın!” demiş ve camiden çıkmış. Bugün bu söz, bir şeyi bilen birinin başkalarına öğretmesi gerektiğini anlatmak için kullanılır.", en: "In the third week the congregation made a plan. When the Hodja asked the same question again, half said “Yes” and half said “No.” Thereupon the Hodja smiled, said, “Then those who know should tell those who don't!” and walked out of the mosque. Today this saying is used to express that someone who knows something should teach others." }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Okuduğunu anladın mı?",
+            items: [
+              { q: "Hoca göle ne koyuyormuş?", options: ["Yoğurt", "Süt", "Tuz"], answer: "Yoğurt" },
+              { q: "Hoca neden “Eşek evde yok” demiş?", options: ["Eşeğini ödünç vermek istemiyormuş.", "Eşek gerçekten evde değilmiş.", "Eşek hastaymış."], answer: "Eşeğini ödünç vermek istemiyormuş." },
+              { q: "Kadılık ne demek?", options: ["Hâkimlik", "Öğretmenlik", "Doktorluk"], answer: "Hâkimlik" },
+              { q: "Hoca'nın karısı ne sormuş?", options: ["İkisi birden haklı olur mu?", "Kim haklı?", "Yemek ne zaman?"], answer: "İkisi birden haklı olur mu?" },
+              { q: "Üçüncü hafta cemaat ne cevap vermiş?", options: ["Yarısı evet, yarısı hayır demiş.", "Herkes evet demiş.", "Kimse cevap vermemiş."], answer: "Yarısı evet, yarısı hayır demiş." }
+            ]
+          },
+          {
+            type: "suffixQuiz",
+            title: "Alıştırma 1: Fıkra zamanları",
+            intro: "Doğru eki seç.",
+            items: [
+              { word: "otur", after: "Bir gün Hoca göl kenarında … . (arka plan)", options: ["-uyormuş", "-muş", "-acakmış"], answer: "-uyormuş" },
+              { word: "al", after: "Hoca komşusundan bir kazan ödünç … .", options: ["-mış", "-ıyormuş", "-ırmış"], answer: "-mış" },
+              { word: "yap", after: "Hoca her cuma camide konuşma … . (alışkanlık)", options: ["-armış", "-mış", "-acakmış"], answer: "-armış" },
+              { word: "pişir", after: "Kazanla ne … ? (niyet)", options: ["-ecekmiş", "-irmiş", "-miş"], answer: "-ecekmiş" },
+              { word: "doğur", after: "Hoca “Kazanınız … ” demiş. (Hoca'nın kendi sözü)", options: ["-du", "-muş", "-acak"], answer: "-du" },
+              { word: "sor", after: "“Hiç göl maya tutar mı?” diye … .", options: ["-muşlar", "-dular", "-acaklar"], answer: "-muşlar" },
+              { word: "yorul", after: "Eşek … diye çuvalı kendi omzuna almış.", options: ["-masın", "-mak için", "-madan"], answer: "-masın" },
+              { word: "anlat", after: "Bilenler bilmeyenlere … !", options: ["-sın", "-ayım", "-mış"], answer: "-sın" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 2: diye ne demek?",
+            items: [
+              { q: "Hoca “Ya tutarsa!” diye cevap vermiş.", options: ["söz aktarma", "amaç"], answer: "söz aktarma" },
+              { q: "Çocuk uyanmasın diye yavaş konuştuk.", options: ["amaç", "söz aktarma"], answer: "amaç" },
+              { q: "Komşu “Eşek içeride!” diye bağırmış.", options: ["söz aktarma", "amaç"], answer: "söz aktarma" },
+              { q: "Unutmayayım diye telefonuma not aldım.", options: ["amaç", "söz aktarma"], answer: "amaç" },
+              { q: "Öğrenciler “Neden ters bindiniz?” diye sormuşlar.", options: ["söz aktarma", "amaç"], answer: "söz aktarma" },
+              { q: "Herkes gülsün diye bir fıkra anlattım.", options: ["amaç", "söz aktarma"], answer: "amaç" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 3: Hikâyeyi bağla",
+            items: [
+              { q: "Hoca yolda yürüyormuş, ___ arkasından bir ses duymuş.", options: ["derken", "çünkü", "meğer"], answer: "derken" },
+              { q: "Komşu kazanını istemiş. ___ Hoca “Kazanınız öldü” demiş.", options: ["Bunun üzerine", "Bir gün", "Hem"], answer: "Bunun üzerine" },
+              { q: "Hoca kapıyı açmış. ___ kapıda kimse yokmuş, rüzgârmış!", options: ["Meğer", "Bir gün", "Sonra da"], answer: "Meğer" },
+              { q: "Hoca “Eşek evde yok” demiş. ___ eşek anırmaya başlamış.", options: ["O sırada", "Bir gün", "Bu yüzden"], answer: "O sırada" },
+              { q: "Komşu tencereyi gör___ sevinmiş.", options: ["ür görmez", "dükçe", "eli"], answer: "ür görmez" },
+              { q: "Sonunda herkes ___.", options: ["gülmüş", "gülsün diye", "gülüyormuş gibi"], answer: "gülmüş" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 4: Kelimeler",
+            items: [
+              { q: "Kısa ve komik hikâye: ___", options: ["fıkra", "masal", "haber"], answer: "fıkra" },
+              { q: "Hoca'nın başındaki büyük beyaz şey: ___", options: ["kavuk", "kazan", "kürk"], answer: "kavuk" },
+              { q: "Uzun kulaklı, yük taşıyan hayvan: ___", options: ["eşek", "tilki", "köpek"], answer: "eşek" },
+              { q: "Çok büyük yemek tenceresi: ___", options: ["kazan", "kavuk", "tabak"], answer: "kazan" },
+              { q: "Bir şeyi geri almak üzere birine vermek: ___", options: ["ödünç vermek", "kandırmak", "uydurmak"], answer: "ödünç vermek" },
+              { q: "Her soruya hemen akıllıca ve komik bir cevap veren: ___", options: ["hazırcevap", "saf", "cimri"], answer: "hazırcevap" },
+              { q: "Başkalarını kolayca oyuna getiren, zeki: ___", options: ["kurnaz", "saf", "sakar"], answer: "kurnaz" },
+              { q: "Parasını harcamayı hiç sevmeyen: ___", options: ["cimri", "meraklı", "kurnaz"], answer: "cimri" },
+              { q: "Her şeye kolayca inanan: ___", options: ["saf", "kurnaz", "hazırcevap"], answer: "saf" },
+              { q: "Birine yalan söyleyip onu oyuna getirmek: ___", options: ["kandırmak", "ödünç vermek", "doğrulamak"], answer: "kandırmak" },
+              { q: "Bir olaydan bir şey öğrenmek: ___", options: ["ders çıkarmak", "ders vermek", "ders çalışmak"], answer: "ders çıkarmak" },
+              { q: "Bir hayvana yüzü arkaya dönük binmek: ___", options: ["ters binmek", "ters gitmek", "devirmek"], answer: "ters binmek" }
+            ]
+          },
+          {
+            type: "speak",
+            title: "Konuşalım: Fıkralar ve gülmece",
+            intro: "Fıkra anlatırken <b>-mış, -ıyormuş, diye, derken, bunun üzerine</b> kullan.",
+            items: [
+              { q: "Bu dersteki fıkralardan en çok hangisini sevdin? Neden?", sample: "En çok “Göle maya çalmak” fıkrasını sevdim, çünkü bize umudu anlatıyor.", en: "Which joke in this lesson did you like most? Why?" },
+              { q: "Göle maya fıkrasını kendi cümlelerinle anlat.", sample: "Bir gün Hoca göle yoğurt koyuyormuş. İnsanlar “Ne yapıyorsun?” diye sormuşlar. Hoca “Göle maya çalıyorum” demiş. “Hiç göl maya tutar mı?” demişler. Hoca da “Ya tutarsa!” diye cevap vermiş.", en: "Tell the yoghurt-in-the-lake joke in your own words." },
+              { q: "Sence Nasreddin Hoca kurnaz mı, saf mı, hazırcevap mı?", sample: "Bence en çok hazırcevap. Bazen kurnaz, bazen de saf görünüyor ama her zaman akıllı.", en: "Do you think Nasreddin Hodja is cunning, naive or quick-witted?" },
+              { q: "Senin ülkende Nasreddin Hoca gibi komik bir halk karakteri var mı?", sample: "Evet, bizim ülkemizde de böyle bir karakter var. Onun da fıkralarını herkes bilir.", en: "Is there a funny folk character like Nasreddin Hodja in your country?" },
+              { q: "Ülkenden kısa bir fıkra anlat.", sample: "Bir adam doktora gitmiş. “Doktor bey, kimse beni fark etmiyor” demiş. Doktor da “Sıradaki!” diye bağırmış.", en: "Tell a short joke from your country." },
+              { q: "Hiç birine bir şey ödünç verip geri alamadın mı?", sample: "Evet, bir arkadaşıma en sevdiğim kitabı ödünç verdim, hiç geri vermedi!", en: "Have you ever lent something and never got it back?" },
+              { q: "Hiç biri seni kandırdı mı? Ne oldu?", sample: "Bir kere pazarda bir satıcı beni kandırdı. Meyvelerin taze olduğunu söyledi ama hepsi eskiydi.", en: "Has anyone ever tricked you? What happened?" },
+              { q: "Hiç birinin gülmesi için bir şey yaptın mı?", sample: "Evet, kız kardeşim üzgündü. Gülsün diye ona komik bir video gösterdim.", en: "Have you ever done something to make someone laugh?" },
+              { q: "Kazan fıkrasından ne ders çıkarıyoruz?", sample: "Bence şu dersi çıkarıyoruz: İşimize gelen şeylere inanıp işimize gelmeyenlere inanmamak doğru değil.", en: "What lesson do we learn from the cauldron joke?" },
+              { q: "Rol oyunu: Sen Hoca'sın, arkadaşın komşu. “Eşek evde yok” fıkrasını canlandırın!", sample: "– Hocam, eşeğini ödünç verir misin? – Kusura bakma, eşek evde yok. – Ama sesini duyuyorum! – Sen bana mı inanıyorsun, eşeğe mi?", en: "Role play: you're the Hodja and your friend is the neighbour. Act out the donkey joke!" }
+            ]
+          },
+          {
+            type: "write",
+            title: "Yazalım",
+            intro: "Fıkra dilini kullan: <b>-mış, -ıyormuş, diye, derken, bunun üzerine, meğer</b>.",
+            items: [
+              {
+                task: "1. Bildiğin bir fıkrayı ya da komik bir halk hikâyesini yaz (kendi ülkenden ya da Türkiye'den).",
+                en: "Write a joke or funny folk tale you know (from your country or from Türkiye).",
+                words: ["bir gün", "-ıyormuş", "diye sormuş", "bunun üzerine", "demiş"],
+                min: 80,
+                sample: "Bir gün Nasreddin Hoca eşeğiyle pazara gidiyormuş. Pazardan büyük bir çuval un almış. Eşeğe binmiş ama eşek çok yorgunmuş. Hoca eşek yorulmasın diye çuvalı kendi omzuna almış. Yolda bir komşusu onu görmüş ve “Hocam, çuvalı neden omzunda taşıyorsun?” diye sormuş. Hoca “Zavallı hayvan çok yoruldu. Ona yardım ediyorum” demiş. Komşu gülmeye başlamış: “Ama Hocam, sen de eşeğin üstündesin! Çuval yine eşeğin sırtında!” Bunun üzerine Hoca biraz düşünmüş ve “Olsun, benim niyetim iyi” demiş. Komşu bu cevabı duyunca yine kahkahalarla gülmüş."
+              },
+              {
+                task: "2. Bir olaydan nasıl ders çıkardığını anlat. Birini kandırdın mı, biri seni kandırdı mı, ya da saf davrandığın bir an oldu mu?",
+                en: "Describe how you learned a lesson from an event. Did you trick someone, did someone trick you, or was there a moment you were naive?",
+                words: ["kandırmak", "saf", "meğer", "ders çıkarmak", "diye"],
+                min: 60,
+                sample: "Üniversitedeyken bir arkadaşım bana bir telefon satmak istedi. “Yeni gibi, çok ucuz” dedi. Ben de çok saftım, hiç kontrol etmeden aldım. Eve gelince telefonu açtım. Meğer ekranın altında büyük bir çatlak varmış! Arkadaşım beni kandırmıştı. Bu olaydan büyük bir ders çıkardım: Artık bir şey almadan önce her zaman dikkatlice kontrol ediyorum. Kimse beni bir daha kandırmasın diye! O arkadaşımla da artık hiç alışveriş yapmıyorum."
+              }
+            ]
+          }
+        ]
+      },
+      /* ---------------- 22. Ders: İleri bağlaçlar ---------------- */
+      {
+        title: "Üstelik Deniz Kenarında!",
+        summary: "Ekleme: ayrıca, üstelik, hatta · Karşıtlık: oysa, halbuki, ancak, aksine · Sonuç: bu nedenle, dolayısıyla, yani, kısacası · ya … ya, ister … ister, bir yandan … öte yandan · -sa da, madem, o kadar … ki · İzmir'den bir iş teklifi",
+        intro: "Tom'a İzmir'den bir iş teklifi geldi. Maaş daha yüksek, <b>üstelik</b> ofis deniz kenarında! <b>Oysa</b> Tom daha geçen ay İstanbul'da yeni evine taşındı. Gitse mi, kalsa mı? Bu derste fikirleri birbirine bağlayan ileri bağlaçları öğreneceğiz. Böylece daha uzun, daha akıcı ve daha “yetişkin” cümleler kurabileceğiz.",
+        blocks: [
+          {
+            type: "scene",
+            left: "tom",
+            right: "zeynep",
+            leftText: "İzmir'den teklif var!",
+            rightText: "Üstelik deniz var!",
+            caption: "Ofiste öğle arası. Tom, Zeynep'e aldığı iş teklifini anlatıyor.",
+            setting: "office"
+          },
+          {
+            type: "vocab",
+            title: "Bu dersin 12 yeni kelimesi",
+            intro: "Kariyer, kararlar ve yaşam tarzı.",
+            items: [
+              { tr: "iş teklifi", kind: "isim", en: "job offer", ex: "Ankara'daki bir şirketten iş teklifi aldım.", exEn: "I got a job offer from a company in Ankara." },
+              { tr: "kariyer", kind: "isim", en: "career", ex: "Kariyerim için yurt dışında çalışmak istiyorum.", exEn: "I want to work abroad for my career." },
+              { tr: "avantaj", kind: "isim", en: "advantage", ex: "Türkçe bilmek bu işte büyük bir avantaj.", exEn: "Knowing Turkish is a big advantage in this job." },
+              { tr: "dezavantaj", kind: "isim", en: "disadvantage", ex: "Bu evin tek dezavantajı, metroya uzak olması.", exEn: "The only disadvantage of this flat is that it's far from the metro." },
+              { tr: "kararsız", kind: "sıfat", en: "undecided, indecisive", ex: "Hangi bölümü seçeceğim konusunda hâlâ kararsızım.", exEn: "I'm still undecided about which department to choose." },
+              { tr: "tereddüt etmek", kind: "fiil", en: "to hesitate", ex: "Hiç tereddüt etmeden “Evet” dedi.", exEn: "She said “Yes” without any hesitation." },
+              { tr: "göze almak", kind: "fiil", en: "to dare, risk, take on", ex: "Her şeyi bırakıp yeni bir ülkeye gitmeyi göze aldı.", exEn: "He dared to leave everything and go to a new country." },
+              { tr: "ikna etmek", kind: "fiil", en: "to persuade, convince", ex: "Annemi tatile gelmeye ikna ettim.", exEn: "I persuaded my mother to come on holiday." },
+              { tr: "uzaktan çalışmak", kind: "fiil", en: "to work remotely", ex: "Haftada üç gün evden, yani uzaktan çalışıyorum.", exEn: "Three days a week I work from home, that is, remotely." },
+              { tr: "yerleşmek", kind: "fiil", en: "to settle (in a place)", ex: "Emekli olunca Bodrum'a yerleştiler.", exEn: "When they retired, they settled in Bodrum." },
+              { tr: "göç etmek", kind: "fiil", en: "to migrate", ex: "Dedem 1960'larda köyden İstanbul'a göç etmiş.", exEn: "My grandfather migrated from the village to İstanbul in the 1960s." },
+              { tr: "tempo", kind: "isim", en: "pace (of life, work)", ex: "Büyük şehirde hayatın temposu çok hızlı.", exEn: "In the big city, the pace of life is very fast." }
+            ]
+          },
+          {
+            type: "note",
+            title: "Hatırlayalım",
+            text: "A2'de <b>ve, ama, çünkü, bu yüzden, ya da, hem … hem, ne … ne</b> öğrendik. 9. derste <b>yine de, buna rağmen</b> geldi. Bu derste bunların daha ileri ve daha resmî kardeşlerini öğreneceğiz."
+          },
+          {
+            type: "table",
+            title: "1. Ekleme: ayrıca, üstelik, hatta",
+            intro: "Bir fikre yeni bir bilgi eklerken.",
+            wrap: true,
+            head: ["Bağlaç", "Örnek"],
+            rows: [
+              ["<b>ayrıca</b> (also, in addition)", "Maaş daha yüksek. <b>Ayrıca</b> sağlık sigortası da var."],
+              ["<b>üstelik</b> (what's more: daha da güçlü)", "Maaş daha yüksek, <b>üstelik</b> ofis deniz kenarında!"],
+              ["<b>hatta</b> (even: en şaşırtıcı bilgi)", "Uzaktan çalışabilirim, <b>hatta</b> bazı aylar hiç ofise gitmeyebilirim."],
+              ["<b>bir de</b> (konuşmada)", "Ofis çok güzel. <b>Bir de</b> kahvesi bedava!"]
+            ]
+          },
+          {
+            type: "table",
+            title: "2. Karşıtlık: oysa, halbuki, ancak, aksine",
+            intro: "<b>ama</b>'dan daha güçlü ya da daha resmî karşıtlıklar.",
+            wrap: true,
+            head: ["Bağlaç", "Örnek"],
+            rows: [
+              ["<b>oysa</b> / <b>halbuki</b> (whereas, but actually)", "Herkes Tom gidecek sanıyor. <b>Oysa</b> o hâlâ kararsız."],
+              ["(eleştiri, şaşırma)", "Bana yardım etmedin. <b>Halbuki</b> söz vermiştin!"],
+              ["<b>ancak</b> (however: resmî ama)", "Teklifiniz çok ilginç. <b>Ancak</b> biraz düşünmem gerekiyor."],
+              ["<b>aksine</b> (on the contrary)", "İzmir'de hayat sıkıcı değil. <b>Aksine</b> çok canlı!"]
+            ]
+          },
+          {
+            type: "note",
+            title: "ama mı, oysa mı?",
+            text: "<b>ama</b> her karşıtlık için olur. <b>oysa / halbuki</b> ise iki gerçeği karşılaştırır ve genellikle “Beklenen bu değildi!” duygusu verir:<br>Hava güzel <b>ama</b> soğuk. (normal karşıtlık)<br>Sen bütün gün dinlendin, <b>oysa</b> ben on saat çalıştım! (şikâyet)<br>Herkes İzmir'in küçük olduğunu düşünür. <b>Halbuki</b> Türkiye'nin üçüncü büyük şehridir. (yanlış düşünceyi düzeltme)"
+          },
+          {
+            type: "table",
+            title: "3. Sonuç ve açıklama",
+            wrap: true,
+            head: ["Bağlaç", "Örnek"],
+            rows: [
+              ["<b>bu nedenle</b> / <b>bu sebeple</b> (resmî bu yüzden)", "Şirket büyüyor. <b>Bu nedenle</b> yeni çalışanlar arıyor."],
+              ["<b>dolayısıyla</b> (therefore)", "Uzaktan çalışacağım. <b>Dolayısıyla</b> taşınmama gerek yok."],
+              ["<b>yani</b> (that is, I mean)", "Hayatın temposu daha yavaş, <b>yani</b> daha az stres var."],
+              ["<b>örneğin</b> (for example)", "Her şey daha ucuz. <b>Örneğin</b> kiralar yarı yarıya."],
+              ["<b>kısacası</b> (in short)", "Deniz, güneş, iyi bir maaş… <b>Kısacası</b> harika bir teklif."]
+            ]
+          },
+          {
+            type: "table",
+            title: "4. Çift bağlaçlar",
+            wrap: true,
+            head: ["Bağlaç", "Örnek"],
+            rows: [
+              ["<b>ya … ya (da)</b> (either … or)", "<b>Ya</b> teklifi kabul et <b>ya da</b> reddet, ama karar ver!"],
+              ["<b>ister … ister</b> (whether … or)", "<b>İster</b> git <b>ister</b> kal, ben seni desteklerim."],
+              ["<b>bir yandan … öte yandan</b>", "<b>Bir yandan</b> kariyerimi düşünüyorum, <b>öte yandan</b> arkadaşlarımı."],
+              ["<b>hem … hem (de)</b> (A2)", "<b>Hem</b> İzmir'de çalışacağım <b>hem de</b> İstanbul'da yaşayacağım."]
+            ]
+          },
+          {
+            type: "table",
+            title: "5. -sa da, madem, o kadar … ki",
+            wrap: true,
+            head: ["Kalıp", "Örnek"],
+            rows: [
+              ["<b>-sa da</b> (even if)", "Maaş çok yüksek ol<b>sa da</b> İstanbul'dan gitmem."],
+              ["<b>ne kadar … -sa da</b> (however much)", "<b>Ne kadar</b> düşün<b>sem de</b> karar veremiyorum."],
+              ["<b>madem</b> (since, given that)", "<b>Madem</b> bu kadar istiyorsun, git!"],
+              ["<b>o kadar / öyle … ki</b> (so … that)", "İzmir <b>o kadar</b> güzel <b>ki</b> oradan dönmek istemiyorum."]
+            ]
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog 1: Ofiste öğle arası",
+            left: "tom",
+            lines: [
+              { who: "tom", tr: "Zeynep, sana bir şey söyleyeceğim ama kimseye söyleme. İzmir'deki bir şirketten iş teklifi aldım!", en: "Zeynep, I'll tell you something, but don't tell anyone. I got a job offer from a company in İzmir!" },
+              { who: "zeynep", tr: "Vay! Tebrikler! Nasıl bir teklif?", en: "Wow! Congratulations! What kind of offer?" },
+              { who: "tom", tr: "Maaş buradan çok daha yüksek. Ayrıca özel sağlık sigortası da var. Üstelik ofis deniz kenarında!", en: "The salary is much higher than here. There's also private health insurance. What's more, the office is by the sea!" },
+              { who: "zeynep", tr: "Harika! Kariyerin için büyük bir fırsat. O zaman neden yüzün asık?", en: "Great! It's a big opportunity for your career. So why the long face?" },
+              { who: "tom", tr: "Çünkü kararsızım. Daha geçen ay yeni evime taşındım, hatırlıyorsun. Oysa şimdi yine koli yapmam gerekecek!", en: "Because I can't decide. I only moved into my new flat last month, you remember. And now I'd have to pack boxes again!" },
+              { who: "zeynep", tr: "Ha ha, o taşınma günü! Bütün ofis duydu. Peki başka dezavantajı var mı?", en: "Ha ha, that moving day! The whole office heard about it. So are there any other disadvantages?" },
+              { who: "tom", tr: "Bir yandan yeni bir şehir beni heyecanlandırıyor, öte yandan İstanbul'u ve arkadaşlarımı bırakmak istemiyorum. Örneğin Ayşe daha yeni komşum oldu.", en: "On the one hand, a new city excites me; on the other, I don't want to leave İstanbul and my friends. For example, Ayşe has only just become my neighbour." },
+              { who: "zeynep", tr: "Anlıyorum. Ama ya kabul et ya da reddet. Bu kadar tereddüt edersen şirket başkasını bulur.", en: "I understand. But either accept or turn it down. If you hesitate this much, the company will find someone else." },
+              { who: "tom", tr: "Biliyorum. Cuma gününe kadar cevap vermem gerekiyor.", en: "I know. I have to give an answer by Friday." },
+              { who: "zeynep", tr: "Ama sana bir şey söyleyeyim: Bu ofiste haberler o kadar hızlı yayılıyor ki yarın herkes bunu konuşacak!", en: "But let me tell you something: news spreads so fast in this office that tomorrow everyone will be talking about it!" },
+              { who: "tom", tr: "Zeynep! Sen söylemezsen kimse duymaz!", en: "Zeynep! If you don't tell, no one will hear!" }
+            ]
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog 2: Akşam, balkonda",
+            left: "tom",
+            lines: [
+              { who: "ayse", tr: "Tom, bütün apartman konuşuyor. İzmir'e mi gidiyorsun?", en: "Tom, the whole building is talking. Are you going to İzmir?" },
+              { who: "tom", tr: "Daha karar vermedim. Ne kadar düşünsem de bir karara varamıyorum.", en: "I haven't decided yet. However much I think about it, I can't come to a decision." },
+              { who: "ayse", tr: "Dürüst olayım: İster git ister kal, ben seni desteklerim. Halbuki daha yeni komşu olduk!", en: "Let me be honest: whether you go or stay, I'll support you. Even though we've only just become neighbours!" },
+              { who: "tom", tr: "Biliyorum. İzmir'in avantajları çok: Hayatın temposu daha yavaş, yani daha az stres var. Kiralar da daha ucuz. Kısacası yaşam kalitesi daha yüksek.", en: "I know. İzmir has lots of advantages: the pace of life is slower, that is, there's less stress. Rents are cheaper too. In short, the quality of life is higher." },
+              { who: "ayse", tr: "Peki İzmir'deki şirkette hep ofiste mi çalışman gerekiyor?", en: "So do you have to work in the office all the time at the İzmir company?" },
+              { who: "tom", tr: "Hayır, haftada iki gün uzaktan çalışabiliyorum. Hatta ilk görüşmede “İsterseniz daha fazla da olur” dediler.", en: "No, I can work remotely two days a week. In fact, in the first interview they even said, “More is possible if you like.”" },
+              { who: "ayse", tr: "Madem öyle, neden onları ikna etmeye çalışmıyorsun? İstanbul'dan uzaktan çalışırsın, ayda bir hafta da İzmir'e gidersin.", en: "Well then, why don't you try to persuade them? You could work remotely from İstanbul and go to İzmir one week a month." },
+              { who: "tom", tr: "Ayşe… Bu harika bir fikir! Neden ben düşünmedim?", en: "Ayşe… That's a brilliant idea! Why didn't I think of it?" },
+              { who: "ayse", tr: "Çünkü sen her şeyi son anda düşünüyorsun!", en: "Because you think of everything at the last minute!" }
+            ]
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog 3: Cuma akşamı",
+            left: "tom",
+            lines: [
+              { who: "tom", tr: "Ayşe! Şirketi aradım. Kabul ettiler!", en: "Ayşe! I called the company. They said yes!" },
+              { who: "ayse", tr: "Gerçekten mi? Anlat!", en: "Really? Tell me!" },
+              { who: "tom", tr: "Ayda bir hafta İzmir'deki ofise gideceğim, geri kalan zamanda İstanbul'dan çalışacağım. Dolayısıyla taşınmıyorum!", en: "One week a month I'll go to the office in İzmir, and the rest of the time I'll work from İstanbul. So I'm not moving!" },
+              { who: "ayse", tr: "O kadar sevindim ki! Hem İzmir'deki işi aldın hem de komşum olarak kaldın.", en: "I'm so happy! You got the İzmir job and you're still my neighbour." },
+              { who: "tom", tr: "Evet. Üstelik her ay denize gideceğim!", en: "Yes. And what's more, I'll go to the sea every month!" },
+              { who: "ayse", tr: "Ama kolilerini atma. İnsan ne zaman taşınacağını bilmez!", en: "But don't throw away your boxes. You never know when you'll move!" }
+            ]
+          },
+          {
+            type: "reading",
+            title: "Okuma: Büyük şehirden küçük kasabaya",
+            intro: "Bir dergiden yaşam tarzı yazısı. Bağlaçların altını çiz!",
+            paragraphs: [
+              { tr: "Yıllarca Türkiye'de insanlar köylerden büyük şehirlere göç etti. Özellikle İstanbul, Ankara ve İzmir her yıl daha da büyüdü. Ancak son yıllarda tam tersi bir göç başladı: Birçok insan büyük şehirleri bırakıp küçük kasabalara yerleşiyor. Bu yeni göçe “tersine göç” deniyor.", en: "For years in Türkiye, people migrated from villages to big cities. İstanbul, Ankara and İzmir in particular grew bigger every year. However, in recent years the exact opposite migration has begun: many people are leaving the big cities and settling in small towns. This new migration is called “reverse migration”." },
+              { tr: "Bu göçün birkaç sebebi var. Büyük şehirlerde hayatın temposu çok hızlı. Üstelik trafik, kalabalık ve yüksek kiralar insanları yoruyor. Öte yandan internet sayesinde birçok insan artık uzaktan çalışabiliyor. Dolayısıyla İstanbul'da yaşamak zorunda değiller.", en: "There are several reasons for this migration. In big cities the pace of life is very fast. What's more, traffic, crowds and high rents wear people out. On the other hand, thanks to the internet, many people can now work remotely. Therefore they don't have to live in İstanbul." },
+              { tr: "Grafik tasarımcı Selin Kaya da bunlardan biri. Üç yıl önce İstanbul'daki işini bırakıp Ege'de küçük bir kasabaya yerleşti. “İlk başta çok tereddüt ettim” diyor. “Her şeyi bırakmayı göze almak kolay değildi. Halbuki şimdi en doğru kararı verdiğimi düşünüyorum. Sabah denize bakarak kahvemi içiyorum, sonra bilgisayarımı açıp çalışıyorum. Hatta bazı günler işten sonra denize giriyorum!”", en: "Graphic designer Selin Kaya is one of them. Three years ago she left her job in İstanbul and settled in a small Aegean town. “At first I hesitated a lot,” she says. “Daring to leave everything wasn't easy. But now I think I made the right decision. In the morning I drink my coffee looking at the sea, then I open my computer and work. On some days I even go for a swim after work!”" },
+              { tr: "Ancak kasaba hayatının dezavantajları da var. Kışın kasabalar çok sessiz oluyor; örneğin birçok kafe ve restoran kapanıyor. Ayrıca büyük hastaneler ve iyi okullar genellikle uzakta. Bir de kasabalarda eskiden beri yaşayan insanlar şikâyetçi: Şehirden gelenler yüzünden ev fiyatları ve kiralar çok arttı.", en: "However, small-town life has disadvantages too. In winter the towns become very quiet; for example, many cafés and restaurants close. Also, big hospitals and good schools are usually far away. And people who have long lived in the towns are unhappy: because of the newcomers from the city, house prices and rents have risen a lot." },
+              { tr: "Kısacası tersine göç herkes için doğru bir seçim değil. Selin'in tavsiyesi şu: “İster büyük şehirde yaşayın ister kasabada, önemli olan kendinize uygun bir tempo bulmak. Taşınmadan önce bir kış orada yaşayın. Kış o kadar uzun ve sessiz geçiyor ki bazı insanlar ilk yıl geri dönüyor!”", en: "In short, reverse migration isn't the right choice for everyone. Selin's advice is this: “Whether you live in a big city or a town, what matters is finding a pace that suits you. Before you move, live there for one winter. Winter is so long and quiet that some people go back in the first year!”" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Okuduğunu anladın mı?",
+            items: [
+              { q: "“Tersine göç” ne demek?", options: ["Büyük şehirlerden küçük yerlere göç", "Köylerden şehirlere göç", "Yurt dışına göç"], answer: "Büyük şehirlerden küçük yerlere göç" },
+              { q: "İnsanlar neden artık İstanbul'da yaşamak zorunda değil?", options: ["Uzaktan çalışabiliyorlar.", "Kiralar çok ucuzladı.", "İstanbul'da iş yok."], answer: "Uzaktan çalışabiliyorlar." },
+              { q: "Selin taşınmadan önce nasıl hissetmiş?", options: ["Çok tereddüt etmiş.", "Hiç düşünmemiş.", "Çok mutluymuş."], answer: "Çok tereddüt etmiş." },
+              { q: "Kasabada yaşayan eski insanlar neden şikâyetçi?", options: ["Ev fiyatları ve kiralar arttı.", "Kasaba çok kalabalık.", "Kafeler kapandı."], answer: "Ev fiyatları ve kiralar arttı." },
+              { q: "Selin'in tavsiyesi ne?", options: ["Taşınmadan önce bir kış orada yaşayın.", "Hemen taşının.", "Hiç taşınmayın."], answer: "Taşınmadan önce bir kış orada yaşayın." }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 1: Doğru bağlacı seç",
+            items: [
+              { q: "Maaş yüksek. ___ ofis deniz kenarında!", options: ["Üstelik", "Oysa", "Dolayısıyla"], answer: "Üstelik" },
+              { q: "Herkes Tom'un gideceğini sanıyor. ___ o hâlâ kararsız.", options: ["Oysa", "Ayrıca", "Örneğin"], answer: "Oysa" },
+              { q: "Uzaktan çalışacağım. ___ taşınmama gerek yok.", options: ["Dolayısıyla", "Halbuki", "Hatta"], answer: "Dolayısıyla" },
+              { q: "Her şey daha ucuz. ___ kiralar yarı yarıya.", options: ["Örneğin", "Aksine", "Ancak"], answer: "Örneğin" },
+              { q: "İzmir sıkıcı değil. ___ çok canlı bir şehir!", options: ["Aksine", "Dolayısıyla", "Örneğin"], answer: "Aksine" },
+              { q: "Teklifiniz çok ilginç. ___ biraz düşünmem gerekiyor. (resmî)", options: ["Ancak", "Hatta", "Ayrıca"], answer: "Ancak" },
+              { q: "Türkçesi çok iyi; ___ bazen Türk sanıyorlar!", options: ["hatta", "oysa", "ancak"], answer: "hatta" },
+              { q: "Deniz, güneş, iyi maaş… ___ harika bir teklif.", options: ["Kısacası", "Halbuki", "Ancak"], answer: "Kısacası" },
+              { q: "Bana yardım etmedin. ___ söz vermiştin!", options: ["Halbuki", "Üstelik", "Örneğin"], answer: "Halbuki" },
+              { q: "Hayatın temposu daha yavaş, ___ daha az stres var.", options: ["yani", "oysa", "ancak"], answer: "yani" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 2: Çift bağlaçlar ve kalıplar",
+            items: [
+              { q: "___ git ___ kal, ben seni desteklerim.", options: ["İster … ister", "Ne … ne", "Hem … hem"], answer: "İster … ister" },
+              { q: "___ teklifi kabul et ___ reddet, ama karar ver!", options: ["Ya … ya da", "Hem … hem de", "Ne … ne"], answer: "Ya … ya da" },
+              { q: "___ kariyerimi düşünüyorum, ___ arkadaşlarımı.", options: ["Bir yandan … öte yandan", "Ya … ya", "İster … ister"], answer: "Bir yandan … öte yandan" },
+              { q: "Maaş çok yüksek ___ İstanbul'dan gitmem.", options: ["olsa da", "olduğu için", "olunca"], answer: "olsa da" },
+              { q: "___ bu kadar istiyorsun, git!", options: ["Madem", "Halbuki", "Ayrıca"], answer: "Madem" },
+              { q: "İzmir o kadar güzel ___ dönmek istemiyorum.", options: ["ki", "de", "mi"], answer: "ki" },
+              { q: "Ne kadar ___ karar veremiyorum.", options: ["düşünsem de", "düşünürsem", "düşündüğüm için"], answer: "düşünsem de" },
+              { q: "___ İzmir'de çalışacağım ___ İstanbul'da yaşayacağım.", options: ["Hem … hem de", "Ne … ne", "Ya … ya"], answer: "Hem … hem de" }
+            ]
+          },
+          {
+            type: "suffixQuiz",
+            title: "Alıştırma 3: -sa da",
+            intro: "<b>-sa da / -se de</b> ile cümleyi tamamla.",
+            items: [
+              { word: "yağ", after: "Yağmur … da maça gideceğiz.", options: ["-sa", "-ınca", "-dı"], answer: "-sa" },
+              { word: "yorgun ol", after: "Çok … da ders çalışmam lazım. (ben)", options: ["-sam", "-duğum için", "-unca"], answer: "-sam" },
+              { word: "pahalı ol", after: "Bu telefon … da alacağım.", options: ["-sa", "-unca", "-duğu için"], answer: "-sa" },
+              { word: "anlat", after: "Ne kadar … da beni dinlemiyor. (ben)", options: ["-sam", "-ırsam", "-ınca"], answer: "-sam" },
+              { word: "iste", after: "Sen … de bu akşam gelemem.", options: ["-sen", "-diğin için", "-yince"], answer: "-sen" },
+              { word: "kazan", after: "Ne kadar para … da mutlu değil. (o)", options: ["-sa", "-ınca", "-dığı için"], answer: "-sa" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 4: Kelimeler",
+            items: [
+              { q: "Bir şirketin sana “Bizimle çalışır mısın?” demesi: ___", options: ["iş teklifi", "kariyer", "tempo"], answer: "iş teklifi" },
+              { q: "Hayat boyu yaptığın iş ve bu işteki ilerlemen: ___", options: ["kariyer", "avantaj", "teklif"], answer: "kariyer" },
+              { q: "Bir şeyin iyi, faydalı tarafı: ___", options: ["avantaj", "dezavantaj", "risk"], answer: "avantaj" },
+              { q: "Bir şeyin kötü, zararlı tarafı: ___", options: ["dezavantaj", "avantaj", "fırsat"], answer: "dezavantaj" },
+              { q: "Karar veremeyen: ___", options: ["kararsız", "kurnaz", "hazırcevap"], answer: "kararsız" },
+              { q: "Bir şeyi yapmadan önce emin olamayıp beklemek: ___", options: ["tereddüt etmek", "göze almak", "yerleşmek"], answer: "tereddüt etmek" },
+              { q: "Riskli bir şeyi yapmaya cesaret etmek: ___", options: ["göze almak", "tereddüt etmek", "ikna etmek"], answer: "göze almak" },
+              { q: "Birinin fikrini değiştirip onu bir şeye inandırmak: ___", options: ["ikna etmek", "kandırmak", "göç etmek"], answer: "ikna etmek" },
+              { q: "Ofise gitmeden, evden ya da başka bir yerden çalışmak: ___", options: ["uzaktan çalışmak", "göç etmek", "yerleşmek"], answer: "uzaktan çalışmak" },
+              { q: "Bir yere gidip orada yaşamaya başlamak: ___", options: ["yerleşmek", "tereddüt etmek", "ikna etmek"], answer: "yerleşmek" },
+              { q: "Bir yerden başka bir yere toplu olarak taşınmak: ___", options: ["göç etmek", "yerleşmek", "göze almak"], answer: "göç etmek" },
+              { q: "Hayatın ya da işin hızı: ___", options: ["tempo", "kariyer", "avantaj"], answer: "tempo" }
+            ]
+          },
+          {
+            type: "speak",
+            title: "Konuşalım: Kararlar",
+            intro: "Her cevapta en az bir yeni bağlaç kullan: <b>üstelik, hatta, oysa, dolayısıyla, kısacası, -sa da, madem…</b>",
+            items: [
+              { q: "Hayatında zor bir karar verdin mi? Ne oldu?", sample: "Evet, Türkiye'ye gelmeye karar verdim. Bir yandan çok heyecanlıydım, öte yandan ailemi bırakmak istemiyordum.", en: "Have you ever made a difficult decision? What happened?" },
+              { q: "Yaşadığın şehrin avantajları ve dezavantajları neler?", sample: "Şehrim çok güzel, üstelik denize yakın. Ancak kiralar çok yüksek ve trafik berbat.", en: "What are the advantages and disadvantages of the city you live in?" },
+              { q: "Uzaktan çalışmak mı, ofiste çalışmak mı? Neden?", sample: "Uzaktan çalışmayı tercih ederim, çünkü yol için zaman kaybetmem. Hatta pijamayla bile çalışabilirim!", en: "Remote work or office work? Why?" },
+              { q: "Büyük şehirde mi yoksa küçük bir kasabada mı yaşamak isterdin?", sample: "Kasaba sakin olsa da ben büyük şehri seviyorum. Şehirde her zaman yapacak bir şey var.", en: "Would you rather live in a big city or a small town?" },
+              { q: "Hiç birini bir şeye ikna ettin mi?", sample: "Evet, babamı yeni bir telefon almaya ikna ettim. Halbuki yıllardır aynı telefonu kullanıyordu!", en: "Have you ever persuaded someone to do something?" },
+              { q: "Ne kadar istesen de yapamadığın bir şey var mı?", sample: "Ne kadar istesem de sabah erken kalkamıyorum!", en: "Is there something you can't do however much you want to?" },
+              { q: "Hiç büyük bir risk göze aldın mı?", sample: "Evet, iyi bir işi bırakıp kendi şirketimi kurdum. Zor oldu ama pişman değilim.", en: "Have you ever taken a big risk?" },
+              { q: "Bir şeyi çok mu düşünürsün, yoksa hiç tereddüt etmeden mi karar verirsin?", sample: "Çok kararsız biriyim. Bir restoranda menüyü o kadar uzun okurum ki garson üç kere gelir!", en: "Do you overthink things, or decide without hesitation?" },
+              { q: "Ailende göç etmiş biri var mı?", sample: "Evet, dedem gençken iş için Almanya'ya göç etmiş. Orada otuz yıl çalışmış, sonra geri dönmüş.", en: "Is there anyone in your family who migrated?" },
+              { q: "Rol oyunu: Arkadaşın yeni bir iş teklifi aldı ama kararsız. Onu ikna et!", sample: "– Bilmiyorum, çok tereddüt ediyorum. – Madem maaş daha yüksek, üstelik ofis evine yakın, neden düşünüyorsun? İster kabul et ister etme, ama ben olsam hemen kabul ederdim!", en: "Role play: your friend got a job offer but can't decide. Persuade them!" }
+            ]
+          },
+          {
+            type: "write",
+            title: "Yazalım",
+            intro: "Bağlaçlarla uzun ve akıcı cümleler kur. Kısa cümleleri birleştir!",
+            items: [
+              {
+                task: "1. Önünde iki seçenek olan bir karar anlat (gerçek ya da hayal): yeni bir iş, başka bir şehir, bir okul… Avantajlar ve dezavantajlar neler? Sonunda ne karar verdin?",
+                en: "Describe a decision with two options (real or imaginary): a new job, another city, a school… What are the advantages and disadvantages? What did you decide in the end?",
+                words: ["bir yandan … öte yandan", "üstelik", "oysa", "dolayısıyla", "kısacası"],
+                min: 80,
+                sample: "Geçen yıl önemli bir karar vermem gerekti. Şirketim bana Londra'daki ofiste çalışmayı teklif etti. Bir yandan bu kariyerim için büyük bir fırsattı, öte yandan İstanbul'daki hayatımı çok seviyordum. Londra'da maaş daha yüksekti, üstelik İngilizcemi geliştirebilecektim. Oysa Londra çok pahalı ve hava hep yağmurluydu. Ayrıca Türkçe derslerimi bırakmak istemiyordum. Ne kadar düşünsem de karar veremedim. Sonunda şirketi ikna ettim: Altı ay Londra'da çalıştım, sonra geri döndüm. Kısacası hem yeni bir şehir gördüm hem de evimi kaybetmedim. Dolayısıyla bu karar için hiç pişman değilim."
+              },
+              {
+                task: "2. Beklentinle gerçeğin çok farklı olduğu bir deneyimi anlat: bir tatil, bir restoran, bir film… (oysa / halbuki ile!)",
+                en: "Describe an experience where your expectations and reality were very different: a holiday, a restaurant, a film… (with oysa / halbuki!)",
+                words: ["oysa", "halbuki", "hatta", "o kadar … ki", "-sa da"],
+                min: 60,
+                sample: "Geçen yaz internetten bir otel seçtim. Fotoğraflarda otel çok güzel görünüyordu, hatta denize sıfır yazıyordu. Oysa gerçekte otel denizden on beş dakika uzaktaydı! Oda o kadar küçüktü ki valizimi açamadım. Halbuki yorumlarda herkes otelin harika olduğunu yazmıştı. Otel kötü olsa da tatilim yine de güzel geçti, çünkü kasaba çok güzeldi ve insanlar çok sıcaktı. Bir dahaki sefere yorumlara değil, kendi gözlerime inanacağım!"
+              }
+            ]
+          }
+        ]
+      },
+      /* ---------------- 23. Ders: Fikir yazısı ---------------- */
+      {
+        title: "Okullarda Telefon Yasaklanmalı mı?",
+        summary: "Fikir yazısı: giriş, gelişme, sonuç · kanımca, -dığını düşünüyorum, -ması gerektiğine inanıyorum · öncelikle, bunun yanı sıra, son olarak, sonuç olarak · Karşı görüş: Bazıları … savunuyor; ancak… · -dığı söylenebilir · Yazı dili ve konuşma dili",
+        intro: "Kerem'in Türkçe öğretmeni bir kompozisyon ödevi verdi: <b>“Okullarda cep telefonu yasaklanmalı mı?”</b> Telefonundan hiç ayrılmayan Kerem için zor bir konu! Fatma Nine ona yardım ediyor. Bu derste bir fikir yazısının bölümlerini, görüş bildirmeyi, karşı görüşe cevap vermeyi ve yazı dilini öğreneceğiz. A2'de konuşurken <b>bence, bana göre, katılıyorum</b> demeyi öğrenmiştik; şimdi aynı şeyi yazıda yapacağız.",
+        blocks: [
+          {
+            type: "scene",
+            left: "nine",
+            right: "kerem",
+            leftText: "Önce giriş yaz!",
+            rightText: "Kanımca… ne?!",
+            caption: "Kerem kompozisyon ödevini yazmaya çalışıyor. Fatma Nine yardım ediyor.",
+            setting: "home"
+          },
+          {
+            type: "vocab",
+            title: "Bu dersin 12 yeni kelimesi",
+            intro: "Tartışma ve fikir yazısı kelimeleri.",
+            items: [
+              { tr: "görüş", kind: "isim", en: "view, opinion", ex: "Bu konuda iki farklı görüş var.", exEn: "There are two different views on this subject." },
+              { tr: "tartışmak", kind: "fiil", en: "to discuss, debate, argue", ex: "Sınıfta iklim değişikliğini tartıştık.", exEn: "We discussed climate change in class." },
+              { tr: "savunmak", kind: "fiil", en: "to defend, argue for", ex: "Bazı uzmanlar bu fikri savunuyor.", exEn: "Some experts argue for this idea." },
+              { tr: "karşı çıkmak", kind: "fiil", en: "to oppose, object to (+ -a)", ex: "Veliler yeni kurala karşı çıktı.", exEn: "The parents objected to the new rule." },
+              { tr: "gerekçe", kind: "isim", en: "reason, justification", ex: "Fikrini söylerken gerekçesini de yaz.", exEn: "When you give your opinion, write your reason too." },
+              { tr: "çözüm", kind: "isim", en: "solution", ex: "Bu soruna kolay bir çözüm bulamadık.", exEn: "We couldn't find an easy solution to this problem." },
+              { tr: "yasaklamak", kind: "fiil", en: "to ban, forbid", ex: "Bazı ülkeler okullarda telefonu yasakladı.", exEn: "Some countries have banned phones in schools." },
+              { tr: "bağımlılık", kind: "isim", en: "addiction", ex: "Telefon bağımlılığı gençlerde artıyor.", exEn: "Phone addiction is increasing among young people." },
+              { tr: "zararlı", kind: "sıfat", en: "harmful", ex: "Fazla şeker sağlığa zararlıdır.", exEn: "Too much sugar is harmful to health." },
+              { tr: "odaklanmak", kind: "fiil", en: "to focus (+ -a)", ex: "Gürültüde derse odaklanamıyorum.", exEn: "I can't focus on the lesson when it's noisy." },
+              { tr: "dikkati dağılmak", kind: "fiil", en: "to get distracted", ex: "Telefon titreyince dikkatim dağılıyor.", exEn: "When my phone vibrates, I get distracted." },
+              { tr: "dengeli", kind: "sıfat", en: "balanced", ex: "Dengeli bir çözüm herkesi mutlu eder.", exEn: "A balanced solution makes everyone happy." }
+            ]
+          },
+          {
+            type: "table",
+            title: "1. Bir fikir yazısının bölümleri",
+            intro: "Türk okullarında kompozisyon hep üç bölümden oluşur.",
+            wrap: true,
+            head: ["Bölüm", "Ne yazarız?"],
+            rows: [
+              ["<b>Giriş</b> (1 paragraf)", "Konuyu tanıtırız ve neden önemli olduğunu söyleriz. Bir soru da sorabiliriz: <i>Okullarda telefon yasaklanmalı mı?</i>"],
+              ["<b>Gelişme</b> (2–3 paragraf)", "Farklı görüşleri gerekçeleri ve örnekleriyle anlatırız. Her paragrafta tek bir fikir olur."],
+              ["<b>Sonuç</b> (1 paragraf)", "Fikirleri kısaca özetleriz ve kendi görüşümüzü açıkça söyleriz. Bir çözüm de önerebiliriz."]
+            ]
+          },
+          {
+            type: "table",
+            title: "2. Yazıda görüş bildirmek",
+            intro: "Konuşmada <b>bence</b> yeterli. Yazıda daha çeşitli ve daha resmî kalıplar kullanırız.",
+            wrap: true,
+            head: ["Kalıp", "Örnek"],
+            rows: [
+              ["<b>kanımca</b> (yazı dili bence)", "<b>Kanımca</b> tam bir yasak doğru değil."],
+              ["<b>-dığını düşünüyorum</b> (15. ders)", "Telefonların derste dikkati dağıt<b>tığını düşünüyorum</b>."],
+              ["<b>-ması gerektiğine inanıyorum</b>", "Okulların bir çözüm bul<b>ması gerektiğine inanıyorum</b>."],
+              ["<b>bana göre / bence</b> (A2)", "<b>Bana göre</b> en önemli konu öğrencilerin sağlığı."],
+              ["<b>-dığı görüşündeyim</b> (çok resmî)", "Yasağın gerekli ol<b>duğu görüşündeyim</b>."]
+            ]
+          },
+          {
+            type: "table",
+            title: "3. Fikirleri sıralamak",
+            wrap: true,
+            head: ["Kalıp", "Örnek"],
+            rows: [
+              ["<b>öncelikle</b> / <b>ilk olarak</b>", "<b>Öncelikle</b> telefonlar derste dikkati dağıtır."],
+              ["<b>ikinci olarak</b>", "<b>İkinci olarak</b> telefon bağımlılığı giderek artıyor."],
+              ["<b>bunun yanı sıra</b> (resmî ayrıca)", "<b>Bunun yanı sıra</b> öğrenciler teneffüste birbirleriyle konuşmuyor."],
+              ["<b>son olarak</b>", "<b>Son olarak</b> ailelerin görüşü de önemlidir."],
+              ["<b>sonuç olarak</b> / <b>özetle</b>", "<b>Sonuç olarak</b> dengeli bir kural en iyi çözümdür."]
+            ]
+          },
+          {
+            type: "table",
+            title: "4. Karşı görüşe cevap vermek",
+            intro: "İyi bir fikir yazısı karşı görüşü de anlatır, sonra ona cevap verir.",
+            wrap: true,
+            head: ["Kalıp", "Örnek"],
+            rows: [
+              ["<b>Bazıları … savunuyor / düşünüyor.</b>", "<b>Bazıları</b> telefonun derste faydalı olduğunu <b>savunuyor</b>."],
+              ["<b>Bu görüş bir bakıma doğru; ancak …</b>", "<b>Bu görüş bir bakıma doğru; ancak</b> çoğu öğrenci telefonu oyun için kullanıyor."],
+              ["<b>-dığı doğrudur; fakat …</b>", "Telefonun acil durumlarda gerekli ol<b>duğu doğrudur; fakat</b> okulda da telefon var."],
+              ["<b>Elbette … ama …</b>", "<b>Elbette</b> internet bir bilgi kaynağıdır <b>ama</b> bilgisayarlar da var."],
+              ["<b>Her ne kadar … -sa da</b> (22. ders)", "<b>Her ne kadar</b> telefonlar faydalı ol<b>sa da</b> derste zararlı olabilir."]
+            ]
+          },
+          {
+            type: "table",
+            title: "5. Daha nesnel yazmak",
+            intro: "Fikir yazısında her cümleye “ben” ile başlamayız. Edilgen ve <b>-maktadır</b> (20. ders) yazıyı daha nesnel yapar.",
+            wrap: true,
+            head: ["Kalıp", "Örnek"],
+            rows: [
+              ["<b>-dığı söylenebilir</b>", "Telefonların dikkati dağıttığı <b>söylenebilir</b>."],
+              ["<b>-dığı görülmektedir</b>", "Gençlerde telefon bağımlılığının arttığı <b>görülmektedir</b>."],
+              ["<b>Araştırmalara göre …</b>", "<b>Araştırmalara göre</b> öğrenciler telefon yokken derse daha iyi odaklanıyor."],
+              ["<b>-mak gerekir / -malıdır</b>", "Bu konunun ailelerle de tartışıl<b>ması gerekir</b>. · Okullar bir çözüm bul<b>malıdır</b>."]
+            ]
+          },
+          {
+            type: "table",
+            title: "Yazı dili ↔ konuşma dili",
+            intro: "Kompozisyonda bu konuşma kelimelerini kullanma!",
+            wrap: true,
+            head: ["Konuşmada", "Yazıda"],
+            rows: [
+              ["yani, işte", "başka bir deyişle, kısacası"],
+              ["bir de", "ayrıca, bunun yanı sıra"],
+              ["ama", "ancak, fakat"],
+              ["bu yüzden", "bu nedenle, dolayısıyla"],
+              ["süper, berbat", "çok faydalı, oldukça zararlı"],
+              ["bence", "kanımca, -dığını düşünüyorum"]
+            ]
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog 1: Ödev",
+            left: "nine",
+            lines: [
+              { who: "kerem", tr: "Nine, Türkçe öğretmenimiz kompozisyon ödevi verdi. Konu: “Okullarda cep telefonu yasaklanmalı mı?” En az dört paragraf!", en: "Grandma, our Turkish teacher gave us an essay. The topic: “Should mobile phones be banned in schools?” At least four paragraphs!" },
+              { who: "nine", tr: "Ha ha! Tam sana göre bir konu. Telefonundan bir dakika bile ayrılmıyorsun!", en: "Ha ha! A topic made for you. You don't leave your phone for even a minute!" },
+              { who: "kerem", tr: "Nine, lütfen. Ne yazacağımı bilmiyorum. Telefonlar süper, yasaklanmamalı. Bitti!", en: "Grandma, please. I don't know what to write. Phones are great; they shouldn't be banned. Done!" },
+              { who: "nine", tr: "Bu bir cümle, kompozisyon değil. Önce iki tarafı da düşünmen lazım. Yasağı savunanlar ne diyor?", en: "That's one sentence, not an essay. First you need to think about both sides. What do the people who support the ban say?" },
+              { who: "kerem", tr: "Hmm… Telefonlar derste dikkati dağıtıyor, diyorlar. Bir de telefon bağımlılığı varmış.", en: "Hmm… They say phones distract you in class. And apparently there's phone addiction." },
+              { who: "nine", tr: "Güzel. Başka?", en: "Good. What else?" },
+              { who: "kerem", tr: "Teneffüste kimse konuşmuyor, herkes ekrana bakıyor. Bu doğru, itiraf ediyorum.", en: "Nobody talks during break; everyone looks at their screen. That's true, I admit it." },
+              { who: "nine", tr: "Peki yasağa karşı çıkanların gerekçeleri neler?", en: "And what are the reasons of those who oppose the ban?" },
+              { who: "kerem", tr: "Acil bir durumda aileni arayabilirsin. Ayrıca derste sözlüğe ya da bir bilgiye bakabilirsin.", en: "In an emergency you can call your family. Also, in class you can look at a dictionary or check some information." },
+              { who: "nine", tr: "İşte! Gelişme bölümün hazır. Her görüşü ayrı bir paragrafta yaz. Girişte konuyu tanıt, sonuçta da kendi görüşünü açıkça söyle.", en: "There you go! Your main body is ready. Write each view in a separate paragraph. Introduce the topic in the introduction, and state your own view clearly in the conclusion." },
+              { who: "kerem", tr: "Peki benim görüşüm ne? Bir yandan telefonsuz yaşayamam, öte yandan yasağı savunanlar da bir bakıma haklı.", en: "So what's my view? On the one hand I can't live without my phone; on the other hand, the people supporting the ban are right in a way." },
+              { who: "nine", tr: "O zaman dengeli bir çözüm öner. Ne tam yasak, ne tam serbestlik.", en: "Then suggest a balanced solution. Neither a total ban nor total freedom." }
+            ]
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog 2: İlk taslak",
+            left: "nine",
+            lines: [
+              { who: "kerem", tr: "Nine, ilk paragrafı yazdım. Dinle: “Yani telefonlar bence süper şeyler. İşte herkes kullanıyor. Bir de yasaklamak berbat bir fikir.”", en: "Grandma, I've written the first paragraph. Listen: “I mean, phones are great things, I think. Like, everyone uses them. And banning them is a terrible idea.”" },
+              { who: "nine", tr: "Kerem, bu bir mesaj değil, kompozisyon! Yazıda “yani, işte, süper, berbat” kullanılmaz.", en: "Kerem, this isn't a text message, it's an essay! You don't use “yani, işte, süper, berbat” in writing." },
+              { who: "kerem", tr: "Peki nasıl yazayım?", en: "So how should I write it?" },
+              { who: "nine", tr: "Mesela şöyle: “Günümüzde akıllı telefonlar hayatımızın önemli bir parçasıdır. Ancak okullarda telefon kullanımı uzun zamandır tartışılmaktadır.” Sonra soruyu sor.", en: "For example: “Today smartphones are an important part of our lives. However, phone use in schools has long been debated.” Then ask the question." },
+              { who: "kerem", tr: "Vay, çok resmî oldu! Öğretmenim kesin benim yazmadığımı anlar.", en: "Wow, that's very formal! My teacher will definitely realise I didn't write it." },
+              { who: "nine", tr: "O zaman kendi cümlelerinle yaz ama aynı tarzda. Bir de bir şey soracağım: Sen bu paragrafı yazarken telefonun neredeydi?", en: "Then write it in your own words, but in the same style. And let me ask you something: while you were writing this paragraph, where was your phone?" },
+              { who: "kerem", tr: "Elimdeydi… Arada bir mesajlara baktım.", en: "In my hand… I checked my messages every now and then." },
+              { who: "nine", tr: "Dikkatin dağılmadı mı?", en: "Didn't you get distracted?" },
+              { who: "kerem", tr: "Tamam, tamam! Kabul ediyorum, biraz dağıldı. Telefonu öbür odaya koyuyorum. Sonuç bölümüne de bunu yazacağım!", en: "OK, OK! I admit it, a bit. I'm putting my phone in the other room. And I'll write that in my conclusion too!" }
+            ]
+          },
+          {
+            type: "reading",
+            title: "Okuma: Kerem'in kompozisyonu",
+            intro: "Kerem'in son hâli. Bölümleri ve kalıpları bul: giriş, gelişme, sonuç.",
+            paragraphs: [
+              { tr: "OKULLARDA CEP TELEFONU YASAKLANMALI MI? Günümüzde akıllı telefonlar hayatımızın vazgeçilmez bir parçasıdır. Gençler haberleşmek, ders çalışmak ve eğlenmek için her gün saatlerce telefon kullanmaktadır. Ancak okullarda telefon kullanımı uzun zamandır tartışılmaktadır. Peki, okullarda cep telefonları tamamen yasaklanmalı mı?", en: "SHOULD MOBILE PHONES BE BANNED IN SCHOOLS? Today smartphones are an indispensable part of our lives. Young people use phones for hours every day to keep in touch, study and have fun. However, phone use in schools has long been debated. So, should mobile phones be completely banned in schools?" },
+              { tr: "Yasağı savunanların birkaç önemli gerekçesi vardır. Öncelikle telefonlar derste öğrencilerin dikkatini dağıtmaktadır. Bir bildirim geldiğinde öğrenci derse odaklanamaz. İkinci olarak, gençlerde telefon bağımlılığının giderek arttığı görülmektedir. Bunun yanı sıra teneffüslerde öğrenciler birbirleriyle konuşmak yerine ekranlarına bakmaktadır. Bu nedenle bazı ülkeler okullarda telefonu yasaklamıştır.", en: "Those who support the ban have several important reasons. First of all, phones distract students in class. When a notification arrives, a student can't focus on the lesson. Secondly, phone addiction is clearly increasing among young people. In addition, during breaks students look at their screens instead of talking to each other. For this reason, some countries have banned phones in schools." },
+              { tr: "Öte yandan yasağa karşı çıkanlar da haklı noktalara değinmektedir. Bazıları telefonun acil durumlarda gerekli olduğunu savunuyor. Bu görüş bir bakıma doğrudur; ancak okulların hepsinde telefon vardır ve öğretmenler ailelere her zaman ulaşabilir. Bazıları ise telefonun derste faydalı bir araç olduğunu düşünüyor. Elbette internet önemli bir bilgi kaynağıdır, fakat bunun için okulların bilgisayarları kullanılabilir.", en: "On the other hand, those who oppose the ban also raise valid points. Some argue that phones are necessary in emergencies. This view is true in a way; however, every school has a phone, and teachers can always reach families. Others think the phone is a useful tool in class. Of course the internet is an important source of information, but schools' computers can be used for that." },
+              { tr: "Sonuç olarak, telefonların hem faydalı hem de zararlı yanları olduğu söylenebilir. Kanımca tam bir yasak yerine dengeli bir çözüm bulunmalıdır. Örneğin telefonlar derslerde kilitli dolaplarda durabilir, teneffüslerde ise öğrencilere verilebilir. Açıkçası bu yazıyı yazarken ben de telefonumu başka bir odaya koymak zorunda kaldım. Dolayısıyla telefonun dikkati dağıttığını artık ben de kabul ediyorum!", en: "In conclusion, it can be said that phones have both useful and harmful sides. In my opinion, a balanced solution should be found instead of a total ban. For example, phones could stay in locked cupboards during lessons and be given back to students at break. To be honest, while writing this essay I also had to put my phone in another room. Therefore, I too now accept that phones are distracting!" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Okuduğunu anladın mı?",
+            items: [
+              { q: "Kerem girişte ne yapıyor?", options: ["Konuyu tanıtıp bir soru soruyor.", "Kendi görüşünü söylüyor.", "Bir çözüm öneriyor."], answer: "Konuyu tanıtıp bir soru soruyor." },
+              { q: "İkinci paragrafta hangi görüş var?", options: ["Yasağı savunanların görüşü", "Yasağa karşı çıkanların görüşü", "Kerem'in görüşü"], answer: "Yasağı savunanların görüşü" },
+              { q: "Kerem acil durum gerekçesine nasıl cevap veriyor?", options: ["Okullarda da telefon var.", "Acil durumlar önemli değil.", "Öğrenciler telefonu çantada tutmalı."], answer: "Okullarda da telefon var." },
+              { q: "Kerem'in çözümü ne?", options: ["Derste kilitli dolap, teneffüste serbest", "Tam yasak", "Tam serbestlik"], answer: "Derste kilitli dolap, teneffüste serbest" },
+              { q: "Kerem yazıyı yazarken ne yapmış?", options: ["Telefonunu başka bir odaya koymuş.", "Telefonla müzik dinlemiş.", "Telefonu ninesine vermiş."], answer: "Telefonunu başka bir odaya koymuş." }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 1: Hangi bölüm?",
+            items: [
+              { q: "Peki, okullarda cep telefonları yasaklanmalı mı?", options: ["giriş", "gelişme", "sonuç"], answer: "giriş" },
+              { q: "Öncelikle telefonlar derste dikkati dağıtmaktadır.", options: ["gelişme", "giriş", "sonuç"], answer: "gelişme" },
+              { q: "Sonuç olarak dengeli bir çözüm bulunmalıdır.", options: ["sonuç", "giriş", "gelişme"], answer: "sonuç" },
+              { q: "Günümüzde akıllı telefonlar hayatımızın önemli bir parçasıdır.", options: ["giriş", "gelişme", "sonuç"], answer: "giriş" },
+              { q: "Bazıları telefonun acil durumlarda gerekli olduğunu savunuyor.", options: ["gelişme", "giriş", "sonuç"], answer: "gelişme" },
+              { q: "Özetle, telefonların hem faydalı hem zararlı yanları vardır.", options: ["sonuç", "gelişme", "giriş"], answer: "sonuç" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 2: Yazı diline çevir",
+            items: [
+              { q: "Konuşma: “Bence telefonlar yasaklanmamalı.” → Yazı: ___ telefonlar yasaklanmamalıdır.", options: ["Kanımca", "Yani", "İşte"], answer: "Kanımca" },
+              { q: "Konuşma: “Bir de teneffüste kimse konuşmuyor.” → Yazı: ___ teneffüslerde öğrenciler konuşmamaktadır.", options: ["Bunun yanı sıra", "Bir de", "Hatta işte"], answer: "Bunun yanı sıra" },
+              { q: "Konuşma: “Bu yüzden bazı ülkeler yasakladı.” → Yazı: ___ bazı ülkeler telefonu yasaklamıştır.", options: ["Bu nedenle", "Yani", "Madem"], answer: "Bu nedenle" },
+              { q: "Konuşma: “Telefonlar berbat!” → Yazı: Telefonlar ___ olabilir.", options: ["oldukça zararlı", "süper kötü", "çok berbat"], answer: "oldukça zararlı" },
+              { q: "Konuşma: “Ama okulda telefon var.” → Yazı: ___ okullarda telefon bulunmaktadır.", options: ["Ancak", "Ama işte", "Yani"], answer: "Ancak" },
+              { q: "Konuşma: “İlk önce şunu söyleyeyim…” → Yazı: ___", options: ["Öncelikle", "Bak şimdi", "Yani"], answer: "Öncelikle" },
+              { q: "Konuşma: “Herkes artık telefona bağımlı oldu.” → Yazı: Gençlerde telefon bağımlılığının arttığı ___.", options: ["görülmektedir", "oldu işte", "diyorlar"], answer: "görülmektedir" },
+              { q: "Konuşma: “Kısaca, ortada bir çözüm lazım.” → Yazı: ___ dengeli bir çözüm bulunmalıdır.", options: ["Sonuç olarak", "Kısaca işte", "Neyse"], answer: "Sonuç olarak" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 3: Karşı görüşe cevap",
+            items: [
+              { q: "Telefonun acil durumlarda gerekli olduğu ___; fakat okullarda da telefon vardır.", options: ["doğrudur", "doğru mu", "doğruymuş"], answer: "doğrudur" },
+              { q: "___ internet bir bilgi kaynağıdır ama bilgisayarlar da var.", options: ["Elbette", "Madem", "Meğer"], answer: "Elbette" },
+              { q: "Her ne kadar telefonlar faydalı ___ derste zararlı olabilir.", options: ["olsa da", "olduğu için", "olunca"], answer: "olsa da" },
+              { q: "Bu görüş bir bakıma doğru; ___ çoğu öğrenci telefonu oyun için kullanıyor.", options: ["ancak", "üstelik", "örneğin"], answer: "ancak" },
+              { q: "___ telefonun derste faydalı olduğunu savunuyor.", options: ["Bazıları", "Kanımca", "Öncelikle"], answer: "Bazıları" },
+              { q: "Telefonların dikkati dağıttığı ___.", options: ["söylenebilir", "söyledim", "söylesin"], answer: "söylenebilir" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 4: Kelimeler",
+            items: [
+              { q: "Bir konu hakkındaki düşünce: ___", options: ["görüş", "gerekçe", "çözüm"], answer: "görüş" },
+              { q: "Farklı fikirleri karşılıklı konuşmak: ___", options: ["tartışmak", "savunmak", "yasaklamak"], answer: "tartışmak" },
+              { q: "Bir fikrin doğru olduğunu söyleyip onu desteklemek: ___", options: ["savunmak", "karşı çıkmak", "odaklanmak"], answer: "savunmak" },
+              { q: "Bir fikre ya da karara “Hayır” demek: ___", options: ["karşı çıkmak", "savunmak", "ikna etmek"], answer: "karşı çıkmak" },
+              { q: "Bir fikrin sebebi, dayanağı: ___", options: ["gerekçe", "görüş", "bağımlılık"], answer: "gerekçe" },
+              { q: "Bir sorunu bitiren yol: ___", options: ["çözüm", "gerekçe", "görüş"], answer: "çözüm" },
+              { q: "Bir şeyi kuralla kullanılamaz hâle getirmek: ___", options: ["yasaklamak", "tartışmak", "savunmak"], answer: "yasaklamak" },
+              { q: "Bir şeyi bırakamamak, ona çok ihtiyaç duymak: ___", options: ["bağımlılık", "tempo", "kariyer"], answer: "bağımlılık" },
+              { q: "Zarar veren, kötü etkisi olan: ___", options: ["zararlı", "dengeli", "geçerli"], answer: "zararlı" },
+              { q: "Bütün dikkatini bir şeye vermek: ___", options: ["odaklanmak", "dikkati dağılmak", "tereddüt etmek"], answer: "odaklanmak" },
+              { q: "Bir şeye odaklanamamak, başka şeylere bakmak: ___", options: ["dikkati dağılmak", "odaklanmak", "göze almak"], answer: "dikkati dağılmak" },
+              { q: "İki taraf arasında eşit, ölçülü: ___", options: ["dengeli", "zararlı", "kararsız"], answer: "dengeli" }
+            ]
+          },
+          {
+            type: "speak",
+            title: "Konuşalım: Münazara",
+            intro: "Sınıfta iki grup olun. Bir grup savunsun, diğeri karşı çıksın. Gerekçe ve örnek vermeyi unutmayın!",
+            items: [
+              { q: "Okullarda telefon yasaklanmalı mı? Senin görüşün ne?", sample: "Kanımca tam bir yasak doğru değil. Ancak derslerde telefonlar kapalı olmalı.", en: "Should phones be banned in schools? What's your view?" },
+              { q: "Sen hiç telefon yüzünden dikkatinin dağıldığını fark ettin mi?", sample: "Evet, ders çalışırken her bildirimde telefona bakıyorum. Bu yüzden artık telefonumu sessize alıyorum.", en: "Have you ever noticed yourself getting distracted because of your phone?" },
+              { q: "Telefon bağımlılığı gerçek bir sorun mu? Gerekçe ver.", sample: "Bence gerçek bir sorun. Örneğin birçok insan yemekte bile telefona bakıyor.", en: "Is phone addiction a real problem? Give your reasons." },
+              { q: "Şu görüşe karşı çık: “Çocuklar on iki yaşından önce telefon kullanmamalı.”", sample: "Bu görüş bir bakıma doğru; ancak çocuklar acil durumda ailelerine ulaşabilmeli.", en: "Argue against this view: “Children shouldn't use phones before the age of twelve.”" },
+              { q: "Şu görüşü savun: “Sosyal medya insanları yalnızlaştırıyor.”", sample: "Öncelikle insanlar yüz yüze daha az görüşüyor. Bunun yanı sıra herkes başkalarının hayatını kıskanıyor.", en: "Argue for this view: “Social media makes people lonely.”" },
+              { q: "Senin ülkende okullarda hangi kurallar tartışılıyor?", sample: "Bizim ülkemizde okul üniformaları çok tartışılıyor. Bazıları gerekli olduğunu savunuyor, bazıları karşı çıkıyor.", en: "What school rules are being debated in your country?" },
+              { q: "Bir ödevi yazarken nasıl odaklanırsın?", sample: "Telefonumu başka bir odaya koyuyorum ve müzik dinlemiyorum.", en: "How do you focus when writing an assignment?" },
+              { q: "Hayatında dengeli bir çözüm bulduğun bir sorun oldu mu?", sample: "Evet, ev arkadaşımla temizlik yüzünden tartışıyorduk. Sonunda bir liste yaptık; herkes haftada iki gün temizlik yapıyor.", en: "Have you ever found a balanced solution to a problem?" },
+              { q: "Konuşurken ve yazarken farklı mı ifade ediyorsun kendini? Örnek ver.", sample: "Evet. Konuşurken “bence” diyorum, yazarken “kanımca” ya da “düşünüyorum” yazıyorum.", en: "Do you express yourself differently when speaking and writing? Give an example." },
+              { q: "Münazara: “Ev ödevleri kaldırılmalı mı?” İki taraf da gerekçelerini söylesin!", sample: "– Ödevler kaldırılmalı, çünkü öğrenciler zaten okulda yorulmaktadır. – Bu görüş bir bakıma doğru; ancak ödev olmadan öğrenilenler çabuk unutulur.", en: "Debate: “Should homework be abolished?” Both sides give their reasons!" }
+            ]
+          },
+          {
+            type: "write",
+            title: "Yazalım",
+            intro: "Bu sefer gerçek bir kompozisyon yazıyoruz! Giriş, gelişme ve sonuç bölümlerini ayrı paragraflarda yaz.",
+            items: [
+              {
+                task: "1. Bir fikir yazısı yaz. Konulardan birini seç: “Ev ödevleri kaldırılmalı mı?”, “Büyük şehirde mi, küçük kasabada mı yaşamak daha iyidir?”, “Sosyal medya bizi yalnızlaştırıyor mu?”",
+                en: "Write an opinion essay. Choose one topic: “Should homework be abolished?”, “Is it better to live in a big city or a small town?”, “Does social media make us lonely?”",
+                words: ["öncelikle", "bunun yanı sıra", "bazıları … savunuyor", "ancak", "kanımca", "sonuç olarak"],
+                min: 120,
+                sample: "SOSYAL MEDYA BİZİ YALNIZLAŞTIRIYOR MU? Günümüzde milyonlarca insan her gün saatlerce sosyal medya kullanmaktadır. Sosyal medya bizi birbirimize yaklaştırıyor mu, yoksa yalnızlaştırıyor mu? Bu soru uzun zamandır tartışılmaktadır. Bazıları sosyal medyanın insanları birbirine bağladığını savunuyor. Öncelikle uzaktaki ailemizle ve arkadaşlarımızla kolayca haberleşebiliriz. Bunun yanı sıra aynı hobileri seven insanlarla tanışabiliriz. Bu görüş bir bakıma doğrudur; ancak sosyal medyanın zararlı yanları da vardır. Araştırmalara göre sosyal medyada çok vakit geçiren gençler kendilerini daha yalnız hissetmektedir. Ayrıca insanlar yüz yüze görüşmek yerine sadece mesajlaşıyor. Örneğin aynı masada oturan arkadaşlar bile birbirleriyle konuşmak yerine telefonlarına bakıyor. Bu durum gerçek arkadaşlıkları zayıflatmaktadır. Sonuç olarak, sosyal medyanın hem faydalı hem de zararlı yanları olduğu söylenebilir. Kanımca sorun sosyal medyanın kendisi değil, onu nasıl kullandığımızdır. Dengeli kullanırsak bizi yalnızlaştırmaz."
+              },
+              {
+                task: "2. Kerem'in kompozisyonuna karşı çıkan kısa bir cevap paragrafı yaz: “Okullarda telefon tamamen yasaklanmalıdır” görüşünü savun.",
+                en: "Write a short reply paragraph opposing Kerem's essay: argue that “phones should be completely banned in schools”.",
+                words: ["-dığı doğrudur; fakat", "-dığını düşünüyorum", "örneğin", "bu nedenle", "dikkati dağılmak"],
+                min: 60,
+                sample: "Kerem'in dengeli bir çözüm istediği doğrudur; fakat ben okullarda telefonların tamamen yasaklanması gerektiğini düşünüyorum. Telefon teneffüste serbest olursa öğrenciler yine birbirleriyle konuşmaz. Örneğin bizim okulumuzda teneffüste herkes ekrana bakıyor. Ayrıca telefon çantada olsa bile bildirim gelince öğrencilerin dikkati dağılıyor. Bu nedenle tam bir yasak, öğrencilerin hem derslerine hem de arkadaşlarına daha iyi odaklanmasını sağlar. Kanımca öğrenciler bu kurala kısa zamanda alışır."
+              }
+            ]
+          }
+        ]
+      },
+      /* ---------------- 24. Ders: Mutfakta -dıkça, -madıkça, -dığı sürece ---------------- */
+      {
+        title: "Karıştırmadıkça Dibi Tutar!",
+        summary: "-dıkça tekrarı · -madıkça (unless) · -dığı sürece (as long as) · -mış sıfat: haşlanmış, rendelenmiş · Tarif dili: -ılır · Ölçüler: su bardağı, bir tutam, göz kararı · Ninenin mutfağı",
+        intro: "Fatma Nine, Tom'a yaprak sarma yapmayı öğretiyor. Tom her şeyi tam ölçüyle yazmak istiyor, ama Nine'nin cevabı hep aynı: <b>Göz kararı!</b> 11. derste <b>-dıkça</b> öğrenmiştik: <b>Pamuk büyüdükçe sakinleşiyor.</b> Bu derste mutfakta onun kardeşlerini öğreneceğiz: <b>Karıştırmadıkça dibi tutar. Kısık ateşte piştiği sürece yanmaz.</b> Bir de tarif kitaplarının dilini!",
+        blocks: [
+          {
+            type: "scene",
+            left: "tom",
+            right: "nine",
+            leftText: "Kaç gram pirinç?",
+            rightText: "Göz kararı, evladım!",
+            caption: "Fatma Nine'nin mutfağı. Ocakta tencere kaynıyor, tezgâhta asma yaprakları var.",
+            setting: "kitchen"
+          },
+          {
+            type: "vocab",
+            title: "Bu dersin 12 yeni kelimesi",
+            intro: "A2'de <b>doğramak, kızartmak, karıştırmak</b> öğrendik. Şimdi mutfakta bir adım daha ileri!",
+            items: [
+              { tr: "kavurmak", kind: "fiil", en: "to sauté, fry lightly (stirring)", ex: "Soğanları biraz yağda kavur.", exEn: "Sauté the onions in a little oil." },
+              { tr: "haşlamak", kind: "fiil", en: "to boil (food in water)", ex: "Yumurtaları on dakika haşladım.", exEn: "I boiled the eggs for ten minutes." },
+              { tr: "rendelemek", kind: "fiil", en: "to grate", ex: "Havucu rendeleyip salataya kat.", exEn: "Grate the carrot and add it to the salad." },
+              { tr: "yoğurmak", kind: "fiil", en: "to knead", ex: "Hamuru on dakika yoğurdum.", exEn: "I kneaded the dough for ten minutes." },
+              { tr: "hamur", kind: "isim", en: "dough", ex: "Annem her pazar börek hamuru açar.", exEn: "My mother rolls out pastry dough every Sunday." },
+              { tr: "baharat", kind: "isim", en: "spice", ex: "Bu çorbaya hangi baharatları koydun?", exEn: "Which spices did you put in this soup?" },
+              { tr: "bir tutam", kind: "isim", en: "a pinch", ex: "Bir tutam tuz yeter.", exEn: "A pinch of salt is enough." },
+              { tr: "göz kararı", kind: "zarf", en: "by eye, roughly (without measuring)", ex: "Ninem hiç ölçmez, her şeyi göz kararı koyar.", exEn: "My grandmother never measures; she adds everything by eye." },
+              { tr: "kıvam", kind: "isim", en: "consistency, thickness", ex: "Çorbanın kıvamı çok güzel olmuş.", exEn: "The soup's consistency has turned out very nice." },
+              { tr: "kaynamak", kind: "fiil", en: "to boil (of a liquid)", ex: "Su kaynayınca makarnayı at.", exEn: "When the water boils, put the pasta in." },
+              { tr: "kısık ateş", kind: "isim", en: "low heat", ex: "Sarmalar kısık ateşte bir saat pişer.", exEn: "The stuffed vine leaves cook on low heat for an hour." },
+              { tr: "tadına bakmak", kind: "fiil", en: "to taste (food)", ex: "Tuz eklemeden önce tadına bak.", exEn: "Taste it before adding salt." }
+            ]
+          },
+          {
+            type: "table",
+            title: "1. Hatırlayalım: -dıkça (11. ders)",
+            intro: "İki anlamı var: <b>ne kadar çok … o kadar</b> (the more) ve <b>her … -dığında</b> (whenever).",
+            wrap: true,
+            head: ["Türkçe", "Anlam"],
+            rows: [
+              ["Karıştır<b>dıkça</b> çorbanın kıvamı koyulaşır.", "The more you stir, the thicker it gets."],
+              ["Hamur dinlen<b>dikçe</b> yumuşar.", "The longer the dough rests, the softer it gets."],
+              ["Sarmayı ye<b>dikçe</b> daha çok yemek istiyorum!", "The more I eat, the more I want!"],
+              ["Ninemin evine git<b>tikçe</b> kilo alıyorum.", "Whenever I go to Grandma's, I put on weight."]
+            ]
+          },
+          {
+            type: "table",
+            title: "2. -madıkça / -medikçe: … olmazsa, olmaz (unless)",
+            intro: "Olumsuz <b>-ma</b> + <b>-dıkça</b>. “Bu şart olmadan, öteki şey de olmaz” demektir.",
+            wrap: true,
+            head: ["Türkçe", "Aynı anlam"],
+            rows: [
+              ["Su kayna<b>madıkça</b> pirinci ekleme.", "Su kaynamazsa pirinci ekleme."],
+              ["Karıştır<b>madıkça</b> çorbanın dibi tutar.", "Karıştırmazsan dibi tutar."],
+              ["Hamur dinlen<b>medikçe</b> güzel açılmaz.", "Dinlenmezse güzel açılmaz."],
+              ["Tadına bak<b>madıkça</b> tuz ekleme!", "Önce tadına bak, sonra tuz ekle."],
+              ["Sen söyle<b>medikçe</b> kimse bilmeyecek.", "Sen söylemezsen kimse bilmez."]
+            ]
+          },
+          {
+            type: "table",
+            title: "3. -dığı sürece: … olduğu zaman boyunca (as long as)",
+            intro: "Bir şart devam ettiği zaman, sonuç da devam eder.",
+            wrap: true,
+            head: ["Türkçe", "İngilizce"],
+            rows: [
+              ["Kısık ateşte pişir<b>diğin sürece</b> yanmaz.", "As long as you cook it on low heat, it won't burn."],
+              ["Taze malzeme kullan<b>dığın sürece</b> yemek lezzetli olur.", "As long as you use fresh ingredients, the food will be tasty."],
+              ["Sen bu mutfakta ol<b>duğun sürece</b> aç kalmazsın!", "As long as you're in this kitchen, you won't go hungry!"],
+              ["Sağlığım el ver<b>diği sürece</b> yemek yapacağım.", "As long as my health allows, I'll keep cooking."]
+            ]
+          },
+          {
+            type: "table",
+            title: "4. -mış sıfat: haşlanmış yumurta, rendelenmiş peynir",
+            intro: "1. derste <b>-an</b> sıfat-fiili öğrendik. <b>-mış</b> da isimden önce sıfat olur: iş <b>bitmiş</b>, sonucu görüyoruz.",
+            wrap: true,
+            head: ["-mış sıfat", "Örnek"],
+            rows: [
+              ["haşla<b>nmış</b>", "Haşlanmış asma yapraklarını süz."],
+              ["rende<b>lenmiş</b>", "Üstüne rendelenmiş peynir serp."],
+              ["kavr<b>ulmuş</b>", "Kavrulmuş soğanı pirince kat."],
+              ["doğra<b>nmış</b>", "Bir avuç doğranmış maydanoz ekle."],
+              ["kızar<b>mış</b>", "Çorbayı kızarmış ekmekle servis et."],
+              ["kayna<b>yan</b> su ↔ kayna<b>mış</b> su", "Şu an kaynıyor. ↔ Kaynadı, bitti (soğuyor)."]
+            ]
+          },
+          {
+            type: "table",
+            title: "5. Tarif dili",
+            intro: "Konuşurken emir kullanırız (A2, 6. ders). Yemek kitaplarında ise genellikle edilgen <b>-ılır</b> (6. ders) kullanılır.",
+            wrap: true,
+            head: ["Konuşmada", "Tarif kitabında"],
+            rows: [
+              ["Soğanı doğra ve yağda kavur.", "Soğan doğra<b>nır</b> ve yağda kavr<b>ulur</b>."],
+              ["Mercimeği yıka.", "Mercimek yıka<b>nır</b>."],
+              ["Kısık ateşte 30 dakika pişir.", "Kısık ateşte 30 dakika pişir<b>ilir</b>."],
+              ["Sıcak servis et.", "Sıcak servis edil<b>ir</b>."]
+            ]
+          },
+          {
+            type: "note",
+            title: "Türk mutfağında ölçüler",
+            text: "Türk tariflerinde gram yerine genellikle şu ölçüler kullanılır:<br><b>1 su bardağı</b> (yaklaşık 200 ml) · <b>1 çay bardağı</b> (yaklaşık 100 ml) · <b>1 yemek kaşığı</b> · <b>1 tatlı kaşığı</b> · <b>1 çay kaşığı</b> · <b>bir tutam</b> · <b>bir avuç</b> (a handful)<br>Ninelerin en sevdiği ölçü ise: <b>göz kararı</b>! Bir de <b>“Aldığı kadar”</b>: Hamur ne kadar un isterse, o kadar."
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog 1: Ninenin mutfağında",
+            left: "tom",
+            lines: [
+              { who: "tom", tr: "Fatma Nine, sarmanız harika. İzmir'deki iş arkadaşlarıma yapmak istiyorum. Tarifini verir misiniz?", en: "Fatma Nine, your stuffed vine leaves are amazing. I want to make them for my colleagues in İzmir. Could you give me the recipe?" },
+              { who: "nine", tr: "Tabii evladım. Önce asma yapraklarını sıcak suda birkaç dakika haşlıyoruz.", en: "Of course, dear. First we boil the vine leaves in hot water for a few minutes." },
+              { who: "tom", tr: "Tamam, yazıyorum: haşlanmış yaprak… Sonra?", en: "OK, I'm writing it down: boiled leaves… Then?" },
+              { who: "nine", tr: "Sonra soğanları ince ince doğrayıp yağda kavuruyoruz. Pembeleşene kadar, ama yakmadan!", en: "Then we chop the onions very finely and sauté them in oil. Until they turn pink, but without burning them!" },
+              { who: "tom", tr: "Kaç tane soğan? Ne kadar yağ?", en: "How many onions? How much oil?" },
+              { who: "nine", tr: "İki üç soğan. Yağı da göz kararı koy.", en: "Two or three onions. And add the oil by eye." },
+              { who: "tom", tr: "Göz kararı mı? Ama benim gözüm daha karar veremiyor! Peki pirinç ne kadar?", en: "By eye? But my eye can't decide yet! So how much rice?" },
+              { who: "nine", tr: "Bir su bardağı pirinç. Kavrulmuş soğana katıyoruz. Bir kaşık salça, bir tutam tuz, karabiber, kuru nane… Baharatları da göz kararı!", en: "One glass of rice. We add it to the sautéed onions. A spoonful of tomato paste, a pinch of salt, black pepper, dried mint… The spices by eye, too!" },
+              { who: "tom", tr: "Bu iç hazır mı? Hemen sarmaya başlayalım mı?", en: "Is the filling ready? Shall we start rolling right away?" },
+              { who: "nine", tr: "Dur bakalım! Tadına bakmadıkça hiçbir şeye başlamayız. Al, tadına bak. Tuzu yeterli mi?", en: "Hold on! We don't start anything until we've tasted it. Here, taste it. Is there enough salt?" },
+              { who: "tom", tr: "Hmm… Mükemmel! Şimdi sarıyorum. Böyle mi?", en: "Mmm… Perfect! Now I'm rolling. Like this?" },
+              { who: "nine", tr: "Çok kalın sardın. İnce sardıkça daha lezzetli olur. Bak, kalem gibi ince!", en: "You've rolled it too thick. The thinner you roll, the tastier it is. Look, thin as a pencil!" },
+              { who: "tom", tr: "Vay! Siz bunu bir saniyede yapıyorsunuz. Peki sonra?", en: "Wow! You do it in a second. Then what?" },
+              { who: "nine", tr: "Tencereye diziyoruz, dağılmasın diye üstüne bir tabak koyuyoruz. Sıcak su ekleyip kısık ateşte pişiriyoruz. Kısık ateşte piştiği sürece hiç yanmaz.", en: "We arrange them in the pot and put a plate on top so they don't come apart. We add hot water and cook them on low heat. As long as they cook on low heat, they never burn." },
+              { who: "tom", tr: "Ne kadar pişiyor?", en: "How long do they cook?" },
+              { who: "nine", tr: "Pirinç yumuşayana kadar. Yaklaşık bir saat. Ama sen yine de tadına bak!", en: "Until the rice is soft. About an hour. But taste them anyway!" }
+            ]
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog 2: Telefonda, Tom'un mutfağından",
+            left: "tom",
+            lines: [
+              { who: "tom", tr: "Alo, Fatma Nine? İmdat! Mercimek çorbası yapıyorum ama bir şeyler ters gitti.", en: "Hello, Fatma Nine? Help! I'm making lentil soup, but something went wrong." },
+              { who: "nine", tr: "Ne oldu evladım? Anlat bakalım.", en: "What happened, dear? Tell me." },
+              { who: "tom", tr: "Soğanı ve havucu kavurdum, mercimeği ve suyu ekledim. Sonra İzmir'deki ofisle toplantım vardı, yirmi dakika hiç karıştırmadım. Şimdi tencerenin dibi tuttu!", en: "I sautéed the onion and carrot and added the lentils and water. Then I had a meeting with the İzmir office and didn't stir it for twenty minutes. Now it's stuck to the bottom of the pan!" },
+              { who: "nine", tr: "Ah Tom! Mercimek çorbası karıştırmadıkça dibi tutar. Yanık kokusu var mı?", en: "Oh Tom! Lentil soup sticks to the bottom unless you stir it. Does it smell burnt?" },
+              { who: "tom", tr: "Biraz var.", en: "A little." },
+              { who: "nine", tr: "O zaman dibini kazıma! Üstteki çorbayı yavaşça başka bir tencereye al.", en: "Then don't scrape the bottom! Slowly pour the soup at the top into another pot." },
+              { who: "tom", tr: "Tamam, aldım. Bir de tuzu göz kararı koydum… Çok tuzlu oldu.", en: "OK, done. And I added the salt by eye… It's too salty." },
+              { who: "nine", tr: "Ha ha! Göz kararı tecrübe ister, evladım. Biraz sıcak su ekle ve tadına bak. Bir de soyulmuş bir patates at, tuzu çeker.", en: "Ha ha! Measuring by eye takes experience, dear. Add a little hot water and taste it. And throw in a peeled potato; it'll absorb the salt." },
+              { who: "tom", tr: "Ekledim. Hmm… Şimdi daha iyi. Ama kıvamı biraz sulu oldu.", en: "Done. Mmm… Better now. But it's a bit watery." },
+              { who: "nine", tr: "Biraz daha kaynat. Kaynadıkça koyulaşır. Sonra blenderdan geçir. En son da tereyağında pul biber yak, üstüne gezdir. Limonu unutma!", en: "Boil it a bit more. The more it boils, the thicker it gets. Then blend it. Finally, sizzle some chilli flakes in butter and drizzle it on top. Don't forget the lemon!" },
+              { who: "tom", tr: "Fatma Nine, siz olmasanız ne yapardım?", en: "Fatma Nine, what would I do without you?" },
+              { who: "nine", tr: "Aç kalırdın! Ama sen beni aradığın sürece mutfağın da, karnın da dert görmez.", en: "You'd go hungry! But as long as you call me, neither your kitchen nor your stomach will come to any harm." }
+            ]
+          },
+          {
+            type: "reading",
+            title: "Okuma: Anneannemin tarif defteri",
+            intro: "Bir yemek blogundan. Bloggerın anneannesinden kalan eski bir defter ve içindeki bir tarif.",
+            paragraphs: [
+              { tr: "Geçen ay anneannemin evini toplarken mutfak dolabında eski, mavi bir defter buldum. Kapağında “Yemek Tariflerim, 1972” yazıyordu. Defterin sayfaları sararmıştı ve her yerinde yağ lekeleri vardı. Sayfaları çevirdikçe çocukluğumun kokuları burnuma geldi: kurabiyeler, dolmalar, aşureler…", en: "Last month, while clearing out my grandmother's house, I found an old blue notebook in the kitchen cupboard. On its cover was written “My Recipes, 1972”. The pages had yellowed and there were grease stains everywhere. The more pages I turned, the more the smells of my childhood came back to me: biscuits, stuffed vegetables, aşure…" },
+              { tr: "Ama tarifleri okumak hiç kolay değildi. Anneannem hiçbir şeyi tam ölçüyle yazmamıştı. “Un: aldığı kadar”, “Tuz: göz kararı”, “Şeker: tadına bakarak”, “Fırın: kızarana kadar”… Bu tarifleri anlamak için yıllarca o mutfakta pişirmek gerekiyordu!", en: "But reading the recipes wasn't easy at all. My grandmother hadn't written anything with exact measurements. “Flour: as much as it takes”, “Salt: by eye”, “Sugar: by tasting”, “Oven: until golden”… To understand these recipes you'd need to have cooked in that kitchen for years!" },
+              { tr: "Annemle birlikte defterdeki en sevdiğimiz tarifi denedik: anneannemin mercimek çorbası. Annem eksik bilgileri hatırladıkça deftere not aldık. İşte tarif, bu sefer ölçüleriyle: Bir soğan ve bir havuç küçük küçük doğranır. İki yemek kaşığı tereyağında kavrulur. Bir yemek kaşığı salça eklenir. Bir su bardağı yıkanmış kırmızı mercimek ve altı su bardağı sıcak su eklenir.", en: "Together with my mother, we tried our favourite recipe in the notebook: my grandmother's lentil soup. Whenever my mother remembered a missing detail, we noted it in the notebook. Here's the recipe, this time with measurements: one onion and one carrot are finely chopped. They are sautéed in two tablespoons of butter. One tablespoon of tomato paste is added. One glass of washed red lentils and six glasses of hot water are added." },
+              { tr: "Çorba kısık ateşte, ara ara karıştırılarak yaklaşık 30 dakika pişirilir. Mercimekler iyice yumuşamadıkça çorba blenderdan geçirilmez. Tuz, karabiber ve bir tutam kimyon eklenir. Servis etmeden önce tereyağında pul biber yakılır ve çorbanın üstüne gezdirilir. Limon ve kızarmış ekmekle sıcak servis edilir.", en: "The soup is cooked on low heat for about 30 minutes, stirred from time to time. The soup isn't blended until the lentils are completely soft. Salt, black pepper and a pinch of cumin are added. Before serving, chilli flakes are sizzled in butter and drizzled over the soup. It is served hot with lemon and toasted bread." },
+              { tr: "Çorbayı içtiğimizde annem ağladı. “Tıpkı annemin çorbası” dedi. Ama ben bir şey fark ettim: Anneannemin en önemli malzemesi defterde yazmıyordu. Sevgiyle pişirdiğin sürece, göz kararı da olsa, her yemek güzel olur. Defteri şimdi kendi mutfağımda saklıyorum ve her tarifi deneyip ölçüleriyle bu blogda paylaşacağım.", en: "When we had the soup, my mother cried. “Just like my mother's soup,” she said. But I noticed something: my grandmother's most important ingredient wasn't written in the notebook. As long as you cook with love, even by eye, every dish turns out well. I now keep the notebook in my own kitchen, and I'll try every recipe and share it with measurements on this blog." }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Okuduğunu anladın mı?",
+            items: [
+              { q: "Blogger defteri nerede bulmuş?", options: ["Anneannesinin mutfak dolabında", "Bir sahafta", "Annesinin çantasında"], answer: "Anneannesinin mutfak dolabında" },
+              { q: "Tarifleri anlamak neden zordu?", options: ["Ölçüler tam yazılmamıştı.", "Defter İngilizceydi.", "Sayfalar eksikti."], answer: "Ölçüler tam yazılmamıştı." },
+              { q: "Çorbada ne kadar mercimek var?", options: ["Bir su bardağı", "İki yemek kaşığı", "Altı su bardağı"], answer: "Bir su bardağı" },
+              { q: "Çorba ne zaman blenderdan geçirilir?", options: ["Mercimekler iyice yumuşayınca", "Hemen başta", "Hiç geçirilmez"], answer: "Mercimekler iyice yumuşayınca" },
+              { q: "Bloggera göre en önemli malzeme ne?", options: ["Sevgi", "Tereyağı", "Kimyon"], answer: "Sevgi" }
+            ]
+          },
+          {
+            type: "suffixQuiz",
+            title: "Alıştırma 1: -dıkça mı, -madıkça mı, -dığı sürece mi?",
+            intro: "Doğru eki seç.",
+            items: [
+              { word: "karıştır", after: "Çorbayı … kıvamı koyulaşır.", options: ["-dıkça", "-madıkça", "-dığı sürece"], answer: "-dıkça" },
+              { word: "kayna", after: "Su … pirinci ekleme.", options: ["-madıkça", "-dıkça", "-yınca"], answer: "-madıkça" },
+              { word: "pişir", after: "Kısık ateşte … yanmaz. (sen)", options: ["-diğin sürece", "-medikçe", "-dikçe"], answer: "-diğin sürece" },
+              { word: "dinlen", after: "Hamur … yumuşar.", options: ["-dikçe", "-medikçe", "-diği sürece"], answer: "-dikçe" },
+              { word: "bak", after: "Tadına … tuz ekleme!", options: ["-madıkça", "-tıkça", "-tığın sürece"], answer: "-madıkça" },
+              { word: "ol", after: "Sen bu mutfakta … aç kalmazsın.", options: ["-duğun sürece", "-madıkça", "-dukça"], answer: "-duğun sürece" },
+              { word: "ye", after: "Sarmayı … daha çok yemek istiyorum.", options: ["-dikçe", "-medikçe", "-diğim sürece"], answer: "-dikçe" },
+              { word: "yumuşa", after: "Mercimekler … çorbayı blenderdan geçirme.", options: ["-madıkça", "-dıkça", "-dığı sürece"], answer: "-madıkça" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 2: -mış sıfat",
+            items: [
+              { q: "Yaprakları haşladık. → ___ yaprakları süzdük.", options: ["Haşlanmış", "Haşlayan", "Haşlanacak"], answer: "Haşlanmış" },
+              { q: "Peyniri rendeledim. → Üstüne ___ peynir serptim.", options: ["rendelenmiş", "rendeleyen", "rendelenecek"], answer: "rendelenmiş" },
+              { q: "Ekmeği kızarttık. → Çorbayı ___ ekmekle yedik.", options: ["kızarmış", "kızaran", "kızartacak"], answer: "kızarmış" },
+              { q: "Su şu anda kaynıyor. → ___ suya makarnayı at.", options: ["Kaynayan", "Kaynamış", "Kaynayacak"], answer: "Kaynayan" },
+              { q: "Soğanı kavurduk. → ___ soğanı pirince kattık.", options: ["Kavrulmuş", "Kavuran", "Kavrulacak"], answer: "Kavrulmuş" },
+              { q: "Maydanozu doğradım. → Bir avuç ___ maydanoz ekle.", options: ["doğranmış", "doğrayan", "doğranacak"], answer: "doğranmış" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 3: Tarif diline çevir",
+            items: [
+              { q: "Soğanı doğra. → Soğan ___.", options: ["doğranır", "doğrar", "doğradı"], answer: "doğranır" },
+              { q: "Yağda kavur. → Yağda ___.", options: ["kavrulur", "kavurur", "kavrulmuş"], answer: "kavrulur" },
+              { q: "Mercimeği yıka. → Mercimek ___.", options: ["yıkanır", "yıkar", "yıkandı"], answer: "yıkanır" },
+              { q: "Otuz dakika pişir. → Otuz dakika ___.", options: ["pişirilir", "pişer", "pişirir"], answer: "pişirilir" },
+              { q: "Hamuru yoğur. → Hamur ___.", options: ["yoğrulur", "yoğurur", "yoğurdu"], answer: "yoğrulur" },
+              { q: "Sıcak servis et. → Sıcak servis ___.", options: ["edilir", "eder", "etti"], answer: "edilir" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 4: Kelimeler",
+            items: [
+              { q: "Az yağda karıştırarak pişirmek: ___", options: ["kavurmak", "haşlamak", "yoğurmak"], answer: "kavurmak" },
+              { q: "Kaynayan suda pişirmek: ___", options: ["haşlamak", "kavurmak", "rendelemek"], answer: "haşlamak" },
+              { q: "Havucu ya da peyniri küçük parçalara ayırmak: ___", options: ["rendelemek", "yoğurmak", "kaynamak"], answer: "rendelemek" },
+              { q: "Un ve suyu elle uzun süre karıştırmak: ___", options: ["yoğurmak", "haşlamak", "kavurmak"], answer: "yoğurmak" },
+              { q: "Un, su ve tuzla yapılan yumuşak karışım: ___", options: ["hamur", "kıvam", "baharat"], answer: "hamur" },
+              { q: "Kimyon, karabiber, pul biber gibi şeyler: ___", options: ["baharat", "hamur", "tutam"], answer: "baharat" },
+              { q: "İki parmakla alınan çok az miktar: ___", options: ["bir tutam", "bir avuç", "bir su bardağı"], answer: "bir tutam" },
+              { q: "Ölçmeden, tahminle: ___", options: ["göz kararı", "kısık ateş", "bir tutam"], answer: "göz kararı" },
+              { q: "Bir yemeğin ne kadar koyu ya da sulu olduğu: ___", options: ["kıvam", "lezzet", "hamur"], answer: "kıvam" },
+              { q: "Suyun çok ısınıp fokurdaması: ___", options: ["kaynamak", "kavurmak", "soğumak"], answer: "kaynamak" },
+              { q: "Ocağın en düşük ısısı: ___", options: ["kısık ateş", "göz kararı", "fırın"], answer: "kısık ateş" },
+              { q: "Bir yemeğin tadını kontrol etmek: ___", options: ["tadına bakmak", "göze almak", "ders çıkarmak"], answer: "tadına bakmak" }
+            ]
+          },
+          {
+            type: "speak",
+            title: "Konuşalım: Mutfakta",
+            intro: "<b>-dıkça, -madıkça, -dığı sürece</b> ve <b>-mış</b> sıfatlarını kullan.",
+            items: [
+              { q: "Yemek yapmayı sever misin? En iyi yaptığın yemek ne?", sample: "Çok severim. En iyi yaptığım yemek fırında sebzeli tavuk.", en: "Do you like cooking? What's the dish you make best?" },
+              { q: "Bir yemeğini tarif dilinde anlat.", sample: "Önce makarna kaynayan suda haşlanır. Sonra domates ve sarımsak kavrulur. Makarna sosla karıştırılır ve üstüne rendelenmiş peynir serpilir.", en: "Describe one of your dishes in recipe language." },
+              { q: "Sen ölçerek mi, göz kararı mı yemek yaparsın?", sample: "Tatlıları ölçerek yaparım, çünkü ölçmedikçe kek güzel olmuyor. Yemekleri ise göz kararı yaparım.", en: "Do you cook by measuring or by eye?" },
+              { q: "Mutfakta hiç bir şey yaktın mı? Ne oldu?", sample: "Evet! Pilavı karıştırmadan bıraktım, telefonla konuşurken dibi tuttu.", en: "Have you ever burnt something in the kitchen? What happened?" },
+              { q: "Ailende kim en iyi yemek yapar? Onun bir sırrı var mı?", sample: "Babaannem. Sırrı şu: Her şeyi kısık ateşte, acele etmeden pişirir.", en: "Who's the best cook in your family? Do they have a secret?" },
+              { q: "Hangi Türk yemeğini öğrenmek istersin?", sample: "Mantı yapmayı öğrenmek isterim. Ama hamuru çok ince açmak lazımmış!", en: "Which Turkish dish would you like to learn?" },
+              { q: "Hangi yemeği yedikçe daha çok yemek istiyorsun?", sample: "Baklavayı yedikçe daha çok yemek istiyorum. Duramıyorum!", en: "Which food makes you want more the more you eat it?" },
+              { q: "Senin ülkende hangi baharatlar çok kullanılır?", sample: "Bizim mutfağımızda en çok karabiber ve kekik kullanılır.", en: "Which spices are used a lot in your country?" },
+              { q: "Bir yemeği yaparken nelere dikkat edilmeli? (-madıkça, -dığı sürece ile)", sample: "Su kaynamadıkça makarnayı atmamalısın. Taze malzeme kullandığın sürece yemek lezzetli olur.", en: "What should you pay attention to when cooking? (with -madıkça, -dığı sürece)" },
+              { q: "Rol oyunu: Arkadaşın telefonda yemeğinin kötü olduğunu söylüyor. Ona yardım et!", sample: "– Çorbam çok tuzlu oldu! – Biraz su ekle ve tadına bak. Tadına bakmadıkça bir şey ekleme!", en: "Role play: your friend calls to say their dish has gone wrong. Help them!" }
+            ]
+          },
+          {
+            type: "write",
+            title: "Yazalım",
+            intro: "Birinci görevde tarif dilini, ikincide anlatım dilini kullan.",
+            items: [
+              {
+                task: "1. Ülkenden ya da ailenden bir yemeğin tarifini tarif dilinde yaz. Malzemeleri ölçüleriyle ver.",
+                en: "Write a recipe from your country or family in recipe language. Give the ingredients with measurements.",
+                words: ["-ılır / -ilir", "bir su bardağı", "bir tutam", "kısık ateş", "-madıkça"],
+                min: 80,
+                sample: "Menemen. Malzemeler: üç domates, iki sivri biber, dört yumurta, iki yemek kaşığı tereyağı, bir tutam tuz, biraz pul biber. Önce biberler küçük küçük doğranır ve tereyağında birkaç dakika kavrulur. Sonra rendelenmiş domatesler eklenir. Domatesler suyunu çekene kadar kısık ateşte pişirilir. Domatesin suyu azalmadıkça yumurtalar eklenmez, yoksa menemen sulu olur. Yumurtalar kırılır ve yavaşça karıştırılır. Yumurtaları çok karıştırdıkça menemen kuru olur. Tuz ve pul biber eklenir. Sıcak ekmekle hemen servis edilir. Bu yemek bizim evde her pazar sabahı kahvaltıda yapılır ve hiç artmaz!"
+              },
+              {
+                task: "2. Bir yemekle ilgili güzel bir anını anlat. Kim yapmıştı? Nasıl bir tadı vardı?",
+                en: "Describe a lovely memory connected with a dish. Who made it? What did it taste like?",
+                words: ["-dıkça", "göz kararı", "tadına bakmak", "-mış sıfat", "-dığı sürece"],
+                min: 60,
+                sample: "Çocukken her kış dedemle birlikte kurabiye yapardık. Dedem hiçbir şeyi ölçmezdi, unu ve şekeri göz kararı koyardı. Ben hamuru yoğururken o hep “Yoğurdukça yumuşar” derdi. Fırından çıkan sıcak kurabiyelerin tadına ilk ben bakardım. Şimdi o tarifle kendi kurabiyelerimi yapıyorum. Dedemi hatırladığım sürece bu kurabiyelerin tadı hep özel olacak. Bu kış o tarifi kızıma öğreteceğim, belki bir gün o da kendi çocuklarına öğretir."
+              }
+            ]
+          }
+        ]
+      },
+      /* ---------------- 25. Ders: Atasözleri ---------------- */
+      {
+        title: "Damlaya Damlaya Göl Olur",
+        summary: "Atasözü mü, deyim mi? · Atasözlerinde geniş zaman, -an, emir · -a -a: damlaya damlaya, baka baka, koşa koşa · Konuşmada atasözü: Ne demişler… · 12 ünlü atasözü",
+        intro: "Tom İzmir'deki yeni işinden ilk maaşını aldı ve hemen pahalı bir kanepe aldı. Rıza Bey başını salladı: <b>Ayağını yorganına göre uzat, Tom Bey!</b> Tom hiçbir şey anlamadı. Yorgan mı? Ayak mı? Bu derste Türklerin her gün kullandığı atasözlerini, onların dilbilgisini ve konuşmada nasıl kullanıldıklarını öğreneceğiz.",
+        blocks: [
+          {
+            type: "scene",
+            left: "riza",
+            right: "tom",
+            leftText: "Damlaya damlaya göl olur!",
+            rightText: "Hangi göl?",
+            caption: "Apartmanın girişinde Rıza Bey, Tom'a atasözleriyle öğüt veriyor.",
+            setting: "apartment"
+          },
+          {
+            type: "vocab",
+            title: "Bu dersin 12 yeni kelimesi",
+            intro: "Bilgelik, para ve sabır üzerine kelimeler.",
+            items: [
+              { tr: "atasözü", kind: "isim", en: "proverb", ex: "Her dilde güzel atasözleri vardır.", exEn: "Every language has beautiful proverbs." },
+              { tr: "öğüt", kind: "isim", en: "advice, counsel (öğüt vermek)", ex: "Dedem bana hep öğüt verirdi.", exEn: "My grandfather always used to give me advice." },
+              { tr: "tecrübe", kind: "isim", en: "experience", ex: "Bu işte on yıllık tecrübem var.", exEn: "I have ten years' experience in this job." },
+              { tr: "sabır", kind: "isim", en: "patience", ex: "Dil öğrenmek sabır ister.", exEn: "Learning a language takes patience." },
+              { tr: "danışmak", kind: "fiil", en: "to consult, ask for advice (+ -a)", ex: "Karar vermeden önce bir avukata danıştım.", exEn: "Before deciding, I consulted a lawyer." },
+              { tr: "katlanmak", kind: "fiil", en: "to put up with, endure (+ -a)", ex: "Bu gürültüye daha fazla katlanamam!", exEn: "I can't put up with this noise any longer!" },
+              { tr: "emek", kind: "isim", en: "effort, hard work (emek vermek)", ex: "Bu bahçeye çok emek verdim.", exEn: "I've put a lot of work into this garden." },
+              { tr: "tutumlu", kind: "sıfat", en: "thrifty, careful with money", ex: "Annem çok tutumludur, hiçbir şeyi israf etmez.", exEn: "My mother is very thrifty; she wastes nothing." },
+              { tr: "savurgan", kind: "sıfat", en: "wasteful, spendthrift", ex: "Savurgan biri; maaşı ayın ortasında bitiyor.", exEn: "He's a spendthrift; his salary runs out mid-month." },
+              { tr: "biriktirmek", kind: "fiil", en: "to save up, collect", ex: "Yeni bir bisiklet için para biriktiriyorum.", exEn: "I'm saving up for a new bike." },
+              { tr: "aceleci", kind: "sıfat", en: "hasty, impatient", ex: "Çok acelecisin; önce düşün, sonra yap!", exEn: "You're so hasty; think first, then act!" },
+              { tr: "boşuna", kind: "zarf", en: "in vain, for nothing", ex: "Boşuna bekleme, otobüs gelmeyecek.", exEn: "Don't wait for nothing; the bus won't come." }
+            ]
+          },
+          {
+            type: "table",
+            title: "1. Atasözü mü, deyim mi?",
+            intro: "13. derste deyimleri öğrendik. Atasözleri onlardan farklıdır.",
+            wrap: true,
+            head: ["Atasözü", "Deyim"],
+            rows: [
+              ["Tam bir cümledir.", "Genellikle bir kelime grubudur."],
+              ["Bir öğüt ya da hayat dersi verir.", "Bir durumu renkli anlatır."],
+              ["Hiç değişmez: <i>Damlaya damlaya göl olur.</i>", "Fiili çekimlenir: <i>ağzı açık kaldı, ağzım açık kalmıştı</i>"]
+            ]
+          },
+          {
+            type: "table",
+            title: "2. On iki ünlü atasözü",
+            wrap: true,
+            head: ["Atasözü", "Anlamı"],
+            rows: [
+              ["<b>Damlaya damlaya göl olur.</b>", "Küçük şeyler birikince büyük olur. (Many a little makes a mickle.)"],
+              ["<b>Ayağını yorganına göre uzat.</b>", "Paran ne kadarsa, o kadar harca. (Cut your coat according to your cloth.)"],
+              ["<b>Sakla samanı, gelir zamanı.</b>", "Bugün işe yaramayan bir şey yarın işe yarayabilir."],
+              ["<b>Acele işe şeytan karışır.</b>", "Acele edersen hata yaparsın. (Haste makes waste.)"],
+              ["<b>Bugünün işini yarına bırakma.</b>", "Yapacağın işi ertelemeden yap."],
+              ["<b>İşleyen demir ışıldar.</b>", "Sürekli çalışan kişi hep iyi olur, paslanmaz."],
+              ["<b>Gülü seven dikenine katlanır.</b>", "Güzel bir şeyi istiyorsan zorluklarına da katlanmalısın."],
+              ["<b>Bin bilsen de bir bilene danış.</b>", "Çok bilsen de tecrübeli birine danış."],
+              ["<b>Üzüm üzüme baka baka kararır.</b>", "İnsan, yanındaki insanlara benzer."],
+              ["<b>Komşu komşunun külüne muhtaçtır.</b>", "Komşular her zaman birbirine ihtiyaç duyar."],
+              ["<b>Ağaç yaşken eğilir.</b>", "Eğitim küçük yaşta başlar."],
+              ["<b>Dost acı söyler.</b>", "Gerçek arkadaş, hoşuna gitmese de doğruyu söyler."]
+            ]
+          },
+          {
+            type: "table",
+            title: "3. Atasözlerinin dilbilgisi",
+            intro: "Atasözlerinde hep aynı yapıları görürsün. Hepsini zaten biliyorsun!",
+            wrap: true,
+            head: ["Yapı", "Örnek"],
+            rows: [
+              ["Geniş zaman: genel bir doğru (A2)", "Damlaya damlaya göl <b>olur</b>. · Görünen köy kılavuz <b>istemez</b>."],
+              ["-an sıfat-fiil özne olur (1. ders)", "İşle<b>yen</b> demir ışıldar. · Gülü sev<b>en</b> dikenine katlanır."],
+              ["Emir: bir öğüt (A2)", "Bugünün işini yarına <b>bırakma</b>. · Ayağını yorganına göre <b>uzat</b>."],
+              ["-sa da (22. ders)", "Bin bil<b>sen de</b> bir bilene danış."],
+              ["-a -a (10. ders)", "Damla<b>ya</b> damla<b>ya</b> · ba<b>ka</b> ba<b>ka</b>"]
+            ]
+          },
+          {
+            type: "table",
+            title: "4. -a -a / -e -e: tekrar eden hareket (tekrar ve genişletme)",
+            intro: "10. derste <b>koşa koşa, seve seve</b> görmüştük. Şimdi daha yakından bakalım: Fiil kökü + <b>-a / -e</b> (ünlüden sonra <b>-ya / -ye</b>), iki kere. Bir hareketin tekrar tekrar ya da sürekli yapıldığını anlatır. <b>-arak</b>'a benzer ama daha canlıdır.",
+            wrap: true,
+            head: ["Türkçe", "Anlam"],
+            rows: [
+              ["<b>koşa koşa</b> geldim", "I came running."],
+              ["<b>güle güle</b> (A1'den beri!)", "lit. laughing, laughing: Goodbye! / Güle güle kullan!"],
+              ["<b>bile bile</b> yaptı", "He did it knowingly, on purpose."],
+              ["<b>ağlaya ağlaya</b> anlattı", "She told it crying."],
+              ["Türkçeyi <b>konuşa konuşa</b> öğrendim.", "I learned Turkish by speaking it (again and again)."],
+              ["<b>düşe kalka</b> (iki farklı fiil)", "falling and getting up: with difficulty"]
+            ]
+          },
+          {
+            type: "table",
+            title: "5. Konuşmada atasözü kullanmak",
+            intro: "Türkler atasözünü genellikle bir giriş cümlesiyle söyler.",
+            wrap: true,
+            head: ["Giriş", "Örnek"],
+            rows: [
+              ["<b>Ne demişler?</b>", "Ne demişler? Acele işe şeytan karışır!"],
+              ["<b>Atalarımız boşuna dememiş:</b>", "Atalarımız boşuna dememiş: Damlaya damlaya göl olur."],
+              ["<b>Hani derler ya,</b>", "Hani derler ya, dost acı söyler."],
+              ["<b>Atasözünde dediği gibi</b> (16. ders)", "Atasözünde dediği gibi, işleyen demir ışıldar."],
+              ["Yarısını söylemek", "– Ama bu çok pahalı… – Ayağını yorganına göre… – Tamam, anladım!"]
+            ]
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog 1: Rıza Bey'in öğütleri",
+            left: "riza",
+            lines: [
+              { who: "riza", tr: "Tom Bey, hayırlı olsun! Kapıya kocaman bir kanepe geldi. Sizin mi?", en: "Tom Bey, congratulations! A huge sofa has arrived at the door. Is it yours?" },
+              { who: "tom", tr: "Evet! İzmir'deki işimden ilk maaşımı aldım. Hemen en güzel kanepeyi aldım. Ama maaşımın yarısı gitti…", en: "Yes! I got my first salary from my İzmir job. I bought the best sofa straight away. But half my salary's gone…" },
+              { who: "riza", tr: "Hmm. Ne demişler? Ayağını yorganına göre uzat.", en: "Hmm. What do they say? Stretch your legs according to your quilt." },
+              { who: "tom", tr: "Yorgan mı? Ama ben yorgan değil, kanepe aldım!", en: "Quilt? But I didn't buy a quilt, I bought a sofa!" },
+              { who: "riza", tr: "Ha ha! Yorgan kısaysa ayağını fazla uzatırsan üşürsün. Yani paran ne kadarsa o kadar harcayacaksın. Savurgan olmayacaksın.", en: "Ha ha! If the quilt is short and you stretch your legs too far, you'll get cold. That is, you should spend only as much as you have. Don't be a spendthrift." },
+              { who: "tom", tr: "Anladım. Haklısınız, biraz aceleci davrandım.", en: "I see. You're right, I acted a bit hastily." },
+              { who: "riza", tr: "Bakın, ben gençken her ay maaşımdan biraz biriktirdim. Az az, ama her ay. Otuz yılda bu daireyi aldım. Atalarımız boşuna dememiş: Damlaya damlaya göl olur!", en: "Look, when I was young I saved a little from my salary every month. Little by little, but every month. In thirty years I bought this flat. Our ancestors didn't say it for nothing: drop by drop, a lake forms!" },
+              { who: "tom", tr: "Ne güzel bir atasözü! Bundan sonra ben de tutumlu olacağım. Hatta şu boş kolileri hemen çöpe atıyorum, ev çok kalabalık.", en: "What a lovely proverb! From now on I'll be thrifty too. In fact, I'm throwing these empty boxes in the bin right now; the flat's too cluttered." },
+              { who: "riza", tr: "Atmayın! Sakla samanı, gelir zamanı. Belki bir gün yine taşınırsınız.", en: "Don't throw them away! Keep the straw; its time will come. Maybe one day you'll move again." },
+              { who: "tom", tr: "Ayşe de aynı şeyi söylemişti! Peki, kolileri saklıyorum. Bir de bu hafta sonu duvarları kendim boyamak istiyorum. Bir günde bitiririm.", en: "Ayşe said the same thing! OK, I'm keeping the boxes. And this weekend I want to paint the walls myself. I'll finish in a day." },
+              { who: "riza", tr: "Bir günde mi? Acele işe şeytan karışır, Tom Bey. Bin bilseniz de bir bilene danışın. Benim kayınbiraderim boyacı, ona bir sorun.", en: "In one day? Haste makes waste, Tom Bey. However much you know, ask someone who knows. My brother-in-law is a painter; ask him." },
+              { who: "tom", tr: "Rıza Bey, sizin her derde bir atasözünüz var!", en: "Rıza Bey, you have a proverb for every problem!" },
+              { who: "riza", tr: "Tecrübe, Tom Bey, tecrübe! Komşu komşunun külüne muhtaçtır. Biz de birbirimize yardım edeceğiz.", en: "Experience, Tom Bey, experience! Neighbours always need each other. We'll help each other too." }
+            ]
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog 2: Tom atasözü kullanıyor",
+            left: "tom",
+            lines: [
+              { who: "ayse", tr: "Tom, pazardan geliyorum. Al, sana da üzüm aldım.", en: "Tom, I'm back from the market. Here, I bought you some grapes too." },
+              { who: "tom", tr: "Teşekkürler! Bak, bu üzümler çok koyu. Üzüm üzüme baka baka kararır, değil mi?", en: "Thanks! Look, these grapes are very dark. Grapes darken by looking at each other, don't they?" },
+              { who: "ayse", tr: "Ha ha! O atasözü üzümler için değil, insanlar için! Mesela sen hep Rıza Bey'le konuşa konuşa atasözü uzmanı oldun.", en: "Ha ha! That proverb isn't about grapes, it's about people! For example, by talking with Rıza Bey all the time, you've become a proverb expert." },
+              { who: "tom", tr: "Doğru! Bugün on tane öğrendim. Ayşe, bu kek senin mi? Tadına bakabilir miyim?", en: "True! I learned ten today. Ayşe, is this your cake? Can I taste it?" },
+              { who: "ayse", tr: "Buyur. Ninenin tarifiyle yaptım. Nasıl?", en: "Go ahead. I made it with Nine's recipe. How is it?" },
+              { who: "tom", tr: "Hmm… Dost acı söyler: Biraz fazla tatlı olmuş.", en: "Hmm… A true friend tells you hard truths: it's a bit too sweet." },
+              { who: "ayse", tr: "Öyle mi? O zaman ben de sana bir atasözü söyleyeyim: Tatlı dil yılanı deliğinden çıkarır!", en: "Is that so? Then let me tell you a proverb too: a sweet tongue draws the snake from its hole!" },
+              { who: "tom", tr: "Ne demek bu?", en: "What does that mean?" },
+              { who: "ayse", tr: "Güzel ve kibar konuşursan herkesi ikna edersin. Yani “Fazla tatlı” yerine “Çok lezzetli, ama bir dahaki sefere biraz daha az şeker koyabilirsin” diyebilirdin!", en: "If you speak nicely and politely, you can persuade anyone. So instead of “too sweet” you could have said, “It's delicious, but next time you could put in a bit less sugar”!" },
+              { who: "tom", tr: "Haklısın. Özür dilerim. Kek çok lezzetli… ve ben aç ayı gibiyim, bir dilim daha alabilir miyim?", en: "You're right. Sorry. The cake is delicious… and I'm like a hungry bear; can I have another slice?" },
+              { who: "ayse", tr: "Ha ha! Atasözü “Aç ayı oynamaz”: Aç olan çalışmaz demek. Ama al bakalım, bir dilim daha. Güle güle ye!", en: "Ha ha! The proverb is “A hungry bear won't dance”: it means someone who's hungry won't work. But here you go, another slice. Enjoy!" }
+            ]
+          },
+          {
+            type: "reading",
+            title: "Okuma: Sakla samanı, gelir zamanı",
+            intro: "Bir atasözünün arkasındaki halk hikâyesi. Fıkra dilini (21. ders) hatırla!",
+            paragraphs: [
+              { tr: "Atasözleri yüzlerce yıl önce yaşamış insanların tecrübelerinden doğmuştur. Kimin söylediğini bilmeyiz; ama nesilden nesile, kulaktan kulağa bugüne kadar gelmişlerdir. Bazı atasözlerinin arkasında bir de hikâye vardır. İşte onlardan biri.", en: "Proverbs were born from the experiences of people who lived hundreds of years ago. We don't know who said them; but they have come down to us from generation to generation, by word of mouth. Behind some proverbs there is also a story. Here is one of them." },
+              { tr: "Bir zamanlar küçük bir köyde Hasan adında tutumlu bir köylü yaşarmış. Her yaz hasattan sonra tarlalarda kalan samanı toplar, ahırının arkasında biriktirirmiş. Köylüler ona gülermiş: “Hasan, bu kadar samanı ne yapacaksın? Hayvanlarına yetecek kadar saman zaten var. Boşuna yoruluyorsun!” Hasan ise hiç kızmaz, sadece gülümsermiş.", en: "Once upon a time, in a small village, there lived a thrifty villager called Hasan. Every summer after the harvest he would gather the straw left in the fields and store it up behind his barn. The villagers used to laugh at him: “Hasan, what will you do with all this straw? You already have enough for your animals. You're wearing yourself out for nothing!” But Hasan never got angry; he just smiled." },
+              { tr: "Yıllar geçmiş, Hasan'ın samanları büyük bir dağ olmuş. Derken bir yıl hiç yağmur yağmamış. Tarlalar kurumuş, hiç ot çıkmamış. Kış da o kadar uzun ve soğuk geçmiş ki köylülerin hayvanlarına verecek hiçbir şeyleri kalmamış. Hayvanlar aç kalmış, köylüler çok çaresizmiş.", en: "Years went by, and Hasan's straw became a great mountain. Then one year it didn't rain at all. The fields dried up and no grass grew. And the winter was so long and cold that the villagers had nothing left to give their animals. The animals went hungry and the villagers were desperate." },
+              { tr: "Bunun üzerine köylüler utana utana Hasan'ın kapısını çalmışlar. Hasan hiç tereddüt etmeden ahırının arkasındaki samanları onlarla paylaşmış. Böylece köyün bütün hayvanları kışı atlatmış. İlkbaharda köyün yaşlıları Hasan'a teşekkür etmiş ve şöyle demişler: “Sakla samanı, gelir zamanı.” O günden beri bu söz, bugün işe yaramayan şeylerin bir gün işe yarayabileceğini anlatmak için kullanılıyor.", en: "Thereupon the villagers, very embarrassed, knocked on Hasan's door. Without hesitating, Hasan shared the straw behind his barn with them. In this way all the village's animals got through the winter. In spring the village elders thanked Hasan and said: “Keep the straw; its time will come.” Ever since, this saying has been used to express that things that are no use today may be useful one day." },
+              { tr: "Bugün bu atasözünü en çok kimden duyarsınız? Tabii ki büyükannelerden! Mutfak dolabında yüzlerce boş kavanoz, çekmecede eski poşetler, balkonda kırık bir sandalye… “Atma, lazım olur!” derler. Ama dikkat: Her şeyi saklarsanız eviniz Hasan'ın ahırı gibi olur!", en: "Who do you hear this proverb from most today? Grandmothers, of course! Hundreds of empty jars in the kitchen cupboard, old plastic bags in the drawer, a broken chair on the balcony… “Don't throw it away, it'll come in handy!” they say. But careful: if you keep everything, your home will end up like Hasan's barn!" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Okuduğunu anladın mı?",
+            items: [
+              { q: "Atasözlerini kim söylemiş?", options: ["Bilmiyoruz.", "Nasreddin Hoca", "Hasan"], answer: "Bilmiyoruz." },
+              { q: "Hasan her yaz ne yaparmış?", options: ["Saman toplayıp biriktirirmiş.", "Saman satarmış.", "Tarlasını satarmış."], answer: "Saman toplayıp biriktirirmiş." },
+              { q: "Köylüler Hasan'a neden gülermiş?", options: ["Boşuna yorulduğunu düşünüyorlarmış.", "Çok zenginmiş.", "Hayvanı yokmuş."], answer: "Boşuna yorulduğunu düşünüyorlarmış." },
+              { q: "Kuraklık olunca Hasan ne yapmış?", options: ["Samanlarını paylaşmış.", "Samanlarını satmış.", "Köyden gitmiş."], answer: "Samanlarını paylaşmış." },
+              { q: "Bugün bu atasözünü en çok kim söylüyor?", options: ["Büyükanneler", "Çocuklar", "Öğretmenler"], answer: "Büyükanneler" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 1: Hangi atasözü?",
+            items: [
+              { q: "Arkadaşın maaşından fazla harcıyor ve hep borç istiyor.", options: ["Ayağını yorganına göre uzat.", "Dost acı söyler.", "Ağaç yaşken eğilir."], answer: "Ayağını yorganına göre uzat." },
+              { q: "Her gün sadece beş yeni kelime öğreniyorsun. Bir yıl sonra çok kelime biliyorsun.", options: ["Damlaya damlaya göl olur.", "Acele işe şeytan karışır.", "Aç ayı oynamaz."], answer: "Damlaya damlaya göl olur." },
+              { q: "Sınavda acele ettin ve kolay soruları yanlış yaptın.", options: ["Acele işe şeytan karışır.", "Sakla samanı, gelir zamanı.", "Dost acı söyler."], answer: "Acele işe şeytan karışır." },
+              { q: "Annen eski kavanozları atmıyor: “Bir gün lazım olur” diyor.", options: ["Sakla samanı, gelir zamanı.", "İşleyen demir ışıldar.", "Ağaç yaşken eğilir."], answer: "Sakla samanı, gelir zamanı." },
+              { q: "Kardeşin kötü arkadaşlarla gezmeye başladı ve o da tembel oldu.", options: ["Üzüm üzüme baka baka kararır.", "Komşu komşunun külüne muhtaçtır.", "Gülü seven dikenine katlanır."], answer: "Üzüm üzüme baka baka kararır." },
+              { q: "Yetmiş yaşındaki dedem her gün satranç oynuyor ve aklı çok iyi çalışıyor.", options: ["İşleyen demir ışıldar.", "Aç ayı oynamaz.", "Acele işe şeytan karışır."], answer: "İşleyen demir ışıldar." },
+              { q: "İstanbul'u çok seviyorsun ama trafiği de kabul ediyorsun.", options: ["Gülü seven dikenine katlanır.", "Damlaya damlaya göl olur.", "Bugünün işini yarına bırakma."], answer: "Gülü seven dikenine katlanır." },
+              { q: "Ödevini her gün “yarın yaparım” diye erteliyorsun.", options: ["Bugünün işini yarına bırakma.", "Dost acı söyler.", "Sakla samanı, gelir zamanı."], answer: "Bugünün işini yarına bırakma." }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 2: Atasözünü tamamla",
+            items: [
+              { q: "Damlaya damlaya ___.", options: ["göl olur", "deniz olur", "su olur"], answer: "göl olur" },
+              { q: "Ayağını ___ göre uzat.", options: ["yorganına", "yatağına", "halına"], answer: "yorganına" },
+              { q: "Acele işe ___ karışır.", options: ["şeytan", "kedi", "komşu"], answer: "şeytan" },
+              { q: "İşleyen ___ ışıldar.", options: ["demir", "altın", "taş"], answer: "demir" },
+              { q: "Gülü seven ___ katlanır.", options: ["dikenine", "kokusuna", "rengine"], answer: "dikenine" },
+              { q: "Bin bilsen de bir ___ danış.", options: ["bilene", "dosta", "hocaya"], answer: "bilene" },
+              { q: "Ağaç ___ eğilir.", options: ["yaşken", "büyükken", "kuruyken"], answer: "yaşken" },
+              { q: "Dost ___ söyler.", options: ["acı", "tatlı", "yalan"], answer: "acı" }
+            ]
+          },
+          {
+            type: "suffixQuiz",
+            title: "Alıştırma 3: -a -a / -e -e",
+            intro: "Doğru eki seç ve fiili tekrarla.",
+            items: [
+              { word: "koş", after: "Otobüsü kaçırmamak için … koş… geldim.", options: ["-a", "-e", "-ya"], answer: "-a" },
+              { word: "gül", after: "… gül… kullan! (yeni bir eşya için)", options: ["-e", "-a", "-ye"], answer: "-e" },
+              { word: "bil", after: "Bunu … bil… yaptın, değil mi?", options: ["-e", "-a", "-ye"], answer: "-e" },
+              { word: "ağla", after: "Kızım olanları … ağla… anlattı.", options: ["-ya", "-a", "-ye"], answer: "-ya" },
+              { word: "konuş", after: "Türkçeyi … konuş… öğrendim.", options: ["-a", "-e", "-ya"], answer: "-a" },
+              { word: "damla", after: "… damla… göl olur.", options: ["-ya", "-a", "-ye"], answer: "-ya" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Alıştırma 4: Kelimeler",
+            items: [
+              { q: "Halkın tecrübesinden doğan, öğüt veren kısa söz: ___", options: ["atasözü", "deyim", "fıkra"], answer: "atasözü" },
+              { q: "Birine ne yapması gerektiğini söylemek: ___ vermek", options: ["öğüt", "emek", "sabır"], answer: "öğüt" },
+              { q: "Yaşayarak öğrendiğin bilgi: ___", options: ["tecrübe", "sabır", "kariyer"], answer: "tecrübe" },
+              { q: "Acele etmeden, kızmadan bekleyebilme: ___", options: ["sabır", "emek", "öğüt"], answer: "sabır" },
+              { q: "Bilen birine fikir sormak: ___", options: ["danışmak", "katlanmak", "biriktirmek"], answer: "danışmak" },
+              { q: "Zor bir şeyi kabul edip dayanmak: ___", options: ["katlanmak", "danışmak", "kandırmak"], answer: "katlanmak" },
+              { q: "Bir iş için harcanan çaba: ___", options: ["emek", "tecrübe", "atasözü"], answer: "emek" },
+              { q: "Parasını dikkatli harcayan: ___", options: ["tutumlu", "savurgan", "aceleci"], answer: "tutumlu" },
+              { q: "Parasını düşünmeden harcayan: ___", options: ["savurgan", "tutumlu", "sabırlı"], answer: "savurgan" },
+              { q: "Para ya da eşyaları yavaş yavaş toplamak: ___", options: ["biriktirmek", "katlanmak", "israf etmek"], answer: "biriktirmek" },
+              { q: "Her şeyi hızlı ve düşünmeden yapan: ___", options: ["aceleci", "tutumlu", "kararsız"], answer: "aceleci" },
+              { q: "Hiçbir sonuç vermeden, nafile: ___", options: ["boşuna", "göz kararı", "az kalsın"], answer: "boşuna" }
+            ]
+          },
+          {
+            type: "speak",
+            title: "Konuşalım: Atasözleri",
+            intro: "Konuşurken atasözü kullanmayı dene: <b>Ne demişler…, Hani derler ya…</b>",
+            items: [
+              { q: "Bu atasözlerinden en çok hangisini sevdin? Neden?", sample: "En çok “Damlaya damlaya göl olur” atasözünü sevdim, çünkü Türkçe öğrenmek de böyle.", en: "Which of these proverbs did you like most? Why?" },
+              { q: "Senin dilinde “Damlaya damlaya göl olur” gibi bir atasözü var mı?", sample: "Evet, bizim dilimizde de buna benzer bir atasözü var: Küçük adımlarla uzun yollar yürünür.", en: "Is there a proverb like this in your language?" },
+              { q: "Tutumlu musun, savurgan mı? Örnek ver.", sample: "Biraz savurganım. Maaşımı alınca hemen alışverişe gidiyorum. Ayağımı yorganıma göre uzatmalıyım!", en: "Are you thrifty or a spendthrift? Give an example." },
+              { q: "Hiç aceleci davranıp hata yaptın mı?", sample: "Evet, bir e-postayı okumadan gönderdim ve yanlış kişiye gitti. Acele işe şeytan karışır!", en: "Have you ever acted hastily and made a mistake?" },
+              { q: "Ailende kim en çok öğüt verir? Ne der?", sample: "Babam. Hep “Bugünün işini yarına bırakma” der.", en: "Who gives the most advice in your family? What do they say?" },
+              { q: "Bir karar vermeden önce kime danışırsın?", sample: "Önemli kararlarda ablama danışırım, çünkü onun tecrübesi çok.", en: "Who do you consult before making a decision?" },
+              { q: "“Gülü seven dikenine katlanır.” Hayatında böyle bir durum var mı?", sample: "Evet, köpeğimi çok seviyorum, ama her sabah altıda yürüyüşe çıkmak zorundayım!", en: "Is there a situation like this in your life?" },
+              { q: "Bir şeyi bile bile yaptığın oldu mu?", sample: "Diyetteyken bile bile bütün çikolatayı yedim!", en: "Have you ever done something knowingly (though you shouldn't)?" },
+              { q: "Evinde “Sakla samanı, gelir zamanı” diye sakladığın şeyler var mı?", sample: "Evet, bütün kabloları bir kutuda saklıyorum. Hiçbirini kullanmıyorum ama atamıyorum!", en: "Do you keep things at home thinking they'll come in handy one day?" },
+              { q: "Rol oyunu: Arkadaşın bir sorunu anlatıyor. Ona bir atasözüyle öğüt ver!", sample: "– Her ay param bitiyor, ne yapacağım? – Ne demişler? Damlaya damlaya göl olur. Her ay biraz biriktir!", en: "Role play: your friend tells you a problem. Give them advice with a proverb!" }
+            ]
+          },
+          {
+            type: "write",
+            title: "Yazalım",
+            intro: "Atasözlerini kendi hayatına bağla.",
+            items: [
+              {
+                task: "1. Bir atasözü seç ve onu anlatan bir hikâye yaz (kendi hayatından ya da hayal). Hikâyenin sonunda atasözünü kullan.",
+                en: "Choose a proverb and write a story that illustrates it (from your own life or imaginary). Use the proverb at the end of the story.",
+                words: ["atasözü", "-a -a", "tecrübe", "boşuna", "Atalarımız boşuna dememiş"],
+                min: 80,
+                sample: "Üniversiteyi bitirdiğimde çok aceleciydim. Hemen iyi bir iş bulmak, hemen ev almak, hemen her şeyi yapmak istiyordum. İlk işimde bir projeyi çok hızlı bitirmek istedim ve hiç kimseye danışmadım. Gece gündüz çalışa çalışa projeyi bir haftada bitirdim. Ama müdürüm projeye bakınca bir sürü hata buldu. Bütün işi baştan yapmak zorunda kaldım; bir haftalık emeğim boşuna gitti. O gün büyük bir tecrübe kazandım. Artık önemli bir iş yaparken acele etmiyorum ve tecrübeli arkadaşlarıma danışıyorum. Atalarımız boşuna dememiş: Acele işe şeytan karışır."
+              },
+              {
+                task: "2. Kendi dilinden bir atasözünü Türkçeye çevir ve anlat. Türkçede ona benzeyen bir atasözü var mı?",
+                en: "Translate a proverb from your language into Turkish and explain it. Is there a similar proverb in Turkish?",
+                words: ["anlamı", "benzemek", "öğüt", "-dığı gibi", "hayat dersi"],
+                min: 60,
+                sample: "Benim dilimde çok sevdiğim bir atasözü var: “Erken kalkan kuş solucanı yakalar.” Anlamı şu: Bir işe erken başlayan kişi başarılı olur. Bu atasözünü ilk kez çocukken babamdan duydum; her sabah beni uyandırırken söylerdi. Bu atasözü bana bir hayat dersi veriyor. Türkçede de buna benzeyen bir atasözü var: “Bugünün işini yarına bırakma.” İkisi de aynı öğüdü veriyor. Atasözünde dediği gibi, ben de artık her sabah erken kalkmaya çalışıyorum."
+              }
+            ]
+          }
+        ]
+      },
+      /* ---------------- 26. Ders: Genel Tekrar ---------------- */
+      {
+        title: "Genel Tekrar",
+        summary: "1–25. derslerin tekrarı · 12 yeni deyim · 7 test · Tom'un B1 sertifikası",
+        intro: "Tebrikler, B1'in son dersine geldin! Bu derste bütün B1 yapılarını tekrar ediyoruz. 13. dersteki gibi yeni kelime yerine bu sefer de <b>12 yeni deyim</b> öğreneceğiz. Tom B1 sınavını geçti ve bugün sertifikasını alıyor. Bakalım sınavda neler olmuş?",
+        blocks: [
+          {
+            type: "scene",
+            left: "tom",
+            right: "marie",
+            leftText: "Elimden geleni yaptım!",
+            rightText: "Tebrikler, Tom!",
+            caption: "Sertifika töreninde Tom ve Marie. Tom B1 sınavını geçti!",
+            setting: "ceremony"
+          },
+          {
+            type: "lessonSummary",
+            title: "B1'de neler öğrendik?",
+            level: "b1",
+            upTo: 25
+          },
+          {
+            type: "table",
+            title: "Hatırla: 14–25. derslerden birer örnek",
+            intro: "1–12. derslerin örnekleri 13. derste. Bir yapıyı unuttuysan yukarıdaki listeden o derse dön.",
+            wrap: true,
+            head: ["Yapı", "Örnek"],
+            rows: [
+              ["14. -ma + iyelik", "Ninemin her şeye karış<b>masına</b> kızıyorum."],
+              ["15. -dığını / -acağını", "Unut<b>tuğunuzu</b> sanıyordum. · Ne yap<b>tığını</b> bilmiyorum."],
+              ["16. -mış gibi", "Üşüyor<b>muş gibi</b> yürü! · Sanki hiç uyumamış <b>gibi</b>."],
+              ["17. işteş / dönüşlü", "Barış<b>tık</b>, kucaklaş<b>tık</b>. · Giyin<b>dim</b>, kendi<b>mi</b> beğendim."],
+              ["18. duyulan bilgi", "Tom dönüyor<b>muş</b>! · Nişanlan<b>dığı söyleniyor</b>."],
+              ["19. -acaktı / -malıydı", "Gel<b>ecekti</b> ama gelmedi. · Erken başla<b>malıydım</b>."],
+              ["20. resmî dil", "Belgelerin aslı gerek<b>mektedir</b>. · Sessiz olunması rica <b>olunur</b>."],
+              ["21. fıkra dili", "Bir gün Hoca göle maya çalıyor<b>muş</b>. “Ne yapıyorsun?” <b>diye</b> sormuşlar."],
+              ["22. bağlaçlar", "<b>Üstelik</b> deniz kenarında! · <b>Oysa</b> … · <b>Madem</b> …"],
+              ["23. fikir yazısı", "<b>Kanımca</b> … · Yasaklan<b>ması gerektiğine inanıyorum</b>."],
+              ["24. -madıkça, -dığı sürece", "Karıştır<b>madıkça</b> dibi tutar. · Çalış<b>tığın sürece</b> başarırsın."],
+              ["25. atasözleri, -a -a", "Damla<b>ya</b> damla<b>ya</b> göl olur."]
+            ]
+          },
+          {
+            type: "vocab",
+            title: "Bu dersin 12 yeni deyimi",
+            intro: "Bu deyimlerle duygularını ve başarılarını anlatabilirsin. Örneklerde B1 yapılarını da tekrar et!",
+            items: [
+              { tr: "elinden geleni yapmak", kind: "deyim", en: "to do one's best (lit. to do what comes from one's hand)", ex: "Sınav çok zordu, ama elimden geleni yaptım.", exEn: "The exam was very hard, but I did my best." },
+              { tr: "üstesinden gelmek", kind: "deyim", en: "to overcome, cope with (+ -ın)", ex: "Sahne korkumun üstesinden gelmek için her gün prova yaptım.", exEn: "I rehearsed every day to overcome my stage fright." },
+              { tr: "kolları sıvamak", kind: "deyim", en: "to roll up one's sleeves, get down to work", ex: "Misafirler gelmeden önce bütün aile kolları sıvadı.", exEn: "Before the guests arrived, the whole family rolled up their sleeves." },
+              { tr: "hevesi kaçmak", kind: "deyim", en: "to lose one's enthusiasm, be put off", ex: "Yağmur başlayınca piknik hevesimiz kaçtı.", exEn: "When the rain started, we lost our enthusiasm for the picnic." },
+              { tr: "kendini kaptırmak", kind: "deyim", en: "to get carried away, be absorbed (+ -a)", ex: "Kitaba o kadar kendimi kaptırdım ki durağı kaçırdım.", exEn: "I got so absorbed in the book that I missed my stop." },
+              { tr: "aklı başına gelmek", kind: "deyim", en: "to come to one's senses", ex: "Bütün maaşını harcadıktan sonra aklı başına geldi.", exEn: "After spending his whole salary, he came to his senses." },
+              { tr: "gözü arkada kalmak", kind: "deyim", en: "to leave with a heavy heart, keep worrying about sb/sth left behind", ex: "Köpeğimi komşuya bırakıp tatile gittim ama gözüm arkada kaldı.", exEn: "I left my dog with a neighbour and went on holiday, but I kept worrying about him." },
+              { tr: "içine su serpilmek", kind: "deyim", en: "to feel relieved (lit. water is sprinkled inside one)", ex: "Doktor “Bir şeyin yok” deyince içime su serpildi.", exEn: "When the doctor said “There's nothing wrong with you”, I felt relieved." },
+              { tr: "ödü kopmak", kind: "deyim", en: "to be scared to death", ex: "Asansör birden durunca ödüm koptu.", exEn: "When the lift suddenly stopped, I was scared to death." },
+              { tr: "yüzü kızarmak", kind: "deyim", en: "to blush (with embarrassment)", ex: "Öğretmen herkesin önünde beni övünce yüzüm kızardı.", exEn: "When the teacher praised me in front of everyone, I blushed." },
+              { tr: "başı derde girmek", kind: "deyim", en: "to get into trouble", ex: "Pasaportunun süresi dolmuş; yenilemezsen başın derde girer.", exEn: "Your passport has expired; if you don't renew it, you'll get into trouble." },
+              { tr: "gönlünü almak", kind: "deyim", en: "to make it up to sb, win sb over again", ex: "Kardeşimin doğum gününü unuttum; gönlünü almak için ona pasta yaptım.", exEn: "I forgot my brother's birthday; I made him a cake to make it up to him." }
+            ]
+          },
+          {
+            type: "note",
+            title: "Deyimler ve B1 yapıları",
+            text: "Deyimler bütün B1 yapılarıyla kullanılır. İyelik eki kişiye göre değişir:<br>Elimden geleni yap<b>acaktım</b> ama hastalandım. (19. ders)<br>Kerem'in hevesi kaç<b>mış</b>! (18. ders)<br>Ödü kopmuş <b>gibi</b> bağırdı. (16. ders)<br>Üstesinden gel<b>diğin için</b> seninle gurur duyuyorum. (8. ders)<br>Gönlünü al<b>mam lazım</b>. (14. ders)"
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog 1: Sınav nasıl geçti?",
+            left: "tom",
+            lines: [
+              { who: "marie", tr: "Tom, tebrikler! Sertifikan elinde, artık resmen B1'sin!", en: "Tom, congratulations! Your certificate is in your hand; you're officially B1 now!" },
+              { who: "tom", tr: "Teşekkürler! Hâlâ inanamıyorum. Sınavdan önce ödüm kopuyordu.", en: "Thanks! I still can't believe it. Before the exam I was scared to death." },
+              { who: "marie", tr: "Neden? Sen bir yıldır her gün çalışıyorsun.", en: "Why? You've been studying every day for a year." },
+              { who: "tom", tr: "Biliyorum, ama sınav sabahı her şey ters gitti. Alarmım çalmadı! Uyandığımda saat sekizi geçiyordu, sınav da dokuzda başlayacaktı.", en: "I know, but on the morning of the exam everything went wrong. My alarm didn't go off! When I woke up it was past eight, and the exam was going to start at nine." },
+              { who: "marie", tr: "Eyvah! Ne yaptın?", en: "Oh no! What did you do?" },
+              { who: "tom", tr: "Koşa koşa metroya gittim. Az kalsın kimliğimi evde unutuyordum! Salona girdiğimde herkes çoktan oturmuştu.", en: "I ran to the metro. I almost left my ID at home! When I entered the hall, everyone had already sat down." },
+              { who: "marie", tr: "Peki sınav nasıldı?", en: "So how was the exam?" },
+              { who: "tom", tr: "Okuma bölümü kolaydı. Van Gölü Canavarı'yla ilgili bir metin vardı; o haberi zaten biliyordum! Ama yazma bölümünde bir dilekçe yazmamızı istediler.", en: "The reading part was easy. There was a text about the Lake Van Monster; I already knew that story! But in the writing part they asked us to write a petition." },
+              { who: "marie", tr: "Dilekçe mi? Ama sen dilekçe yazmayı biliyorsun. Benim ikamet iznim için birlikte yazmıştık!", en: "A petition? But you know how to write a petition. We wrote one together for my residence permit!" },
+              { who: "tom", tr: "Evet, neyse ki biliyordum. “Gereğini arz ederim” diye bitirdim. Sonra bir de fikir yazısı vardı: “Şehirde mi yaşamak daha iyi, köyde mi?” Yazıya o kadar kendimi kaptırdım ki süre bitti, ben hâlâ yazıyordum!", en: "Yes, luckily I knew how. I finished with “I respectfully submit”. Then there was also an opinion essay: “Is it better to live in the city or the village?” I got so carried away that time ran out and I was still writing!" },
+              { who: "marie", tr: "Ha ha! Konuşma bölümünde de çok heyecanlanmışsındır.", en: "Ha ha! You must have been very nervous in the speaking part too." },
+              { who: "tom", tr: "Çok! Görevli bana en sevdiğim atasözünü sordu. Ben de “Damlaya damlaya göl olur” dedim ve Türkçeyi nasıl öğrendiğimi anlattım. Görevli gülümseyince içime su serpildi.", en: "Very! The examiner asked me my favourite proverb. I said “Drop by drop, a lake forms” and explained how I learned Turkish. When the examiner smiled, I felt relieved." },
+              { who: "marie", tr: "Gördün mü? Hani derler ya, işleyen demir ışıldar. Bir yıl boyunca elinden geleni yaptın ve sonunda üstesinden geldin.", en: "See? As they say, iron that is worked shines. You did your best for a whole year and in the end you made it." },
+              { who: "tom", tr: "Sen de bana çok yardım ettin, Marie. Keşke sen de bu sınava girseydin!", en: "You helped me a lot too, Marie. I wish you'd taken this exam too!" },
+              { who: "marie", tr: "Gelecek ay gireceğim! Bu sefer kolları sıvama sırası bende. Bana yardım edersin, değil mi?", en: "I'm taking it next month! This time it's my turn to roll up my sleeves. You'll help me, won't you?" },
+              { who: "tom", tr: "Elbette! Komşu komşunun külüne muhtaçtır.", en: "Of course! Neighbours always need each other." },
+              { who: "marie", tr: "Ama biz komşu değiliz, Tom!", en: "But we're not neighbours, Tom!" },
+              { who: "tom", tr: "Olsun! Arkadaş da komşu sayılır.", en: "Never mind! A friend counts as a neighbour too." }
+            ]
+          },
+          {
+            type: "dialogue",
+            title: "Diyalog 2: Sürpriz kutlama",
+            left: "tom",
+            lines: [
+              { who: "ayse", tr: "Sürpriz! Hoş geldin, Tom! Hepimiz senin için buradayız.", en: "Surprise! Welcome, Tom! We're all here for you." },
+              { who: "tom", tr: "Ayşe! Rıza Bey, Fatma Nine… Sizin burada olduğunuzu hiç bilmiyordum!", en: "Ayşe! Rıza Bey, Fatma Nine… I had no idea you were here!" },
+              { who: "riza", tr: "Apartmanda bir haber duydum: Tom Bey sınavı geçmiş, sertifikasını almış! Ben de haberi doğrulamak için geldim.", en: "I heard some news in the building: apparently Tom Bey passed the exam and got his certificate! So I came to confirm the news." },
+              { who: "tom", tr: "Bu sefer haber doğru, Rıza Bey! Söylenti değil.", en: "This time the news is true, Rıza Bey! It's not a rumour." },
+              { who: "nine", tr: "Aferin evladım! Sana yaprak sarma yaptım. Bu sefer sen mutfağa girmedin, o yüzden hiçbir şey yanmadı!", en: "Well done, my child! I made you stuffed vine leaves. This time you didn't come into the kitchen, so nothing got burnt!" },
+              { who: "tom", tr: "Ha ha! Haklısınız. O mercimek çorbasını hâlâ unutamadım.", en: "Ha ha! You're right. I still haven't been able to forget that lentil soup." },
+              { who: "ayse", tr: "Tom, bir konuşma yap! İlk geldiğinde “Merhaba” bile diyemiyordun!", en: "Tom, make a speech! When you first came you couldn't even say “Merhaba”!" },
+              { who: "tom", tr: "Peki… Yüzüm kızardı, ama deneyeceğim. Türkiye'ye ilk geldiğimde burada kimseyi tanımıyordum. Oysa şimdi burada bir ailem var. Rıza Bey bana atasözlerini, Fatma Nine yemek yapmayı, Ayşe de neredeyse her şeyi öğretti. Siz olmasaydınız Türkçeyi bu kadar iyi öğrenemezdim. Hepinize çok teşekkür ederim!", en: "Well… I'm blushing, but I'll try. When I first came to Turkey I didn't know anyone here. But now I have a family here. Rıza Bey taught me proverbs, Fatma Nine taught me to cook, and Ayşe taught me almost everything. If it weren't for you, I couldn't have learned Turkish this well. Thank you all so much!" },
+              { who: "nine", tr: "Ah, beni çok duygulandırdın…", en: "Oh, you've really moved me…" },
+              { who: "riza", tr: "Ama Tom Bey, burada durmayın! Ne demişler? Bugünün işini yarına bırakma. Sırada B2 var!", en: "But Tom Bey, don't stop here! What do they say? Don't leave today's work for tomorrow. B2 is next!" },
+              { who: "tom", tr: "Biliyorum. Hevesim kaçmadığı sürece devam edeceğim!", en: "I know. As long as I don't lose my enthusiasm, I'll carry on!" },
+              { who: "ayse", tr: "Merak etme, kaçmayacak. Biz senin hevesinin kaçmasına izin vermeyiz!", en: "Don't worry, you won't. We won't let you lose your enthusiasm!" },
+              { who: "tom", tr: "O zaman herkes tabağını alsın; sarmalar soğumadan yiyelim. Afiyet olsun!", en: "Then everyone grab a plate; let's eat the sarma before it gets cold. Enjoy!" }
+            ]
+          },
+          {
+            type: "reading",
+            title: "Okuma: İstanbul'daki ikinci yılım",
+            intro: "Tom blogunda ikinci yılını anlatıyor. 13. dersteki ilk yazısını hatırla! Hangi cümle hangi derste?",
+            paragraphs: [
+              { tr: "İstanbul'a geleli iki yıl oldu. Geçen yıl bu blogda ilk yılımı anlatmıştım. O zamanlar uzun Türkçe cümleleri duyunca ödüm kopuyordu. Oysa bugün elimde bir B1 sertifikası var! Bu yazıda ikinci yılımda neler yaşadığımı anlatmak istiyorum.", en: "It's been two years since I came to İstanbul. Last year I wrote about my first year on this blog. Back then I was scared to death whenever I heard long Turkish sentences. But today I have a B1 certificate in my hand! In this post I want to tell you what I experienced in my second year." },
+              { tr: "Bu yıl Türk ailelerini daha yakından tanıdım. Fatma Nine'nin torunu Kerem, ninesinin her şeye karışmasına kızıyordu. Nine de onun bütün gün telefona bakmasından hoşlanmıyordu. Sonunda ikisi de birbirini anlamaya başladı. Doğum günümde ise herkesin beni unuttuğunu sanmıştım; meğer arkadaşlarım bana sürpriz bir parti hazırlıyormuş! Hiç belli etmedikleri için hiçbir şeyin farkında değildim.", en: "This year I got to know Turkish families more closely. Fatma Nine's grandson Kerem was annoyed that his grandmother interfered in everything. And Nine didn't like him looking at his phone all day. In the end, they both started to understand each other. On my birthday, I thought everyone had forgotten me; it turned out my friends were preparing a surprise party for me! Since they didn't let on at all, I had no idea." },
+              { tr: "Orhan Bey'in tiyatro atölyesinde sahneye ilk çıktığımda çok heyecanlıydım. Ama Orhan Bey “Seyirci yokmuş gibi oyna!” dedi. Ben de rolüme kendimi kaptırdım ve sahne korkumun üstesinden geldim. Bu yıl bir de Ayşe'nin apartmanına taşındım. Taşınma günü her şey ters gitti; daha erken başlamalıydım! Bu arada apartmanda İngiltere'ye döndüğüm ve nişanlandığım söylendi. Tabii ki hiçbiri doğru değildi!", en: "The first time I went on stage in Orhan Bey's theatre workshop, I was very nervous. But Orhan Bey said, “Act as if there's no audience!” So I got absorbed in my role and overcame my stage fright. This year I also moved into Ayşe's building. On moving day everything went wrong; I should have started earlier! Meanwhile, it was said in the building that I was going back to England and had got engaged. Of course, none of it was true!" },
+              { tr: "Bazı günler Türkçenin resmî yüzüyle de karşılaştım. Marie'nin ikamet izni için Göç İdaresi'ne gittiğimizde “Belgelerinizin aslı gerekmektedir” gibi cümleleri hiç anlamadım ve hevesim biraz kaçtı. Ama sonra Marie'yle birlikte dilekçe yazmayı öğrendik. Akşehir'e gidip Nasreddin Hoca'nın fıkralarını dinledim; Fatma Nine'nin mutfağında da göz kararı yemek yapmayı öğrendim. Kısacası bu yıl Türkçeyi sadece kitaplardan değil, yaşaya yaşaya öğrendim.", en: "Some days I also met the official face of Turkish. When we went to the immigration office for Marie's residence permit, I didn't understand sentences like “The originals of your documents are required” at all, and I lost some of my enthusiasm. But later Marie and I learned to write a petition together. I went to Akşehir and listened to Nasreddin Hoca's stories; and in Fatma Nine's kitchen I learned to cook by eye. In short, this year I learned Turkish not only from books but by living it." },
+              { tr: "İzmir'den bir iş teklifi geldiğinde çok kararsız kalmıştım. Şimdi İzmir'deki bir şirkette çalışıyorum, ama İstanbul'dan, uzaktan! Üstelik ne işimi ne de arkadaşlarımı kaybettim. Sınavdan önce Rıza Bey bana “Bin bilsen de bir bilene danış” demişti. Ben de öğretmenime ve arkadaşlarıma danıştım. Bundan sonraki hedefim B2! Ne demişler? Damlaya damlaya göl olur. Ama önce biraz dinlenmem lazım!", en: "When I got a job offer from İzmir, I was very undecided. Now I work for a company in İzmir, but from İstanbul, remotely! What's more, I lost neither my job nor my friends. Before the exam Rıza Bey told me, “However much you know, consult someone who knows.” So I asked my teacher and my friends for advice. My next goal is B2! What do they say? Drop by drop, a lake forms. But first I need to rest a little!" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Okuduğunu anladın mı?",
+            items: [
+              { q: "Tom İstanbul'a ne zaman geldi?", options: ["İki yıl önce", "Bir yıl önce", "Geçen ay"], answer: "İki yıl önce" },
+              { q: "Kerem neden kızıyordu?", options: ["Ninesi her şeye karıştığı için", "Telefonu bozulduğu için", "Okulu uzak olduğu için"], answer: "Ninesi her şeye karıştığı için" },
+              { q: "Tom sahne korkusunun üstesinden nasıl geldi?", options: ["Rolüne kendini kaptırarak", "Seyircilere hiç bakmayarak", "Sahneye hiç çıkmayarak"], answer: "Rolüne kendini kaptırarak" },
+              { q: "Apartmanda Tom hakkında hangi söylenti çıktı?", options: ["İngiltere'ye döndüğü", "İzmir'e taşındığı", "Sınavı geçemediği"], answer: "İngiltere'ye döndüğü" },
+              { q: "Tom'un bundan sonraki hedefi ne?", options: ["B2 seviyesi", "Akşehir'e taşınmak", "Göç İdaresi'nde çalışmak"], answer: "B2 seviyesi" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Test 1: -ma + iyelik ve -dığını (14–15. dersler)",
+            items: [
+              { q: "Ninem benim geç saatte eve ___ istemiyor.", options: ["gelmemi", "geldiğimi", "gelmeme"], answer: "gelmemi" },
+              { q: "Annem çocukların bütün gün telefona ___ kızıyor.", options: ["bakmasına", "bakmasını", "baktığını"], answer: "bakmasına" },
+              { q: "Kardeşimin sınavı ___ çok sevindim.", options: ["kazanmasına", "kazanmasını", "kazanmasından"], answer: "kazanmasına" },
+              { q: "Herkesin doğum günümü ___ sanıyordum.", options: ["unuttuğunu", "unutmasını", "unutacak"], answer: "unuttuğunu" },
+              { q: "Onun nerede ___ bilmiyorum.", options: ["oturduğunu", "oturmasını", "oturan"], answer: "oturduğunu" },
+              { q: "Yarın kar ___ duydum.", options: ["yağacağını", "yağmasını", "yağacak"], answer: "yağacağını" },
+              { q: "Kapıyı ___ eminim.", options: ["kilitlediğimden", "kilitlememe", "kilitlemesini"], answer: "kilitlediğimden" },
+              { q: "Sağlıklı olmak için daha çok ___ lazım.", options: ["uyuman", "uyuduğun", "uyuyan"], answer: "uyuman" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Test 2: -mış gibi, işteş, dönüşlü ve duyulan bilgi (16–18. dersler)",
+            items: [
+              { q: "Hiç uyumamış ___ görünüyorsun.", options: ["gibi", "için", "kadar"], answer: "gibi" },
+              { q: "Çok ünlü ___ gibi konuşuyor.", options: ["biriymiş", "biriydi", "biriyse"], answer: "biriymiş" },
+              { q: "Eski arkadaşlar havalimanında birbirini görünce ___.", options: ["kucaklaştılar", "kucaklandılar", "kucaklanıldı"], answer: "kucaklaştılar" },
+              { q: "Sabah erken kalktım, yıkandım ve ___.", options: ["giyindim", "giydim", "giyildim"], answer: "giyindim" },
+              { q: "Bu pastayı ben ___ yaptım!", options: ["kendim", "kendime", "kendimi"], answer: "kendim" },
+              { q: "Rıza Bey: Tom İngiltere'ye ___! (Ben duydum, emin değilim.)", options: ["dönüyormuş", "dönüyordu", "dönsün"], answer: "dönüyormuş" },
+              { q: "Haberlere göre yarın kar ___.", options: ["yağacakmış", "yağacaktı", "yağsa"], answer: "yağacakmış" },
+              { q: "Komşunun kızı çok iyi piyano ___. Ben hiç duymadım ama herkes öyle söylüyor.", options: ["çalarmış", "çalardı", "çalsın"], answer: "çalarmış" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Test 3: -acaktı, -malıydı, resmî dil ve fıkra (19–21. dersler)",
+            items: [
+              { q: "Bugün sinemaya ___ ama hastalandım.", options: ["gidecektim", "giderim", "gideceğim"], answer: "gidecektim" },
+              { q: "Pardon, size bir şey ___. (kibar)", options: ["soracaktım", "sordum", "sorayım mı"], answer: "soracaktım" },
+              { q: "Sınava çalışmaya çok geç başladım. Daha erken ___!", options: ["başlamalıydım", "başlayacaktım", "başlıyordum"], answer: "başlamalıydım" },
+              { q: "Merdivende ayağım kaydı, az kalsın ___.", options: ["düşüyordum", "düşerim", "düşmeliyim"], answer: "düşüyordum" },
+              { q: "Formun eksiksiz doldurulması ___.", options: ["gerekmektedir", "gerekiyormuş", "gerekecekti"], answer: "gerekmektedir" },
+              { q: "Bekleme salonunda sessiz olunması rica ___.", options: ["olunur", "olur", "olunmuş"], answer: "olunur" },
+              { q: "Bir gün Hoca eşeğine ters ___.", options: ["binmiş", "bindim", "biniyorum"], answer: "binmiş" },
+              { q: "“Neden ters biniyorsun?” ___ sormuşlar.", options: ["diye", "gibi", "için"], answer: "diye" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Test 4: Bağlaçlar, fikir yazısı, -madıkça ve atasözleri (22–25. dersler)",
+            items: [
+              { q: "Bu ev çok güzel, ___ çok ucuz!", options: ["üstelik", "oysa", "yani"], answer: "üstelik" },
+              { q: "Herkes onun zengin olduğunu sanıyor, ___ hiç parası yok.", options: ["oysa", "üstelik", "hatta"], answer: "oysa" },
+              { q: "___ geldin, bir çay iç!", options: ["Madem", "Örneğin", "Kısacası"], answer: "Madem" },
+              { q: "Kompozisyonun son paragrafı: “___, telefon yasağı bence doğru bir karardır.”", options: ["Sonuç olarak", "Öncelikle", "İkinci olarak"], answer: "Sonuç olarak" },
+              { q: "Okullarda telefonun yasaklanması ___ inanıyorum.", options: ["gerektiğine", "gerektiğini", "gerekmesine"], answer: "gerektiğine" },
+              { q: "Çorbayı ___ dibi tutar.", options: ["karıştırmadıkça", "karıştırdıkça", "karıştırdığı sürece"], answer: "karıştırmadıkça" },
+              { q: "Düzenli ___ sürece sınavı geçersin.", options: ["çalıştığın", "çalışmadıkça", "çalışarak"], answer: "çalıştığın" },
+              { q: "Üzüm üzüme ___ kararır.", options: ["baka baka", "bakıp", "bakmadan"], answer: "baka baka" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Test 5: Bütün B1 (1–12. dersler)",
+            items: [
+              { q: "Dün ___ kitabı çok beğendim.", options: ["okuduğum", "okuyan", "okuyacak"], answer: "okuduğum" },
+              { q: "Ben geldiğimde film çoktan ___.", options: ["başlamıştı", "başlayacaktı", "başlardı"], answer: "başlamıştı" },
+              { q: "Bu köprü 1973'te ___.", options: ["yapıldı", "yaptı", "yapmalı"], answer: "yapıldı" },
+              { q: "Zengin ___ dünyayı gezerdim.", options: ["olsam", "olursam", "olunca"], answer: "olsam" },
+              { q: "Yağmur ___ rağmen maç oynandı.", options: ["yağmasına", "yağdığı için", "yağarak"], answer: "yağmasına" },
+              { q: "Trafik ___ işe geç kaldım.", options: ["yüzünden", "sayesinde", "rağmen"], answer: "yüzünden" },
+              { q: "Türkçeyi dizi ___ öğrendim.", options: ["izleyerek", "izlediği için", "izlemeden"], answer: "izleyerek" },
+              { q: "Pamuk ___ beri evimiz çok neşeli.", options: ["geldiğinden", "geleli", "gelir gelmez"], answer: "geldiğinden" },
+              { q: "Işıklar yanıyor; evde ___.", options: ["olmalılar", "olacaklardı", "olsalar"], answer: "olmalılar" },
+              { q: "Annem çocukluğumda bize her akşam masal ___.", options: ["anlatırdı", "anlatacaktı", "anlatmalıydı"], answer: "anlatırdı" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Test 6: Kelimeler (14–25. dersler)",
+            items: [
+              { q: "Başkalarının farklı fikirlerine saygı göstermek: ___", options: ["hoşgörü", "kuşak", "tesadüf"], answer: "hoşgörü" },
+              { q: "Bir sırrı kimseye söylememek: ___", options: ["sır tutmak", "itiraf etmek", "belli etmek"], answer: "sır tutmak" },
+              { q: "Konuşmadan, ellerle ve vücutla anlatmak: ___", options: ["beden dili", "ses tonu", "doğaçlama"], answer: "beden dili" },
+              { q: "Küs kaldıktan sonra tekrar arkadaş olmak: ___", options: ["barışmak", "küsmek", "övünmek"], answer: "barışmak" },
+              { q: "Bir haberin doğru olmadığını açıklamak: ___", options: ["yalanlamak", "doğrulamak", "yaymak"], answer: "yalanlamak" },
+              { q: "Eşyaları sık sık düşüren, kıran kişi: ___", options: ["sakar", "kırılgan", "tutumlu"], answer: "sakar" },
+              { q: "Süresi dolan bir belgeyi yeniden almak: ___", options: ["yenilemek", "onaylamak", "doğrulamak"], answer: "yenilemek" },
+              { q: "Zeki ve her soruya hemen güzel bir cevap veren: ___", options: ["hazırcevap", "cimri", "saf"], answer: "hazırcevap" },
+              { q: "Şirketin ofisine gitmeden, evden çalışmak: ___", options: ["uzaktan çalışmak", "göç etmek", "yerleşmek"], answer: "uzaktan çalışmak" },
+              { q: "Ölçmeden, gözle tahmin ederek: ___", options: ["göz kararı", "bir tutam", "kısık ateş"], answer: "göz kararı" }
+            ]
+          },
+          {
+            type: "mcq",
+            title: "Test 7: Deyimler",
+            items: [
+              { q: "Sınav çok zordu, ama ___. Daha fazlasını yapamazdım.", options: ["elimden geleni yaptım", "hevesim kaçtı", "ödüm koptu"], answer: "elimden geleni yaptım" },
+              { q: "Kitaba o kadar ___ ki durağı kaçırdım.", options: ["kendimi kaptırdım", "kolları sıvadım", "aklım başıma geldi"], answer: "kendimi kaptırdım" },
+              { q: "Doktor “Bir şeyin yok” deyince ___.", options: ["içime su serpildi", "yüzüm kızardı", "başım derde girdi"], answer: "içime su serpildi" },
+              { q: "Karanlık sokakta birden bir ses duyunca ___.", options: ["ödüm koptu", "gönlümü aldım", "gözüm arkada kaldı"], answer: "ödüm koptu" },
+              { q: "Misafirler yarın geliyor; haydi ___, ev çok dağınık!", options: ["kolları sıvayalım", "hevesimiz kaçsın", "kendimizi kaptıralım"], answer: "kolları sıvayalım" },
+              { q: "Annem hastaydı; işe gittim ama ___.", options: ["gözüm arkada kaldı", "içime su serpildi", "kendimi kaptırdım"], answer: "gözüm arkada kaldı" },
+              { q: "Arkadaşımın kalbini kırdım; ___ için ona çiçek aldım.", options: ["gönlünü almak", "üstesinden gelmek", "başı derde girmek"], answer: "gönlünü almak" },
+              { q: "Bütün parasını kaybettikten sonra ___ ve tutumlu olmaya başladı.", options: ["aklı başına geldi", "yüzü kızardı", "kendini kaptırdı"], answer: "aklı başına geldi" }
+            ]
+          },
+          {
+            type: "speak",
+            title: "Konuşalım: B1 yolculuğum",
+            intro: "Uzun cevaplar ver. Her cevapta parantezdeki yapıyı ya da deyimi kullanmaya çalış.",
+            items: [
+              { q: "B1'de en çok hangi dersi sevdin? Neden? (-dığı için)", sample: "En çok fıkra dersini sevdim, çünkü Nasreddin Hoca'nın fıkraları çok komik olduğu için onları arkadaşlarıma anlatabiliyorum.", en: "Which B1 lesson did you like most? Why?" },
+              { q: "Hayatında zor bir şeyin üstesinden geldin mi? (-masına rağmen)", sample: "Evet, sahne korkum olmasına rağmen geçen yıl bir konferansta konuşma yaptım ve üstesinden geldim.", en: "Have you ever overcome something difficult?" },
+              { q: "Ailende birinin yapmasından hoşlanmadığın bir şey var mı? (-ma + iyelik)", sample: "Kardeşimin odama sormadan girmesinden hiç hoşlanmıyorum.", en: "Is there something someone in your family does that you don't like?" },
+              { q: "Son zamanlarda duyduğun ilginç bir haber var mı? (-mış, -dığı söyleniyor)", sample: "Şehrimize yeni bir metro hattı yapılacakmış. İki yılda biteceği söyleniyor.", en: "Have you heard any interesting news recently?" },
+              { q: "Geçmişte yapman gereken ama yapmadığın bir şey var mı? (-malıydım)", sample: "Çocukken piyano derslerine devam etmeliydim. Şimdi çok pişmanım.", en: "Is there something you should have done in the past but didn't?" },
+              { q: "Planlayıp yapamadığın bir şeyi anlat. (-acaktım ama)", sample: "Geçen yaz Kapadokya'ya gidecektim ama uçak biletleri çok pahalıydı.", en: "Tell us about something you planned but couldn't do." },
+              { q: "Bildiğin bir fıkrayı fıkra diliyle anlat. (-mış, diye)", sample: "Bir gün komşusu Hoca'dan eşeğini istemiş. Hoca “Eşek evde yok” demiş. O sırada ahırdan eşeğin sesi gelmiş. Komşu “Ama eşek içeride!” diye bağırmış. Hoca da “Sen bana mı inanıyorsun, eşeğe mi?” diye cevap vermiş.", en: "Tell a joke you know in the style of a fıkra." },
+              { q: "Yabancı dil öğrenmek hakkında görüşün nedir? (kanımca, üstelik, oysa)", sample: "Kanımca dil öğrenmenin en iyi yolu o ülkede yaşamaktır. Üstelik insan kültürü de öğrenir. Oysa sadece kitaptan öğrenmek çok sıkıcı olabilir.", en: "What's your opinion on learning a foreign language?" },
+              { q: "Ne zaman gözün arkada kalır? Ne zaman içine su serpilir?", sample: "Kedimi evde yalnız bıraktığımda gözüm arkada kalıyor. Eve dönüp onu mutlu görünce içime su serpiliyor.", en: "When do you leave with a heavy heart? When do you feel relieved?" },
+              { q: "Rol oyunu: Arkadaşın B1 sınavını geçti. Onu tebrik et ve bir atasözüyle öğüt ver!", sample: "– Sınavı geçtim! – Tebrikler, elinden geleni yaptın! Ama şimdi durma. Ne demişler? İşleyen demir ışıldar!", en: "Role play: your friend passed the B1 exam. Congratulate them and give advice with a proverb!" }
+            ]
+          },
+          {
+            type: "write",
+            title: "Yazalım",
+            intro: "B1'in son yazıları! Öğrendiğin yapıları ve deyimleri ne kadar çok kullanırsan o kadar iyi.",
+            items: [
+              {
+                task: "1. Tom gibi bir blog yazısı yaz: B1 yolculuğunda neler öğrendin, neler zor oldu, zorlukların üstesinden nasıl geldin? Gelecekteki hedeflerin neler?",
+                en: "Write a blog post like Tom's: what did you learn on your B1 journey, what was difficult, how did you overcome the difficulties? What are your future goals?",
+                words: ["-alı / -eli", "-masına rağmen", "-malıydım", "üstesinden gelmek", "oysa", "Ne demişler?"],
+                min: 150,
+                sample: "Türkçe öğrenmeye başlayalı tam iki yıl oldu. İlk derste “merhaba” ve “teşekkür ederim” dışında hiçbir şey bilmiyordum. Oysa bugün Türkçe kitap okuyabiliyor, dizileri Türkçe altyazıyla izleyebiliyor ve komşularımla uzun uzun sohbet edebiliyorum. Bu yolculuk hiç kolay olmadı. Özellikle sıfat-fiiller çok zordu; “okuduğum kitap” ile “kitap okuyan adam” arasındaki farkı anlamam aylar sürdü. Bir ara hevesim kaçtı ve iki hafta hiç ders çalışmadım. Şimdi düşünüyorum da, ara vermemeliydim! Yorgun olmama rağmen her gün biraz çalışmaya devam etmeliydim. Sonra öğretmenimin bir öğüdünü hatırladım: “Her gün sadece on yeni kelime öğren.” Kolları sıvadım ve düzenli çalışmaya başladım. Dizi izleyerek, komşularımla konuşarak ve her hafta küçük yazılar yazarak zorlukların üstesinden geldim. Ne demişler? Damlaya damlaya göl olur. Sınavdan önce ödüm kopuyordu, ama sonuçları görünce içime su serpildi. Bundan sonraki hedefim B2 seviyesi. Önce biraz dinleneceğim, sonra yeniden başlayacağım. Bir gün Türkçe bir roman okumak ve Türk arkadaşlarımla her konuda tartışabilmek istiyorum. Çalıştığım sürece bunu başaracağıma inanıyorum!"
+              },
+              {
+                task: "2. Fikir yazısı: “Bir dili öğrenmenin en iyi yolu o ülkede yaşamaktır.” Bu görüşe katılıyor musun? Giriş, gelişme ve sonuç bölümleriyle yaz.",
+                en: "Opinion essay: “The best way to learn a language is to live in that country.” Do you agree? Write it with an introduction, body and conclusion.",
+                words: ["kanımca", "öncelikle", "üstelik", "-dığı doğrudur; fakat", "sonuç olarak"],
+                min: 120,
+                sample: "Bugün dünyada milyonlarca insan yabancı dil öğreniyor. Bazıları bir dili öğrenmenin en iyi yolunun o ülkede yaşamak olduğunu düşünüyor. Kanımca bu görüş büyük ölçüde doğrudur. Öncelikle o ülkede yaşayan biri dili her gün, her yerde duyar. Markette, otobüste, komşularıyla konuşurken yeni kelimeler öğrenir. Üstelik dilin yanında kültürü de tanır; insanların nasıl şaka yaptığını, hangi atasözlerini kullandığını yaşayarak öğrenir. Bunun yanı sıra, dili kullanmak zorunda olduğu için daha hızlı ilerler. Elbette herkesin başka bir ülkeye taşınma imkânı yoktur. Kendi ülkesinde de iyi bir öğretmenle, kitaplarla ve dizilerle bir dil öğrenilebileceği doğrudur; fakat bu yol genellikle daha uzun sürer. Ayrıca yurt dışında yaşayan herkes dili iyi öğrenemez: Sadece kendi dilini konuşan arkadaşlarla görüşen biri yıllarca orada yaşasa da çok az şey öğrenir. Sonuç olarak, bir ülkede yaşamak dil öğrenmek için büyük bir avantajdır. Ancak en önemli şey yer değil, kişinin çabasıdır. Ne demişler? İşleyen demir ışıldar."
+              }
+            ]
+          },
+          {
+            type: "note",
+            title: "Tebrikler! B1'i bitirdin!",
+            text: "B1 seviyesini tamamladın! Artık insanları ve olayları ayrıntılı anlatabiliyor, başkalarının sözlerini ve duyduğun haberleri aktarabiliyor, geçmişteki pişmanlıklarını ve hayallerini ifade edebiliyorsun. Resmî bir dilekçe yazabiliyor, bir fıkra anlatabiliyor, fikirlerini bir kompozisyonla savunabiliyor ve konuşmanı atasözleri ve deyimlerle süsleyebiliyorsun. Bu çok büyük bir başarı! Ne demişler? Damlaya damlaya göl olur. Sırada B2 var: daha uzun metinler, gazete haberleri, edebiyat ve tartışmalar seni bekliyor!"
+          }
+        ]
       }
     ]
   };
